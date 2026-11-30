@@ -1,0 +1,212 @@
+{
+  "stage": "exploratory; not in any plan written before the data were seen",
+  "tests": 8,
+  "bootstrap": {
+    "reps": 2000,
+    "seed": 42,
+    "cluster": "planning area"
+  },
+  "results": {
+    "x1_acute_2025": {
+      "treated": 385,
+      "controls": 45775,
+      "planning_areas": 534,
+      "estimand": "watered in the 2025 season minus never watered; sunlit NDVI change 2020-2025",
+      "difference": 0.006985753802711004,
+      "ci95_bootstrap": [
+        -0.00404764567699645,
+        0.017342575523866668
+      ],
+      "ci90_bootstrap": [
+        -0.0022258091220797973,
+        0.015851137455351452
+      ],
+      "ci95_cluster_robust": [
+        -0.0036290283911405534,
+        0.017600535996562562
+      ],
+      "p_cluster_robust": 0.19709132120144457,
+      "favours_watering": true,
+      "p_holm": 0.9854566060072228
+    },
+    "x2_acute_2020": {
+      "treated": 423,
+      "controls": 34040,
+      "planning_areas": 529,
+      "estimand": "watered in 2020 before the flight minus not watered; sunlit NDVI change 2015-2020",
+      "difference": 0.003291581129113471,
+      "ci95_bootstrap": [
+        -0.006078520912659785,
+        0.012026057154384913
+      ],
+      "ci90_bootstrap": [
+        -0.004521690327247154,
+        0.010746124566458681
+      ],
+      "ci95_cluster_robust": [
+        -0.005567113047493906,
+        0.012150275305720847
+      ],
+      "p_cluster_robust": 0.4664580430593132,
+      "favours_watering": true,
+      "p_holm": 1.0
+    },
+    "x3_acute_2023": {
+      "treated": 442,
+      "controls": 46017,
+      "planning_areas": 534,
+      "estimand": "watered in the 2023 season minus never watered; green-share change 2020-2023",
+      "difference": 0.0002705129045776284,
+      "ci95_bootstrap": [
+        -0.0021819720795314954,
+        0.0027691281852787655
+      ],
+      "ci90_bootstrap": [
+        -0.0017743689554360262,
+        0.0024901470900099603
+      ],
+      "ci95_cluster_robust": [
+        -0.0022461311450714333,
+        0.0027871569542266897
+      ],
+      "p_cluster_robust": 0.833140397246678,
+      "favours_watering": true,
+      "p_holm": 1.0
+    },
+    "x4_litres": {
+      "treated": 1785,
+      "controls": 0,
+      "planning_areas": 322,
+      "estimand": "gain per tenfold more litres, watered trees only; sunlit NDVI change 2020-2025",
+      "difference": -0.0005730764585918216,
+      "ci95_bootstrap": [
+        -0.008794557814078865,
+        0.006180680716033941
+      ],
+      "ci90_bootstrap": [
+        -0.007418849439359874,
+        0.004771091341881434
+      ],
+      "ci95_cluster_robust": [
+        -0.0075604402965739744,
+        0.006414287379390332
+      ],
+      "median_litres": 90.00000000000003,
+      "p_cluster_robust": 0.872291379052464,
+      "favours_watering": false,
+      "p_holm": 1.0
+    },
+    "x5_youngest_1_5": {
+      "treated": 809,
+      "controls": 11165,
+      "by_level": {
+        "never": 11165,
+        "occasional": 423,
+        "repeated": 321,
+        "sustained": 65
+      },
+      "planning_areas": 488,
+      "estimand": "gain from no care to sustained care (3 x trend), ages 1-5",
+      "difference": 0.0074388739246222645,
+      "ci95_bootstrap": [
+        -0.002831959532264869,
+        0.017453379639973482
+      ],
+      "ci90_bootstrap": [
+        -0.0014825726270261562,
+        0.015985778233580626
+      ],
+      "ci95_cluster_robust": [
+        -0.0027708186314367687,
+        0.017648566480681298
+      ],
+      "p_cluster_robust": 0.15327821064734062,
+      "favours_watering": true,
+      "p_holm": 0.9196692638840438
+    },
+    "x6_youngest_0_5": {
+      "treated": 349,
+      "treated_without_matching_control": 2,
+      "controls": 6022,
+      "effective_controls": 1605.7,
+      "strata": 109,
+      "planning_areas": 350,
+      "mde_pp_design_effect_1_and_2": [
+        2.02,
+        2.85
+      ],
+      "removals_treated": 3,
+      "risk_treated_pct": 0.86,
+      "risk_matched_control_pct": 1.07,
+      "risk_difference_pp": -0.21,
+      "ci95_pp": [
+        -1.02,
+        0.59
+      ],
+      "ci95_pp_cluster_bootstrap": [
+        -1.37,
+        0.9
+      ],
+      "estimand": "any log 2020-2024 minus matched never watered, ages 0-5; removal risk difference, percentage points",
+      "p_cluster_robust": 0.5987,
+      "favours_watering": true,
+      "p_holm": 1.0
+    },
+    "x7_three_days": {
+      "treated": 885,
+      "treated_without_matching_control": 0,
+      "controls": 18475,
+      "effective_controls": 6566.5,
+      "strata": 375,
+      "planning_areas": 478,
+      "mde_pp_design_effect_1_and_2": [
+        1.22,
+        1.73
+      ],
+      "removals_treated": 8,
+      "risk_treated_pct": 0.9,
+      "risk_matched_control_pct": 1.2,
+      "risk_difference_pp": -0.3,
+      "ci95_pp": [
+        -0.65,
+        0.06
+      ],
+      "ci95_pp_cluster_bootstrap": [
+        -1.14,
+        0.4
+      ],
+      "estimand": "three or more log days in a season minus never watered; removal risk difference, percentage points",
+      "p_cluster_robust": 0.0989,
+      "favours_watering": true,
+      "p_holm": 0.6923
+    },
+    "x8_two_seasons": {
+      "treated": 583,
+      "treated_without_matching_control": 5,
+      "controls": 14383,
+      "effective_controls": 4801.5,
+      "strata": 268,
+      "planning_areas": 465,
+      "mde_pp_design_effect_1_and_2": [
+        1.5,
+        2.12
+      ],
+      "removals_treated": 3,
+      "risk_treated_pct": 0.51,
+      "risk_matched_control_pct": 1.01,
+      "risk_difference_pp": -0.5,
+      "ci95_pp": [
+        -0.94,
+        -0.05
+      ],
+      "ci95_pp_cluster_bootstrap": [
+        -1.13,
+        0.33
+      ],
+      "estimand": "logs in two or more seasons minus never watered; removal risk difference, percentage points",
+      "p_cluster_robust": 0.0292,
+      "favours_watering": true,
+      "p_holm": 0.2336
+    }
+  }
+}
