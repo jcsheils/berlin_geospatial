@@ -184,6 +184,7 @@ class Spec:
         self.dry_knots = np.quantile(days["antecedent_dry_days"] / 7, [0.1, 0.5, 0.9])
         self.doy_knots = np.quantile(days["doy"] / 30, [0.05, 0.35, 0.65, 0.95])
         self.regions = {r: i for i, r in enumerate(sorted(frame["bzr_id"].unique()))}
+        self.extra: list[str] = []  # frame columns added as fixed effects by variant fits
 
     def fixed(self, frame: pd.DataFrame, weather: bool = True, linear_heat_by_year: bool = False,
               shift: float = 0.0, stock_column: bool = False, lags: str = "main") -> tuple[np.ndarray, list[str]]:
@@ -194,6 +195,8 @@ class Spec:
         for day in range(1, 7):
             cols.append((frame["weekday"] == day).to_numpy(float)); names.append(f"weekday_{day}")
         cols.append(frame["holiday"].to_numpy(float)); names.append("holiday")
+        for column in self.extra:
+            cols.append(frame[column].to_numpy(float)); names.append(column)
         doy = glmm.natural_spline(frame["doy"].to_numpy(float) / 30, self.doy_knots, center=self.doy_knots[1])
         cols += list(doy.T); names += [f"season_{j}" for j in range(doy.shape[1])]
         if stock_column:

@@ -156,7 +156,7 @@ The two volume parts depend on stock differently:
 - **Weather.** A single station stands in for the whole city.
 - **Approximate inference.** Laplace-EM estimates of the variances can be biased for binary outcomes. The sandwich intervals treat the random effects as penalised parameters and rest on 81 blocks of 14 days.
 - **Not causal.** These are associations between weather and logging. They do not show that heat causes watering independently of campaigns or media attention on hot days.
-- **School holidays** are not modelled; no dated source was at hand.
+- **School holidays** are not in these models. The [extensions](../rq1_extensions/report.md) add them, along with a platform-coverage check and planning-area pooling; none changes the results.
 
 ## Reading
 
