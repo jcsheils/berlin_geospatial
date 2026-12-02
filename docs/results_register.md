@@ -17,10 +17,11 @@ Every analysis run under the [analysis plan](analysis_plan.md) is listed here, w
 | 29 Nov | RQ3 | Eight crown and survival tests where watering should show most | Exploratory | None significant after Holm correction (lowest 0.23); seven of eight favour watered trees | [report](../output/rq3_exploratory/report.md); 6e7b279 |
 | 30 Nov | RQ1 | Hierarchical event and two-part volume models, 143 Bezirksregionen | Exploratory | Logs 1.62× at 30 °C and 2.62× at 35 °C against 25 °C; a day 5 °C warmer adds about 1,160 L, 0.16–0.23% of young street trees' need | [report](../output/rq1_hierarchical/report.md); 6e7b279 |
 | 30 Nov | RQ1 | Extensions: candidate outage days, school holidays, planning-area pooling | Exploratory | No change: +1,100–1,160 L for a day 5 °C warmer in every version | [report](../output/rq1_extensions/report.md); 3d7e842 |
+| 2 Dec | RQ3 | Crown health: six sample windows re-read in all five layers (seed 42; 34 trees) | Check after the result | All 30 images byte-identical to those the extraction read; recomputed values equal the archived tables | [sample](../data/processed/rq3_crown_health/sample/README.md); 14fb825–d79e801 |
 
 ## Where the files are kept
 
 - **In git.** Every output above, the code that wrote it, and the inputs it read ([data](../data/README.md)), including the 2025 and 2026 tree inventories.
 - **In a GitHub release.** The per-tree crown tables of all five flights (about 122 MB), the three layer crosschecks and the 200 eye-check images are assets of [`rq3-crown-health-tables-2026-11`](https://github.com/jcsheils/berlin_geospatial/releases/tag/rq3-crown-health-tables-2026-11), with a `SHA256SUMS` file. `python tools/crown_tables.py fetch` downloads the tables and checks each against the checksums in `outcome.json`.
-- **Not stored.** The aerial images. The [extraction workflow](../.github/workflows/rq3-crown-health.yml) reads them again from Berlin's map service (DL-DE Zero 2.0).
+- **Not stored in full.** The aerial images. The [extraction workflow](../.github/workflows/rq3-crown-health.yml) reads them again from Berlin's map service (DL-DE Zero 2.0). A [checked sample](../data/processed/rq3_crown_health/sample/README.md) of 30 images is in git.
 - **Seminar phase.** Outputs from before the revised design (`exploratory/`, `spatial/`, `equity/`, `03_spatial_equity_vulnerability/`, `watering_response/`, `jupyter-notebook/`) are listed with checksums in the [examination manifest](../examination/release_manifest.json).
