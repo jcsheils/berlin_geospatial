@@ -98,7 +98,7 @@ No minimum detectable effect is computed here. One would need outcome variance, 
 ## Limits and choices left to registration
 
 - **Edit timing.** Edits record when a mapper reported a status. Status edits may follow use, including by platform users, so edit timing can depend on watering itself.
-  - `check_date`-backed changes and district repair records, which have been requested, are preferred.
+  - `check_date`-backed changes and district repair records are preferred. As of 1 December 2026, the repair records have not been requested.
   - The registration should fix the timing basis, and whether unbacked or quickly reverted changes count.
 - **Treatment definition.** Repairs and failures may be pooled or separated.
   - Also to fix: whether lifecycle removals and net changes across deletions count, and how `unknown` start statuses and the early low-coverage seasons (2019–2020) enter.

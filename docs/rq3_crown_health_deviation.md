@@ -19,3 +19,9 @@ The check stage stops the test if more than 10% of 200 discs "miss the tree by e
 ## 27 November 2026: which commit each run used
 
 Workflow runs 1–6 (the three crosschecks, the chips, and the 2020 and 2025 extractions) ran on the frozen commit `ebfcbf3`. Runs 7–9 (the 2015, 2020 colour and 2023 extractions) ran on `759a655`, which adds only the eye-check note, tool, test and sheet above. The plan, the extraction code, the configuration and the workflow are the same in both commits. Every shard of all five flights records the same plan, code and inventory hashes (`ed820d90…`, `0b21bfdb…` and `d4c739f8…`). The check, design and outcome stages ran locally on the extracted tables, with stage code unchanged since the freeze (`8b42fd70…`, recorded in each output).
+
+## 1 December 2026: felling reasons had not been requested
+
+The section "Validity of the outcome" says that "felling reasons are requested from the districts". No request had been sent when the plan was frozen, and none has been sent as of 1 December 2026.
+
+**Effect.** No rule or result changes. The validity check counts every removal, whatever its reason, and no stage uses felling reasons. Planned fellings still count as removals in the check, as the plan states.
