@@ -1,0 +1,26 @@
+# Results register
+
+Every analysis run under the [analysis plan](analysis_plan.md) is listed here, whatever its result: void, null and exploratory runs included. A run is added in the same commit as its output. "Pre-specified" means the plan was committed before the outcome data were examined; "exploratory" means it was not.
+
+| Date (2026) | Question | Analysis | Plan | Result | Record |
+| --- | --- | --- | --- | --- | --- |
+| 26 Oct, revised 16 Nov | RQ1 | Daily citywide pilot: log1p regression of logs on weather, 542 planning areas × 1,051 days | Exploratory | All six annual heat coefficients positive (0.32–0.60 log1p units per +5 °C); strong overdispersion, so local responses need the hierarchical models | [report](../output/rq1_daily/report.md); 0253e11, ea5e9fa |
+| 9 Nov, extended 16 Nov | All | Benchmarks for the revised design: reach, dose, water budget, heat response in litres, detectability, identifier stability | Descriptive | Sets the counts and detectable effects the later plans use | [benchmarks.json](../output/feedback_benchmarks/benchmarks.json); 11e6391, bec6a5c |
+| 18 Nov | RQ3 | One-year survival, first run | [Pre-specified](rq3_one_year_survival_protocol.md) (81c19a4) | **Void.** The exposure table dropped trees removed by 2026 | [outcome.json](../output/rq3_one_year_survival/outcome.json), [deviation note](rq3_one_year_survival_deviation.md); a40066d |
+| 18 Nov | RQ3 | One-year survival, corrected run | Pre-specified; not blind | **Inconclusive.** −0.21 points of removal risk (95% −0.86 to 0.40); older trees show the same gap | [corrected.json](../output/rq3_one_year_survival/corrected.json); a40066d |
+| 20 Nov | RQ3 | Four-year survival: projection of detectable effects | Design only; no outcome read | 0.47–0.66 points a year detectable, against a smallest effect of interest of 0.5 | [projection.json](../output/rq3_four_year_survival/projection.json); c23ef2c |
+| 20 Nov, revised 23 Nov | RQ3 | Crown health: projection of detectable effects | Design only; no image read | 0.12–0.17 SD for the trend over levels of care | [projection.json](../output/rq3_crown_health/projection.json); c23ef2c, 2e32743 |
+| 24 Nov | RQ3 | Crown health: eye check of 200 discs in the 2025 image | [Pre-specified](rq3_crown_health_protocol.md) (ebfcbf3) | 12 of 200 discs miss the tree (6.0%), within the 10% limit | [eye_check.csv](../data/processed/rq3_crown_health/eye_check.csv), [deviation note](rq3_crown_health_deviation.md); 759a655 |
+| 25 Nov | RQ3 | Crown health: check stage (layers, thresholds, coverage) | Pre-specified | All five checks pass; stable surfaces shift −0.04 NDVI (2015→2020) and +0.10 (2020→2025) | [check.json](../output/rq3_crown_health/check.json); a8b1eaf |
+| 26–27 Nov | RQ3 | Crown health: design and outcome, greenness change 2020→2025 against level of care | Pre-specified | **Inconclusive.** Sustained care +0.0055 NDVI over none (95% −0.0016 to 0.0123). A fall in greenness predicts removal, so the outcome reads as crown condition. The 2015–2020 placebo and older trees show no gap in the same direction | [design.json](../output/rq3_crown_health/design.json), [outcome.json](../output/rq3_crown_health/outcome.json); a8b1eaf |
+| 27 Nov | RQ2 | OpenStreetMap street-pump status panel, 2019–2025 | [Treatment side only](pump_status_protocol.md); no watering joined | 2,093 pumps, 400 dated repairs or failures; reproduces the platform's published pump layer exactly at both frozen dates (2021 and 2023) | [report](../output/pump_status/report.md); 15e42ea |
+| 29 Nov | RQ3 | Eight crown and survival tests where watering should show most | Exploratory | None significant after Holm correction (lowest 0.23); seven of eight favour watered trees | [report](../output/rq3_exploratory/report.md); 6e7b279 |
+| 30 Nov | RQ1 | Hierarchical event and two-part volume models, 143 Bezirksregionen | Exploratory | Logs 1.62× at 30 °C and 2.62× at 35 °C against 25 °C; a day 5 °C warmer adds about 1,160 L, 0.16–0.23% of young street trees' need | [report](../output/rq1_hierarchical/report.md); 6e7b279 |
+| 30 Nov | RQ1 | Extensions: candidate outage days, school holidays, planning-area pooling | Exploratory | No change: +1,100–1,160 L for a day 5 °C warmer in every version | [report](../output/rq1_extensions/report.md); 3d7e842 |
+
+## Where the files are kept
+
+- **In git.** Every output above, the code that wrote it, and the inputs it read ([data](../data/README.md)), including the 2025 and 2026 tree inventories.
+- **In a GitHub release.** The per-tree crown tables of all five flights (about 122 MB), the three layer crosschecks and the 200 eye-check images are assets of [`rq3-crown-health-tables-2026-11`](https://github.com/jcsheils/berlin_geospatial/releases/tag/rq3-crown-health-tables-2026-11), with a `SHA256SUMS` file. `python tools/crown_tables.py fetch` downloads the tables and checks each against the checksums in `outcome.json`.
+- **Not stored.** The aerial images. The [extraction workflow](../.github/workflows/rq3-crown-health.yml) reads them again from Berlin's map service (DL-DE Zero 2.0).
+- **Seminar phase.** Outputs from before the revised design (`exploratory/`, `spatial/`, `equity/`, `03_spatial_equity_vulnerability/`, `watering_response/`, `jupyter-notebook/`) are listed with checksums in the [examination manifest](../examination/release_manifest.json).
