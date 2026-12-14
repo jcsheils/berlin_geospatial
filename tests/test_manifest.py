@@ -41,7 +41,7 @@ class ManifestTests(unittest.TestCase):
             "preliminary-only",
         )
         self.assertEqual(
-            statuses["03_allocation_comparison"], "blocked-planned"
+            statuses["03_allocation_comparison"], "preliminary-only"
         )
         self.assertEqual(statuses["99_synthesis"], "blocked-planned")
 

@@ -1,0 +1,57 @@
+# Outline of the seminar presentation, 12 January 2027
+
+Twelve slides with about one minute of speech each, so it can be cut to ten or stretched to fifteen minutes. Each slide title is the sentence the audience should remember. Every number comes from the linked report.
+
+**The talk in three sentences.** Volunteers in Berlin respond clearly to heat and drought, but everything they log would fully water only about 140–200 of 50,000 young street trees. Whether that care improves tree health is unresolved. So the thesis asks which trees limited support should reach first: no rule serves every aim, and only a few neighbourhoods come out on top whatever the city values most.
+
+| # | Slide title | What to show | Source |
+| --- | --- | --- | --- |
+| 1 | Where should Berlin support volunteer tree watering? | Main question, name, date | [Proposal](proposal/README.md) |
+| 2 | Young street trees need water that the city provides only for some years | 1,400–2,600 L a season in district guidance; municipal watering usually ends at 10 or 12 years where a limit is stated | [Benchmarks](policy_feedback_2026_11.md) |
+| 3 | Six years of logs show who waters what, and when | One map of logged watering; 57,786 logs, 11,127 trees, 2020–2025; logged care is not all care | [README](../README.md) |
+| 4 | Volunteers respond strongly to heat and drought | Curve of logs against temperature: ×1.6 at 30 °C, ×2.6 at 35 °C; three dry weeks ×3.9 | [RQ1](../output/rq1_hierarchical/report.md) |
+| 5 | But the water is tiny against the need | 1,986 L a day against 501,800–716,857 L; enough for 139–199 of 50,180 trees | [RQ1](../output/rq1_hierarchical/report.md), [counts](../output/rq4_targeting/report.md) |
+| 6 | Care follows density, not social status | Reach by density fifth, from 0.4 to 7.7 watered trees per 100; correlation with status 0.01 | [Benchmarks](policy_feedback_2026_11.md) |
+| 7 | We measured crown health from the air, and the result is inconclusive | Every comparison with its interval in one chart; +0.0055 NDVI, −0.0016 to 0.0123 | [RQ3](../output/rq3_crown_health/report.md) |
+| 8 | What the data rule out, and what they cannot | Rules out more than about three years of extra crown growth; cannot separate no gain from a small one. One-year survival: also inconclusive | [RQ3](../output/rq3_crown_health/report.md), [survival](rq3_one_year_survival_deviation.md) |
+| 9 | The city still has to decide, and its aims conflict | Only 5% of young trees in high-heat areas are also in low-status areas; 71% have no working pump within 200 m | [Counts](../output/rq4_targeting/report.md) |
+| 10 | Seven ways to place support for 2,000 trees | The rules side by side: today, even, need, water nearby, water missing, equity, combined | [RQ4 design](rq4_targeting_design.md) |
+| 11 | No rule serves every aim | The [five-panel chart](../output/rq4_targeting/comparison.png). Point to three rows: today's pattern leans to heat and pumps; need first gives low-status areas 6%; equity first gives hot areas 12% | [RQ4 result](../output/rq4_targeting/comparison.md) |
+| 12 | What comes next | Reach by need and water access, and the missing care limits, in January; survival and pumps only if the data arrive by the cut-off; then writing | [Analysis plan](analysis_plan.md) |
+
+## Questions to expect
+
+**If you found no effect on trees, why target watering at all?**
+The result is inconclusive, which is different from no effect. Any support the city gives still has to go somewhere. If care helps every tree equally, the size of the effect decides how much support is worth paying for, not where it goes.
+
+**Why not improve the model until the effect is clear?**
+The plan was fixed before the images were read. The trees available could detect only gains four to six times the smallest one of interest. More variants on the same trees cannot fix that. The 2020 tree table or more trees with sustained care could.
+
+**Several checks are close to zero. Is the main estimate real?**
+It may not be. Subtracting the surroundings gives −0.0015, and adjusting for 2020 greenness gives +0.0006. All comparisons are shown for that reason.
+
+**If volunteers supply so little water, why does this matter?**
+Across the city it is small, but a single tree can receive a meaningful dose: 8% of watered tree-seasons of young trees reach 500 L. Targeting is about which trees get such care.
+
+**Do the logs represent real watering?**
+Only in part. Unlogged and municipal watering are not observed, so few logs are never read as no water.
+
+**Is this causal?**
+No. Weather, places and trees are compared, not assigned. A pump analysis could come closer, if dated repair records arrive.
+
+**Where is the data science?**
+Hierarchical models of 52,884 logs with every quiet day included, a tree-level measurement of 232,000 crowns in each of five image layers, and a budget comparison that carries uncertainty through.
+
+**Which rule do you recommend?**
+None outright, because the weight given to heat, access and equity is a choice for the city. Two things can be said. Reserving a 9% minimum for low-status areas costs almost nothing. And putting need first with that minimum matches or beats today's pattern on heat, past care, pumps and low status, but reaches about 71 neighbourhoods instead of 331.
+
+**Is the combined rule the fair compromise?**
+No. With equal weights it mostly follows pumps and social status, and puts less support in hot areas than today's pattern. Changing one definition can move the share for low-status areas from 31% to 100%.
+
+**Are these just the results of your own criteria?**
+Partly. A rule that selects hot areas will reach hot areas. The informative part is what it gives up elsewhere, and how few areas stay on top under different weights.
+
+## Before the talk
+
+- Confirm the length of the slot and whether questions are included.
+- Draw two charts that do not exist yet: the temperature curve (slide 4) and the crown-health comparisons (slide 7).

@@ -16,13 +16,13 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 635,
-      "sha256": "380b46aab560a858be1a04dd3f25f64e00f09fb9d089b882f0dec7e4c9eaa33f"
+      "bytes": 622,
+      "sha256": "88c9c1c23c77c05e9bbeb89b2bd7a78230afc1b64d89647b9734c3e7a86b3588"
     },
     {
       "path": "README.md",
-      "bytes": 5239,
-      "sha256": "aee5c1a730c2a0a47f86764e8998b5d98598dffe7571c5444bec1a06faf3cb48"
+      "bytes": 5963,
+      "sha256": "71ee7b82a8e9080bf22e4dcdd8a54e5e0ed90c04b22fa9faebac63a42879b637"
     },
     {
       "path": "analysis/build_equity_notebook.py",
@@ -61,8 +61,8 @@
     },
     {
       "path": "config/project.toml",
-      "bytes": 7886,
-      "sha256": "a9a2805936c2521a611d1c80ce97fc6325cf270c833704ce6135d210278286d4"
+      "bytes": 8549,
+      "sha256": "0f05d831c025303226f0fbb48d6e63efbff9d6350bb7bad37aa932eb0b05f1c3"
     },
     {
       "path": "data/Berlin_heat_population_data.csv",
@@ -211,8 +211,8 @@
     },
     {
       "path": "docs/analysis_plan.md",
-      "bytes": 15015,
-      "sha256": "01d805d209fa37cc6101dbea375f72c72d69a9ffebe92538327e5722f62eaf4a"
+      "bytes": 9028,
+      "sha256": "539e5a7d758634e8d4c2f95c47e2d3f72b31cab91a58d6ccec7a9ee6b774de7b"
     },
     {
       "path": "docs/proposal/Proposal_Refined_October_2026.pdf",
@@ -221,13 +221,13 @@
     },
     {
       "path": "docs/proposal/README.md",
-      "bytes": 1652,
-      "sha256": "92b122e00c2566f24e97d0ff90efe7a5040a52a07686732ecd3ec081fc6b9529"
+      "bytes": 2456,
+      "sha256": "d73dfb5017dab8306aa64a5a2e527c68dcf6558fda72f070da2582d57adc0ec4"
     },
     {
       "path": "docs/related_literature.md",
-      "bytes": 12591,
-      "sha256": "8f9a842e0ec937d283551f74d5f6ad53d3201d62260fd26aaefd72316a6ba2df"
+      "bytes": 12754,
+      "sha256": "ded78240ccd0627080ac25e94d38411ecb27da1db6f64f2538862d81b6a9094e"
     },
     {
       "path": "docs/rq1_daily_exploratory_protocol.md",
@@ -271,8 +271,8 @@
     },
     {
       "path": "examination/README.md",
-      "bytes": 3254,
-      "sha256": "165e55f382aa061352c63ac4830e26396f03a57579fba803fbb41ee00e940b2b"
+      "bytes": 3230,
+      "sha256": "128f189e04c95dbcf934cc636a31ff6522c5205e1695b572542ec98397b84d2f"
     },
     {
       "path": "examination/analysis_plan_october_2026.md",
@@ -1031,8 +1031,8 @@
     },
     {
       "path": "tests/test_manifest.py",
-      "bytes": 3485,
-      "sha256": "fd63e97e45c2da501efe8668101b973acb7f933ab7f7a13c9c4dc6e022b49098"
+      "bytes": 3486,
+      "sha256": "5d62852d38bfea47b5404ff0995a4b99f5f4b23332dfa3095e7cebb8ebc80a1c"
     },
     {
       "path": "tests/test_ortsteil_lst.py",

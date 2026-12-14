@@ -1,6 +1,6 @@
 # Seminar examination package, October 2026
 
-> This folder preserves the October 2026 seminar examination. The [refined proposal](../docs/proposal/Proposal_Refined_October_2026.pdf) and the [analysis plan](../docs/analysis_plan.md) now govern the thesis.
+> This folder preserves the October 2026 seminar examination. The [current proposal](../docs/proposal/README.md) and the [analysis plan](../docs/analysis_plan.md) now govern the thesis.
 
 **Joseph Carpenter Sheils · Saarland University · M.Sc. Data Science and Artificial Intelligence**
 **Prepared 17 October 2026 as preliminary evidence for project approval**

@@ -1,6 +1,6 @@
 # RQ3 four-year survival test: pre-specified plan, draft of 18 November 2026
 
-**Status: draft.** This plan was written before any tree table from 2020–2024 was available. It is frozen once its SHA-256 is recorded in `config/project.toml` and it is lodged on OSF, both before CityLAB's data arrive. Changes after the freeze go into a dated deviation note. This is the main RQ3 test; the [one-year test](rq3_one_year_survival_protocol.md) was preliminary.
+**Status: draft, conditional on data.** This plan was written before any tree table from 2020–2024 was available. If CityLAB's tables arrive in usable form, the test runs as written here and its result is labelled exploratory, because the plan is not frozen or registered. If they do not, it is described as future work ([analysis plan](analysis_plan.md)). The [one-year test](rq3_one_year_survival_protocol.md) was preliminary.
 
 ## Question
 

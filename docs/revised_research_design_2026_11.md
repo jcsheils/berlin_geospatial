@@ -1,4 +1,6 @@
-# Revised purpose and research questions
+# Revised purpose and research questions, November 2026
+
+> **Background, not the current plan.** Since 14 December 2026 the [analysis plan](analysis_plan.md) sets the questions and their order. Targeting (RQ4) comes next, and the survival and pump designs below are conditional on data. This document keeps their reasoning and feasibility counts.
 
 *Gieß den Kiez citizen tree watering in Berlin · revision of the October 2026 proposal, adopted 9 November 2026*
 
