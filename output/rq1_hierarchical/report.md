@@ -27,6 +27,10 @@ All models converged.
 
 ## Heat, drought and rain
 
+![Logs against maximum temperature and against days without rain](response.png)
+
+The curves come from the same event model, fitted again on 14 December 2026 to obtain the values between the recorded points ([`curves.json`](curves.json), [`analysis/rq1_report.py`](../../analysis/rq1_report.py)). The new fit reproduces every ratio and interval in the tables below.
+
 Ratios relative to a 25 °C day, with 95% intervals.
 
 | Tmax | Events (rate ratio) | Any watering (odds ratio) | Litres on watering days (ratio) |

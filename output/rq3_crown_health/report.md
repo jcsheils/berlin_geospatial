@@ -21,6 +21,8 @@ This report gives the result of the [crown-health plan](../../docs/rq3_crown_hea
 
 Differences are in NDVI unless stated. Unless the row says otherwise, the estimate is the gain from no care to sustained care. Intervals resample planning areas 5,000 times. The comparisons share trees, so they are not independent tests and cannot be counted as votes.
 
+![Every comparison with its 95% interval](comparisons.png)
+
 <!-- results table: written by analysis/rq3_crown_health_report.py -->
 | Comparison | Trees with care | Difference | 95% interval | Interval includes zero |
 | --- | ---: | ---: | --- | --- |
