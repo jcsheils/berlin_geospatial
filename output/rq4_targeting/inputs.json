@@ -1,0 +1,172 @@
+{
+ "note": "Input counts only. No watering data read, no tree ranked.",
+ "population": "Street trees aged 5-19 in 2026, 2026 inventory",
+ "pump_status_date": "2026-07-27 (OpenStreetMap)",
+ "radius_m": 200,
+ "inputs": {
+  "trees": 48825,
+  "trees_without_heat_or_status_class": 438,
+  "by_heat": {
+   "low": {
+    "trees": 20384,
+    "near_working_pump_pct": 19.5
+   },
+   "medium": {
+    "trees": 17570,
+    "near_working_pump_pct": 28.3
+   },
+   "high": {
+    "trees": 10433,
+    "near_working_pump_pct": 51.9
+   }
+  },
+  "by_status": {
+   "low_or_very_low": {
+    "trees": 4392,
+    "near_working_pump_pct": 41.9
+   },
+   "medium_or_high": {
+    "trees": 43995,
+    "near_working_pump_pct": 28.5
+   }
+  },
+  "high_heat_and_low_status": {
+   "trees": 542,
+   "near_working_pump_pct": 50.9,
+   "pct_of_high_heat_trees": 5.2,
+   "pct_of_low_status_trees": 12.3
+  },
+  "pump_access": {
+   "within_m_of_working_pump_pct": {
+    "100": 9.9,
+    "200": 29.4,
+    "300": 47.3
+   },
+   "within_m_counting_unknown_as_working_pct": {
+    "100": 12.2,
+    "200": 36.5,
+    "300": 57.2
+   },
+   "only_a_broken_or_locked_pump_within_200_m": 3116
+  },
+  "municipal_care": {
+   "limit_stated_for_district": 35188,
+   "limit_not_stated": 13637,
+   "past_the_stated_limit": 20617,
+   "past_the_stated_limit_pct_of_stated": 58.6
+  },
+  "planning_areas": {
+   "with_young_street_trees_and_classes": 532,
+   "spearman": {
+    "pump_access_and_heat": 0.39,
+    "pump_access_and_low_social_status": 0.16,
+    "heat_and_low_social_status": 0.13
+   }
+  }
+ },
+ "scale": {
+  "logged_l_per_season_day": 1986,
+  "young_street_trees_le15": 50180,
+  "trees_whose_reference_need_all_logs_would_meet": [
+   139,
+   199
+  ],
+  "trees_watered_per_season": {
+   "min": 1018,
+   "median": 2081.0,
+   "max": 4343
+  },
+  "budgets": {
+   "500": {
+    "reference_need_million_l": [
+     0.7,
+     1.3
+    ],
+    "times_the_water_logged_in_a_season": [
+     0.9,
+     8.1
+    ],
+    "contractor_cost_eur": [
+     35000,
+     78000
+    ],
+    "fewer_removals_a_year": {
+     "estimate": 1.1,
+     "best_case": 4.3,
+     "worst_case": -2.0
+    }
+   },
+   "1000": {
+    "reference_need_million_l": [
+     1.4,
+     2.6
+    ],
+    "times_the_water_logged_in_a_season": [
+     1.8,
+     16.2
+    ],
+    "contractor_cost_eur": [
+     70000,
+     156000
+    ],
+    "fewer_removals_a_year": {
+     "estimate": 2.1,
+     "best_case": 8.6,
+     "worst_case": -4.0
+    }
+   },
+   "2000": {
+    "reference_need_million_l": [
+     2.8,
+     5.2
+    ],
+    "times_the_water_logged_in_a_season": [
+     3.7,
+     32.5
+    ],
+    "contractor_cost_eur": [
+     140000,
+     312000
+    ],
+    "fewer_removals_a_year": {
+     "estimate": 4.2,
+     "best_case": 17.2,
+     "worst_case": -8.0
+    }
+   },
+   "4000": {
+    "reference_need_million_l": [
+     5.6,
+     10.4
+    ],
+    "times_the_water_logged_in_a_season": [
+     7.3,
+     65.0
+    ],
+    "contractor_cost_eur": [
+     280000,
+     624000
+    ],
+    "fewer_removals_a_year": {
+     "estimate": 8.4,
+     "best_case": 34.4,
+     "worst_case": -16.0
+    }
+   }
+  },
+  "break_even_eur_per_tree_and_year": {
+   "estimate": 6.3,
+   "best_case": 25.8,
+   "worst_case": -12.0
+  }
+ },
+ "inputs_sha256": {
+  "data/processed/rq2_pumps/pump_register_osm.csv": "6b6510dbd2b611333a750ee0a1c03b479d932156429b111d8f4276812b1b68d3",
+  "data/spatial/lor_planungsraeume_2021.gpkg": "062a580dc6f9cf12f741a1cde21c116133bc0bd6f237f884f17d2753daf95624",
+  "output/equity/tables/lor_watering_equity_metrics.csv": "35c502e75bdc095bf210ce12ab8dd8e17bd70cd96ae0548f4de143e7f86c1f27",
+  "output/feedback_benchmarks/benchmarks.json": "c7b9f4bb3e16e2e0377eeafbf12164a3563fc9b08547bbcc899bbeae4317970c",
+  "output/rq1_hierarchical/results.json": "2ca026b03f574899c7cab216899c58acca82b9154ecb3c29ee502296caa97d80",
+  "output/rq3_one_year_survival/corrected.json": "b63c85c8b1f2a91304620fd9a35ad1323c2e47bde1e9c44fab87793e8aa022e8",
+  "inventory": "68419dfc94880474c0a47139526f4bd8073d8ed7f2afa8bd35c4098743a241c0"
+ }
+}
