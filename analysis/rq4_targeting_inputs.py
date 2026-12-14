@@ -23,7 +23,7 @@ import pandas as pd
 import pyogrio
 from scipy.spatial import cKDTree
 
-from analysis import care_limits
+from analysis import care_limits, drought_grades
 from analysis.build_feedback_benchmarks import ROOT, sha256
 
 OUT = ROOT / "output/rq4_targeting/inputs.json"
@@ -64,7 +64,7 @@ def street_trees_aged(inventory: Path, youngest: int, oldest: int) -> pd.DataFra
     if sha256(inventory) != expected:
         raise ValueError(f"{inventory} is not the frozen inventory snapshot")
     trees = pyogrio.read_dataframe(
-        inventory, layer="Berlin_trees", columns=["pitid", "source_layer", "pflanzjahr", "bezirk"]
+        inventory, layer="Berlin_trees", columns=["pitid", "source_layer", "pflanzjahr", "bezirk", "art_bot"]
     )
     trees = trees[trees["source_layer"].str.contains("strassenbaeume") & trees["pitid"].notna()]
     trees = trees.drop_duplicates("pitid").set_crs(25833, allow_override=True)
@@ -93,6 +93,7 @@ def add_inputs(trees: gpd.GeoDataFrame) -> pd.DataFrame:
     trees["low_status"] = trees["si_v"].isin(LOW_STATUS).where(trees["si_v"].notna())
     trees["near_pump"] = trees["m_to_working"] <= RADIUS_M
     trees["care_limit"] = trees["bezirk"].map(care_limits.CURRENT)
+    trees["drought_grade"] = drought_grades.grade(trees["art_bot"])
     return trees
 
 
@@ -139,6 +140,10 @@ def count_inputs(trees: pd.DataFrame) -> dict:
             "limit_not_stated": int((~stated).sum()),
             "past_the_stated_limit": int((past & stated).sum()),
             "past_the_stated_limit_pct_of_stated": percent((past & stated).sum(), stated.sum()),
+        },
+        "drought_grade_of_species_pct": {
+            **{str(g): percent(trees["drought_grade"].eq(g).sum(), n) for g in (1, 2, 3, 4)},
+            "not_graded": percent(trees["drought_grade"].isna().sum(), n),
         },
         "planning_areas": {
             "with_young_street_trees_and_classes": len(per_area),

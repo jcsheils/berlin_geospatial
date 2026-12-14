@@ -55,6 +55,13 @@
    "past_the_stated_limit": 29156,
    "past_the_stated_limit_pct_of_stated": 68.1
   },
+  "drought_grade_of_species_pct": {
+   "1": 21.1,
+   "2": 57.0,
+   "3": 3.2,
+   "4": 5.1,
+   "not_graded": 13.6
+  },
   "planning_areas": {
    "with_young_street_trees_and_classes": 532,
    "spearman": {

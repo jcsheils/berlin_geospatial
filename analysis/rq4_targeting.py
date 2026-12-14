@@ -18,6 +18,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+from analysis import drought_grades
 from analysis import rq1_hierarchical as rq1
 from analysis import rq4_targeting_inputs as inputs
 from analysis.build_feedback_benchmarks import ROOT, sha256
@@ -104,7 +105,7 @@ def percent(part: float, whole: float) -> float | None:
 
 def prepare(trees: pd.DataFrame, area_logs: pd.Series, *, radius: int = inputs.RADIUS_M, pump: str = "m_to_working",
             unstated_limit: int | None = None, mitte_limit: int | None = None, need: str = "both", heat_high_only: bool = False,
-            status_steps: bool = False) -> pd.DataFrame:
+            status_steps: bool = False, drought_unrated: float = 0.5) -> pd.DataFrame:
     """Inputs of the rules. The defaults are the design's main definitions."""
     out = trees.copy()
     heat = out["heat"].map(HEAT_SCORE).fillna(0.0)
@@ -114,7 +115,8 @@ def prepare(trees: pd.DataFrame, area_logs: pd.Series, *, radius: int = inputs.R
     if mitte_limit is not None:
         limit = limit.where(out["bezirk"] != "Mitte", mitte_limit)
     past = (out["age"] > limit).astype(float)
-    out["need"] = {"both": (heat + past) / 2, "heat": heat, "past_care": past}[need]
+    sensitive = out["drought_grade"].map(drought_grades.SCORE).astype(float).fillna(drought_unrated)
+    out["need"] = {"both": (heat + past) / 2, "heat": heat, "past_care": past, "with_drought": (heat + past + sensitive) / 3}[need]
     out["near"] = (out[pump] <= radius).astype(float)
     out["low"] = out["si_v"].isin(inputs.LOW_STATUS)
     out["equity"] = out["si_v"].map(STATUS_SCORE).fillna(0.0) if status_steps else out["low"].astype(float)
@@ -136,6 +138,7 @@ def reached(chance: np.ndarray, trees: pd.DataFrame) -> dict:
         "high_heat_pct": percent(chance[high & classed].sum(), chance[classed].sum()),
         "past_municipal_care_pct": percent(chance[past].sum(), total),
         "near_working_pump_pct": percent(chance[trees["near"].to_numpy() == 1].sum(), total),
+        "drought_sensitive_species_pct": percent(chance[trees["drought_grade"].ge(3).fillna(False).to_numpy(bool)].sum(), total),
         "low_status_pct": percent(chance[trees["low"].to_numpy(bool) & classed].sum(), chance[classed].sum()),
         "planning_areas_reached": round(float((1 - np.exp(missed)).sum())),
         "largest_district": district.index[0],
@@ -237,6 +240,8 @@ ALTERNATIVES = {
     "mitte_waters_to_10_years": ({"mitte_limit": 10}, ("need_first", "combined")),
     "need_is_heat_only": ({"need": "heat"}, ("need_first", "combined")),
     "need_is_past_care_only": ({"need": "past_care"}, ("need_first", "combined")),
+    "need_with_drought_sensitivity": ({"need": "with_drought"}, ("need_first", "combined")),
+    "the_same_ungraded_species_sensitive": ({"need": "with_drought", "drought_unrated": 1.0}, ("need_first", "combined")),
     "pump_within_100_m": ({"radius": 100}, ("water_nearby_first", "water_missing_first", "combined")),
     "pump_within_300_m": ({"radius": 300}, ("water_nearby_first", "water_missing_first", "combined")),
     "unknown_pumps_work": ({"pump": "m_to_working_or_unknown"},

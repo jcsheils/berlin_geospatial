@@ -42,7 +42,7 @@ Every rule supports the same number of trees, drawn from the 48,825 street trees
 | --- | --- | --- |
 | Heat | Thermal burden of the planning area (Environmental Justice Atlas 2023/24): low 0, medium 0.5, high 1 | Cut-off at high only |
 | Past municipal care | 1 if older than the district's [stated limit](municipal_care_limits.md) (5 to 12 years) | Two districts state no limit: assume 10, then 12. Mitte at 10 instead of 5 |
-| Need | Mean of heat and past municipal care | Each alone; add sealed pits and genus drought sensitivity once those data are in the repository |
+| Need | Mean of heat and past municipal care | Each alone; drought sensitivity of the species as a third part ([grades](../analysis/drought_grades.py)). Sealed pits: no open data found |
 | Water nearby | Working pump within 200 m, straight line | 100 m and 300 m; unknown status counted as working |
 | Equity | Low or very low status in the social monitoring (MSS 2025) | The status score in place of the cut-off |
 
@@ -98,7 +98,7 @@ This makes the targeting question answerable now, whatever the survival analysis
 
 ## What it cannot show
 
-- Whether support makes more people water. No lever's effect has been measured; the pump analysis would be the first.
+- Whether support makes more people water. The first test of a lever, [pump repairs and failures](../output/rq2_pump_changes/report.md), is inconclusive.
 - Whether the trees chosen survive longer.
 - A delivery plan: distances are straight lines, and heat and status are area averages.
 
@@ -109,4 +109,6 @@ This makes the targeting question answerable now, whatever the survival analysis
 3. Checks: done.
 4. Report: done ([comparison](../output/rq4_targeting/comparison.md)), recorded in the [results register](results_register.md).
 5. Care limits corrected and comparison rerun: done.
-6. Open: confirm the limits of Spandau, Marzahn-Hellersdorf and Mitte; add sealed pits and drought sensitivity once those data are available.
+6. Drought sensitivity of species added as a check: done.
+7. Scale-up, retargeting and break-even: done ([scenarios](../output/rq4_targeting/scenarios.md)).
+8. Open: confirm the limits of Spandau, Marzahn-Hellersdorf and Mitte. Sealed pits would need district records.

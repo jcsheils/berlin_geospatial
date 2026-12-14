@@ -33,4 +33,4 @@ These counts show which inputs the [RQ4 design](../../docs/rq4_targeting_design.
 
 - Heat and status are area classes, so trees in one planning area share them.
 - A pump counts as working if OpenStreetMap says so; the status may be out of date.
-- Sealed tree pits and the drought sensitivity of each genus are not in the repository yet.
+- No open data on sealed tree pits were found. Species drought grades cover 86% of these trees: 78% are graded suitable for dry sites, 8% poorly suited, 14% not graded ([sources](../../analysis/drought_grades.py)).

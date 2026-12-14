@@ -151,7 +151,7 @@ def contrast(frame: pd.DataFrame, younger: tuple, older: tuple, outcome: str = "
     without = {name: round(float(difference(size[district != name].sum(axis=0), total[district != name].sum(axis=0))), 2)
                for name in sorted(set(district)) }
     return {
-        "unit": OUTCOMES[outcome],
+        "unit": OUTCOMES.get(outcome, "percentage points"),
         "stop_at_10": {"younger": round(float(mean[2]), 2), "older": round(float(mean[3]), 2)},
         "go_on_to_12": {"younger": round(float(mean[0]), 2), "older": round(float(mean[1]), 2)},
         "tree_seasons": [int(v) for v in size.sum(axis=0)], "planning_areas": len(size),

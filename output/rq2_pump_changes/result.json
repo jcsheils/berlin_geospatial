@@ -1,0 +1,447 @@
+{
+ "note": "Exploratory. Dates are those on which OpenStreetMap users recorded the change, not official repair dates.",
+ "size_of_interest_ratio": 1.25,
+ "radius_m": 200.0,
+ "weeks": 8,
+ "detectable": {
+  "short_run": {
+   "changes": 256,
+   "draws_used": 2000,
+   "waterings_expected": 723,
+   "centre_ratio": 0.99,
+   "spread_log": 0.222,
+   "smallest_detectable_ratio": 1.86,
+   "middle_95_pct": [
+    0.64,
+    1.51
+   ]
+  },
+  "next_season": {
+   "changes": 172,
+   "draws_used": 2000,
+   "waterings_expected": 1120,
+   "centre_ratio": 1.04,
+   "spread_log": 0.302,
+   "smallest_detectable_ratio": 2.33,
+   "middle_95_pct": [
+    0.57,
+    1.88
+   ]
+  }
+ },
+ "short_run": {
+  "all": {
+   "changes": 256,
+   "pumps": 244,
+   "trees": 19898,
+   "before_after": [
+    360,
+    301
+   ],
+   "changes_with_any_log": 72,
+   "largest_change_share_pct": 16,
+   "expected_after_without_effect": 288.7,
+   "ratio_with_against_without_pump": 1.22,
+   "ci95": [
+    0.79,
+    1.86
+   ],
+   "standard_error_log": 0.216
+  },
+  "repairs": {
+   "changes": 127,
+   "pumps": 127,
+   "trees": 9605,
+   "before_after": [
+    253,
+    205
+   ],
+   "changes_with_any_log": 44,
+   "largest_change_share_pct": 23,
+   "expected_after_without_effect": 159.8,
+   "ratio_with_against_without_pump": 1.31,
+   "ci95": [
+    0.72,
+    2.24
+   ],
+   "standard_error_log": 0.294
+  },
+  "failures": {
+   "changes": 129,
+   "pumps": 129,
+   "trees": 10293,
+   "before_after": [
+    107,
+    96
+   ],
+   "changes_with_any_log": 28,
+   "largest_change_share_pct": 12,
+   "expected_after_without_effect": 128.9,
+   "ratio_with_against_without_pump": 1.03,
+   "ci95": [
+    0.59,
+    1.81
+   ],
+   "standard_error_log": 0.288
+  },
+  "trees_watered_instead_of_waterings": {
+   "changes": 256,
+   "pumps": 244,
+   "trees": 19898,
+   "before_after": [
+    125,
+    119
+   ],
+   "changes_with_any_log": 72,
+   "largest_change_share_pct": 9,
+   "expected_after_without_effect": 116.0,
+   "ratio_with_against_without_pump": 1.23,
+   "ci95": [
+    0.84,
+    1.74
+   ],
+   "standard_error_log": 0.184
+  }
+ },
+ "next_season": {
+  "all": {
+   "changes": 172,
+   "pumps": 171,
+   "trees": 12972,
+   "before_after": [
+    475,
+    402
+   ],
+   "changes_with_any_log": 59,
+   "largest_change_share_pct": 11,
+   "expected_after_without_effect": 369.2,
+   "ratio_with_against_without_pump": 1.2,
+   "ci95": [
+    0.78,
+    1.93
+   ],
+   "standard_error_log": 0.23
+  },
+  "repairs": {
+   "changes": 98,
+   "pumps": 98,
+   "trees": 7019,
+   "before_after": [
+    265,
+    312
+   ],
+   "changes_with_any_log": 35,
+   "largest_change_share_pct": 16,
+   "expected_after_without_effect": 266.1,
+   "ratio_with_against_without_pump": 1.18,
+   "ci95": [
+    0.7,
+    2.21
+   ],
+   "standard_error_log": 0.289
+  },
+  "failures": {
+   "changes": 74,
+   "pumps": 74,
+   "trees": 5953,
+   "before_after": [
+    210,
+    90
+   ],
+   "changes_with_any_log": 24,
+   "largest_change_share_pct": 16,
+   "expected_after_without_effect": 103.1,
+   "ratio_with_against_without_pump": 1.26,
+   "ci95": [
+    0.55,
+    2.94
+   ],
+   "standard_error_log": 0.423
+  },
+  "trees_watered_instead_of_waterings": {
+   "changes": 172,
+   "pumps": 171,
+   "trees": 12972,
+   "before_after": [
+    148,
+    129
+   ],
+   "changes_with_any_log": 59,
+   "largest_change_share_pct": 14,
+   "expected_after_without_effect": 110.5,
+   "ratio_with_against_without_pump": 1.25,
+   "ci95": [
+    0.78,
+    1.83
+   ],
+   "standard_error_log": 0.216
+  }
+ },
+ "checks_short_run": {
+  "another_working_pump_stays": {
+   "changes": 177,
+   "pumps": 167,
+   "trees": 10012,
+   "before_after": [
+    311,
+    236
+   ],
+   "changes_with_any_log": 42,
+   "largest_change_share_pct": 23,
+   "expected_after_without_effect": 250.5,
+   "ratio_with_against_without_pump": 1.0,
+   "ci95": [
+    0.56,
+    1.93
+   ],
+   "standard_error_log": 0.3
+  },
+  "same_pumps_8_weeks_too_early": {
+   "changes": 227,
+   "pumps": 215,
+   "trees": 20252,
+   "before_after": [
+    350,
+    504
+   ],
+   "changes_with_any_log": 72,
+   "largest_change_share_pct": 16,
+   "expected_after_without_effect": 487.8,
+   "ratio_with_against_without_pump": 0.87,
+   "ci95": [
+    0.65,
+    1.14
+   ],
+   "standard_error_log": 0.144
+  },
+  "within_100_m": {
+   "changes": 251,
+   "pumps": 238,
+   "trees": 8921,
+   "before_after": [
+    234,
+    289
+   ],
+   "changes_with_any_log": 45,
+   "largest_change_share_pct": 18,
+   "expected_after_without_effect": 133.3,
+   "ratio_with_against_without_pump": 2.28,
+   "ci95": [
+    0.9,
+    4.56
+   ],
+   "standard_error_log": 0.422
+  },
+  "backed_by_same_day_check": {
+   "changes": 212,
+   "pumps": 204,
+   "trees": 16525,
+   "before_after": [
+    290,
+    252
+   ],
+   "changes_with_any_log": 61,
+   "largest_change_share_pct": 20,
+   "expected_after_without_effect": 248.0,
+   "ratio_with_against_without_pump": 1.44,
+   "ci95": [
+    0.89,
+    2.25
+   ],
+   "standard_error_log": 0.234
+  },
+  "comparison_in_same_district": {
+   "changes": 221,
+   "pumps": 212,
+   "trees": 17263,
+   "before_after": [
+    309,
+    286
+   ],
+   "changes_with_any_log": 63,
+   "largest_change_share_pct": 18,
+   "expected_after_without_effect": 307.9,
+   "ratio_with_against_without_pump": 1.27,
+   "ci95": [
+    0.75,
+    2.1
+   ],
+   "standard_error_log": 0.268
+  }
+ },
+ "checks_next_season": {
+  "another_working_pump_stays": {
+   "changes": 111,
+   "pumps": 110,
+   "trees": 6505,
+   "before_after": [
+    467,
+    372
+   ],
+   "changes_with_any_log": 45,
+   "largest_change_share_pct": 16,
+   "expected_after_without_effect": 310.2,
+   "ratio_with_against_without_pump": 0.98,
+   "ci95": [
+    0.37,
+    2.19
+   ],
+   "standard_error_log": 0.459
+  },
+  "within_100_m": {
+   "changes": 167,
+   "pumps": 166,
+   "trees": 6004,
+   "before_after": [
+    279,
+    283
+   ],
+   "changes_with_any_log": 35,
+   "largest_change_share_pct": 18,
+   "expected_after_without_effect": 289.5,
+   "ratio_with_against_without_pump": 0.91,
+   "ci95": [
+    0.36,
+    2.38
+   ],
+   "standard_error_log": 0.477
+  },
+  "comparison_in_same_district": {
+   "changes": 164,
+   "pumps": 163,
+   "trees": 12351,
+   "before_after": [
+    475,
+    396
+   ],
+   "changes_with_any_log": 57,
+   "largest_change_share_pct": 11,
+   "expected_after_without_effect": 409.8,
+   "ratio_with_against_without_pump": 1.1,
+   "ci95": [
+    0.74,
+    1.71
+   ],
+   "standard_error_log": 0.215
+  }
+ },
+ "profile_four_week_steps": [
+  {
+   "weeks_from_change": [
+    -12,
+    -8
+   ],
+   "changes": 196,
+   "pumps": 185,
+   "trees": 17960,
+   "before_after": [
+    219,
+    215
+   ],
+   "changes_with_any_log": 55,
+   "largest_change_share_pct": 15,
+   "expected_after_without_effect": 153.1,
+   "ratio_with_against_without_pump": 1.64,
+   "ci95": [
+    1.09,
+    2.34
+   ],
+   "standard_error_log": 0.193
+  },
+  {
+   "weeks_from_change": [
+    -8,
+    -4
+   ],
+   "changes": 245,
+   "pumps": 230,
+   "trees": 21914,
+   "before_after": [
+    231,
+    284
+   ],
+   "changes_with_any_log": 58,
+   "largest_change_share_pct": 15,
+   "expected_after_without_effect": 190.6,
+   "ratio_with_against_without_pump": 1.37,
+   "ci95": [
+    0.82,
+    2.01
+   ],
+   "standard_error_log": 0.231
+  },
+  {
+   "weeks_from_change": [
+    0,
+    4
+   ],
+   "changes": 246,
+   "pumps": 234,
+   "trees": 19139,
+   "before_after": [
+    191,
+    162
+   ],
+   "changes_with_any_log": 58,
+   "largest_change_share_pct": 16,
+   "expected_after_without_effect": 145.8,
+   "ratio_with_against_without_pump": 1.2,
+   "ci95": [
+    0.71,
+    2.0
+   ],
+   "standard_error_log": 0.264
+  },
+  {
+   "weeks_from_change": [
+    4,
+    8
+   ],
+   "changes": 157,
+   "pumps": 154,
+   "trees": 11952,
+   "before_after": [
+    84,
+    88
+   ],
+   "changes_with_any_log": 28,
+   "largest_change_share_pct": 14,
+   "expected_after_without_effect": 63.5,
+   "ratio_with_against_without_pump": 0.74,
+   "ci95": [
+    0.35,
+    1.19
+   ],
+   "standard_error_log": 0.3
+  },
+  {
+   "weeks_from_change": [
+    8,
+    12
+   ],
+   "changes": 98,
+   "pumps": 98,
+   "trees": 6590,
+   "before_after": [
+    34,
+    70
+   ],
+   "changes_with_any_log": 13,
+   "largest_change_share_pct": 32,
+   "expected_after_without_effect": 51.9,
+   "ratio_with_against_without_pump": 1.35,
+   "ci95": [
+    0.56,
+    3.51
+   ],
+   "standard_error_log": 0.474
+  }
+ ],
+ "inputs_sha256": {
+  "data/processed/rq2_pumps/pump_register_osm.csv": "6b6510dbd2b611333a750ee0a1c03b479d932156429b111d8f4276812b1b68d3",
+  "data/processed/rq2_pumps/pump_status_changes_osm.csv": "e67c7b86ba9af9e4c327c03554b5f227758aefc2d5512f5d78345c19e5ea1858",
+  "data/raw/tree_inventory/trees_2025_gbif.csv.gz": "d4c739f84c393584e4dccfb2168ca20346adb42fd3c0668c768c315c26bb86ad",
+  "raw_logs": "ba529100146dea90ee33700780da54ca296f9f23ab7b328f6f1a53fc4c136030",
+  "inventory": "68419dfc94880474c0a47139526f4bd8073d8ed7f2afa8bd35c4098743a241c0"
+ }
+}

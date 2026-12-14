@@ -1,0 +1,325 @@
+{
+ "note": "Exploratory. One year of removals, 2025 to 2026, for any reason.",
+ "size_of_interest_pp": 0.5,
+ "design": {
+  "near_working_pump_pct": 30.2,
+  "pumps": {
+   "main_ages_0_15": {
+    "treated": 10642,
+    "treated_without_matching_control": 3569,
+    "controls": 15803,
+    "effective_controls": 3100.6,
+    "strata": 1562,
+    "planning_areas": 393,
+    "mde_pp_design_effect_1_and_2": [
+     0.7,
+     0.99
+    ]
+   },
+   "older_trees_16_40": {
+    "treated": 33610,
+    "treated_without_matching_control": 5774,
+    "controls": 62684,
+    "effective_controls": 8487.0,
+    "strata": 4663,
+    "planning_areas": 453,
+    "mde_pp_design_effect_1_and_2": [
+     0.42,
+     0.6
+    ]
+   },
+   "past_municipal_watering": {
+    "treated": 3836,
+    "treated_without_matching_control": 1491,
+    "controls": 5975,
+    "effective_controls": 1182.7,
+    "strata": 592,
+    "planning_areas": 267,
+    "mde_pp_design_effect_1_and_2": [
+     1.14,
+     1.61
+    ]
+   },
+   "only_broken_against_working": {
+    "treated": 2310,
+    "treated_without_matching_control": 1294,
+    "controls": 4038,
+    "effective_controls": 827.5,
+    "strata": 615,
+    "planning_areas": 209,
+    "mde_pp_design_effect_1_and_2": [
+     1.38,
+     1.96
+    ]
+   },
+   "matched_on_genus_too": {
+    "treated": 7665,
+    "treated_without_matching_control": 6546,
+    "controls": 9305,
+    "effective_controls": 2437.7,
+    "strata": 1825,
+    "planning_areas": 375,
+    "mde_pp_design_effect_1_and_2": [
+     0.79,
+     1.12
+    ]
+   }
+  },
+  "care_limit": {
+   "main_9_10_to_11_12": {
+    "trees_go_on_younger_older_stop_younger_older": [
+     493,
+     1010,
+     1425,
+     2280
+    ],
+    "districts": 6,
+    "mde_pp_by_design_effect": {
+     "1": 2.2,
+     "2": 3.12
+    }
+   },
+   "november_bands_8_10_to_11_13": {
+    "trees_go_on_younger_older_stop_younger_older": [
+     901,
+     1330,
+     2441,
+     4129
+    ],
+    "districts": 6,
+    "mde_pp_by_design_effect": {
+     "1": 1.71,
+     "2": 2.42
+    }
+   },
+   "two_years_earlier_7_8_to_9_10": {
+    "trees_go_on_younger_older_stop_younger_older": [
+     639,
+     493,
+     1845,
+     1425
+    ],
+    "districts": 6,
+    "mde_pp_by_design_effect": {
+     "1": 2.38,
+     "2": 3.36
+    }
+   }
+  }
+ },
+ "pumps": {
+  "main_ages_0_15": {
+   "treated": 10642,
+   "treated_without_matching_control": 3569,
+   "controls": 15803,
+   "effective_controls": 3100.6,
+   "strata": 1562,
+   "planning_areas": 393,
+   "mde_pp_design_effect_1_and_2": [
+    0.7,
+    0.99
+   ],
+   "removals_treated": 106,
+   "risk_treated_pct": 1.0,
+   "risk_matched_control_pct": 1.16,
+   "risk_difference_pp": -0.16,
+   "ci95_pp_cluster_bootstrap": [
+    -0.61,
+    0.24
+   ]
+  },
+  "older_trees_16_40": {
+   "treated": 33610,
+   "treated_without_matching_control": 5774,
+   "controls": 62684,
+   "effective_controls": 8487.0,
+   "strata": 4663,
+   "planning_areas": 453,
+   "mde_pp_design_effect_1_and_2": [
+    0.42,
+    0.6
+   ],
+   "removals_treated": 481,
+   "risk_treated_pct": 1.43,
+   "risk_matched_control_pct": 1.39,
+   "risk_difference_pp": 0.04,
+   "ci95_pp_cluster_bootstrap": [
+    -0.27,
+    0.35
+   ]
+  },
+  "past_municipal_watering": {
+   "treated": 3836,
+   "treated_without_matching_control": 1491,
+   "controls": 5975,
+   "effective_controls": 1182.7,
+   "strata": 592,
+   "planning_areas": 267,
+   "mde_pp_design_effect_1_and_2": [
+    1.14,
+    1.61
+   ],
+   "removals_treated": 31,
+   "risk_treated_pct": 0.81,
+   "risk_matched_control_pct": 1.25,
+   "risk_difference_pp": -0.44,
+   "ci95_pp_cluster_bootstrap": [
+    -1.19,
+    0.24
+   ]
+  },
+  "only_broken_against_working": {
+   "treated": 2310,
+   "treated_without_matching_control": 1294,
+   "controls": 4038,
+   "effective_controls": 827.5,
+   "strata": 615,
+   "planning_areas": 209,
+   "mde_pp_design_effect_1_and_2": [
+    1.38,
+    1.96
+   ],
+   "removals_treated": 28,
+   "risk_treated_pct": 1.21,
+   "risk_matched_control_pct": 1.27,
+   "risk_difference_pp": -0.06,
+   "ci95_pp_cluster_bootstrap": [
+    -1.09,
+    0.75
+   ]
+  },
+  "matched_on_genus_too": {
+   "treated": 7665,
+   "treated_without_matching_control": 6546,
+   "controls": 9305,
+   "effective_controls": 2437.7,
+   "strata": 1825,
+   "planning_areas": 375,
+   "mde_pp_design_effect_1_and_2": [
+    0.79,
+    1.12
+   ],
+   "removals_treated": 60,
+   "risk_treated_pct": 0.78,
+   "risk_matched_control_pct": 1.18,
+   "risk_difference_pp": -0.4,
+   "ci95_pp_cluster_bootstrap": [
+    -0.83,
+    0.01
+   ]
+  }
+ },
+ "care_limit": {
+  "main_9_10_to_11_12": {
+   "unit": "percentage points",
+   "stop_at_10": {
+    "younger": 1.61,
+    "older": 1.45
+   },
+   "go_on_to_12": {
+    "younger": 1.83,
+    "older": 1.49
+   },
+   "tree_seasons": [
+    493,
+    1010,
+    1425,
+    2280
+   ],
+   "planning_areas": 231,
+   "estimate": 0.17,
+   "ci95": [
+    -2.05,
+    2.46
+   ],
+   "standard_error": 1.153,
+   "leaving_out_one_district": {
+    "Friedrichshain-Kreuzberg": 1.12,
+    "Lichtenberg": 0.76,
+    "Neukölln": 0.25,
+    "Reinickendorf": 0.31,
+    "Tempelhof-Schöneberg": -3.32,
+    "Treptow-Köpenick": -0.6
+   }
+  },
+  "november_bands_8_10_to_11_13": {
+   "unit": "percentage points",
+   "stop_at_10": {
+    "younger": 1.11,
+    "older": 1.36
+   },
+   "go_on_to_12": {
+    "younger": 1.55,
+    "older": 2.03
+   },
+   "tree_seasons": [
+    901,
+    1330,
+    2441,
+    4129
+   ],
+   "planning_areas": 240,
+   "estimate": -0.23,
+   "ci95": [
+    -2.04,
+    1.36
+   ],
+   "standard_error": 0.864,
+   "leaving_out_one_district": {
+    "Friedrichshain-Kreuzberg": 0.71,
+    "Lichtenberg": -0.03,
+    "Neukölln": -0.13,
+    "Reinickendorf": -0.23,
+    "Tempelhof-Schöneberg": -3.96,
+    "Treptow-Köpenick": -0.55
+   }
+  },
+  "two_years_earlier_7_8_to_9_10": {
+   "unit": "percentage points",
+   "stop_at_10": {
+    "younger": 0.87,
+    "older": 1.61
+   },
+   "go_on_to_12": {
+    "younger": 1.56,
+    "older": 1.83
+   },
+   "tree_seasons": [
+    639,
+    493,
+    1845,
+    1425
+   ],
+   "planning_areas": 225,
+   "estimate": 0.49,
+   "ci95": [
+    -1.54,
+    2.54
+   ],
+   "standard_error": 1.052,
+   "leaving_out_one_district": {
+    "Friedrichshain-Kreuzberg": -0.12,
+    "Lichtenberg": 0.57,
+    "Neukölln": 0.59,
+    "Reinickendorf": 0.75,
+    "Tempelhof-Schöneberg": 2.17,
+    "Treptow-Köpenick": -0.07
+   }
+  }
+ },
+ "removed_by_age_pct": {
+  "0-3": 1.73,
+  "4-6": 1.48,
+  "7-8": 1.1,
+  "9-10": 1.58,
+  "11-12": 1.26,
+  "13-15": 1.64,
+  "16-40": 1.58
+ },
+ "inputs_sha256": {
+  "data/processed/rq2_pumps/pump_register_osm.csv": "6b6510dbd2b611333a750ee0a1c03b479d932156429b111d8f4276812b1b68d3",
+  "data/processed/rq2_pumps/pump_status_changes_osm.csv": "e67c7b86ba9af9e4c327c03554b5f227758aefc2d5512f5d78345c19e5ea1858",
+  "data/raw/tree_inventory/trees_2025_gbif.csv.gz": "d4c739f84c393584e4dccfb2168ca20346adb42fd3c0668c768c315c26bb86ad",
+  "inventory": "68419dfc94880474c0a47139526f4bd8073d8ed7f2afa8bd35c4098743a241c0"
+ }
+}

@@ -106,6 +106,10 @@ Need first with this minimum is the simplest way to improve on today's pattern: 
 | Need is heat alone: combined | 90% | 46% | 64% | 98% | 70% |
 | Need is past municipal care alone: need first | 26% | 26% | 100% | 31% | 7% |
 | Need is past municipal care alone: combined | 73% | 29% | 96% | 95% | 60% |
+| Need also counts drought-sensitive species: need first | 65% | 90% | 100% | 47% | 5% |
+| Need also counts drought-sensitive species: combined | 79% | 24% | 60% | 99% | 90% |
+| The same, ungraded species count as sensitive: need first | 37% | 91% | 100% | 49% | 6% |
+| The same, ungraded species count as sensitive: combined | 81% | 25% | 62% | 99% | 89% |
 | Pump within 100 m: water nearby first | 34% | 40% | 62% | 100% | 15% |
 | Pump within 100 m: water missing first | 78% | 19% | 60% | 22% | 8% |
 | Pump within 100 m: combined | 44% | 72% | 85% | 92% | 47% |
@@ -122,6 +126,7 @@ Need first with this minimum is the simplest way to improve on today's pattern: 
 <!-- end alternatives -->
 
 - **The care limits now matter little.** Only Spandau and Marzahn-Hellersdorf state none; assuming 10 or 12 years there moves less than 1% of need-first support. Mitte's limit of 5 years dates from 2020. If Mitte watered to 10 years, 14% of need-first support would move and its share would fall from 39% to 29%.
+- **Drought-sensitive species change the trees, not the pattern.** With species sensitivity as a third part of need, 35% of need-first support moves to other trees. Who is reached stays much the same: 90% high heat, 100% past care, 5% low status. Drought-sensitive species rise from 9% to 44% of supported trees.
 - **The combined rule is the most fragile.** Depending on the definition, low-status areas receive 46–100% of its support and high-heat areas 21–72%. It should not be presented as a neutral compromise.
 - **The pump radius matters.** At 100 m, only a third of the water nearby support stays with the same trees.
 - **Today's pattern shifts between years.** With 2025 alone, 37% of support falls in high-heat areas instead of 47%. The low-status share is 5.5–8.8% in every version, always below the 9.1% of an even spread.
@@ -138,9 +143,10 @@ With 500, 1,000 or 4,000 trees, the single-aim rules reach the same groups in ne
 ## Limits
 
 - **Logs are not all care.** Today's pattern is where care is logged, not where all care happens.
-- **Expected reach is not delivery.** The rules assume that support can be placed at any tree. No lever's effect on watering has been measured.
+- **Expected reach is not delivery.** The rules assume that support can be placed at any tree. The one lever tested so far, [pump repairs](../rq2_pump_changes/report.md), gave an inconclusive result.
 - **Area averages and straight lines.** Heat and status describe planning areas, and pump distance ignores streets. Pump status is from 27 July 2026.
-- **Need leaves out** soil moisture, sealed tree pits and the drought sensitivity of each genus.
+- **Need leaves out** soil moisture and sealed tree pits. No open data on single pits were found: the city's [sealing map of 2021](https://gdi.berlin.de/data/ua_versiegelung_2021/docs/Datenformatbeschreibung_versiegelung2021.pdf) covers building blocks without their streets, and street surfaces as surveyed in 2014.
+- **Drought sensitivity is a check, not part of the main definition.** It rests on [published species grades](../../analysis/drought_grades.py), mainly the Klima-Arten-Matrix of Roloff, Bonn and Gillner (2008). They rate established trees on dry sites, not young ones. 86% of young street trees have a graded species; 8% have one graded as poorly suited to drought.
 
 ## Is today's pattern what volunteers do for young trees?
 

@@ -18,6 +18,7 @@ def example() -> pd.DataFrame:
         "m_to_not_working": [400, 100, 400, 400, 120],
         "age": [8, 12, 11, 15, 9],
         "care_limit": [10, 10, 12, np.nan, 10],
+        "drought_grade": pd.array([1, 2, 2, 4, None], dtype="Float64"),
     })
     trees["near_pump"] = trees["m_to_working"] <= t.RADIUS_M
     return trees
@@ -34,6 +35,7 @@ class CountTest(unittest.TestCase):
         self.assertEqual(out["pump_access"]["only_a_broken_or_locked_pump_within_200_m"], 2)
         self.assertEqual(out["municipal_care"]["past_the_stated_limit"], 1)
         self.assertEqual(out["municipal_care"]["limit_not_stated"], 1)
+        self.assertEqual(out["drought_grade_of_species_pct"], {"1": 20.0, "2": 40.0, "3": 0.0, "4": 20.0, "not_graded": 20.0})
 
 
 class RecordTest(unittest.TestCase):

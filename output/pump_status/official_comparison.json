@@ -1,0 +1,128 @@
+{
+ "note": "Totals only; the official list cannot be matched pump by pump.",
+ "totals": {
+  "official_working": 1536,
+  "official_not_working": 435,
+  "osm_working": 1178,
+  "osm_not_working": 368,
+  "osm_unknown": 396
+ },
+ "not_working_pct": {
+  "official": 22.1,
+  "osm_among_known": 23.8
+ },
+ "districts_spearman_not_working_pct": 0.61,
+ "districts": {
+  "Spandau": {
+   "official_working": 95,
+   "official_not_working": 26,
+   "osm_working": 53,
+   "osm_not_working": 8,
+   "osm_unknown": 54,
+   "official_not_working_pct": 21.5,
+   "osm_not_working_pct": 13.1
+  },
+  "Charlottenburg-Wilmersdorf": {
+   "official_working": 175,
+   "official_not_working": 40,
+   "osm_working": 115,
+   "osm_not_working": 37,
+   "osm_unknown": 65,
+   "official_not_working_pct": 18.6,
+   "osm_not_working_pct": 24.3
+  },
+  "Friedrichshain-Kreuzberg": {
+   "official_working": 120,
+   "official_not_working": 26,
+   "osm_working": 106,
+   "osm_not_working": 16,
+   "osm_unknown": 15,
+   "official_not_working_pct": 17.8,
+   "osm_not_working_pct": 13.1
+  },
+  "Lichtenberg": {
+   "official_working": 60,
+   "official_not_working": 27,
+   "osm_working": 42,
+   "osm_not_working": 11,
+   "osm_unknown": 36,
+   "official_not_working_pct": 31.0,
+   "osm_not_working_pct": 20.8
+  },
+  "Pankow": {
+   "official_working": 113,
+   "official_not_working": 17,
+   "osm_working": 92,
+   "osm_not_working": 17,
+   "osm_unknown": 22,
+   "official_not_working_pct": 13.1,
+   "osm_not_working_pct": 15.6
+  },
+  "Tempelhof-Schöneberg": {
+   "official_working": 199,
+   "official_not_working": 46,
+   "osm_working": 141,
+   "osm_not_working": 27,
+   "osm_unknown": 71,
+   "official_not_working_pct": 18.8,
+   "osm_not_working_pct": 16.1
+  },
+  "Steglitz-Zehlendorf": {
+   "official_working": 119,
+   "official_not_working": 96,
+   "osm_working": 110,
+   "osm_not_working": 103,
+   "osm_unknown": 0,
+   "official_not_working_pct": 44.7,
+   "osm_not_working_pct": 48.4
+  },
+  "Reinickendorf": {
+   "official_working": 154,
+   "official_not_working": 25,
+   "osm_working": 109,
+   "osm_not_working": 21,
+   "osm_unknown": 50,
+   "official_not_working_pct": 14.0,
+   "osm_not_working_pct": 16.2
+  },
+  "Marzahn-Hellersdorf": {
+   "official_working": 98,
+   "official_not_working": 21,
+   "osm_working": 47,
+   "osm_not_working": 13,
+   "osm_unknown": 52,
+   "official_not_working_pct": 17.6,
+   "osm_not_working_pct": 21.7
+  },
+  "Mitte": {
+   "official_working": 165,
+   "official_not_working": 55,
+   "osm_working": 166,
+   "osm_not_working": 44,
+   "osm_unknown": 1,
+   "official_not_working_pct": 25.0,
+   "osm_not_working_pct": 21.0
+  },
+  "Neukölln": {
+   "official_working": 144,
+   "official_not_working": 51,
+   "osm_working": 134,
+   "osm_not_working": 62,
+   "osm_unknown": 1,
+   "official_not_working_pct": 26.2,
+   "osm_not_working_pct": 31.6
+  },
+  "Treptow-Köpenick": {
+   "official_working": 94,
+   "official_not_working": 5,
+   "osm_working": 63,
+   "osm_not_working": 9,
+   "osm_unknown": 29,
+   "official_not_working_pct": 5.1,
+   "osm_not_working_pct": 12.5
+  }
+ },
+ "inputs_sha256": {
+  "data/processed/rq2_pumps/pump_register_osm.csv": "6b6510dbd2b611333a750ee0a1c03b479d932156429b111d8f4276812b1b68d3"
+ }
+}

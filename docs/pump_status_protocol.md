@@ -1,6 +1,8 @@
 # Street-pump status panel — protocol, 15 November 2026
 
 This note documents the treatment side of the RQ2 street-pump design ([revised research design](revised_research_design_2026_11.md), RQ2 item 1; [analysis plan](analysis_plan.md), "Street pumps"). It builds a dated status history for Berlin's street pumps from OpenStreetMap, with design-feasibility counts.
+**Update, 14 December 2026.** Outcomes have since been joined in an exploratory study of [repairs and failures](../output/rq2_pump_changes/report.md), run without registration. The status was also compared with the [city's own count](../output/pump_status/official_comparison.json). The rest of this note describes the build as of November.
+
 - **No outcomes.** The build reads no watering logs, joins no pump status to watering, and computes no watering outcome near pumps. It reads no tree ages.
 - **Registration.** The pump design and its smallest effect of interest can therefore still be registered before any outcome is examined.
 - **Enforcement.** A unit test checks that the module refers to none of the watering or age fields.

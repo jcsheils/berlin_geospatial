@@ -1,6 +1,6 @@
 # Thesis proposal
 
-**Current:** [Proposal_December_2026.pdf](Proposal_December_2026.pdf) (15 pages, SHA-256 `b7e50c83826f45f7c5fb193a6e06d33b8c67393fdffde184a51b9bef44455aaa`), with its [editable Word source](Proposal_December_2026.docx). It asks the same questions as the [analysis plan](../analysis_plan.md). If the two ever differ, the analysis plan is newer.
+**Current:** [Proposal_December_2026.pdf](Proposal_December_2026.pdf) (15 pages, SHA-256 `feba832ccb15cb9ebb8ea3d7a334e35dae48f19264a35112bf2ca66adb5defe8`), with its [editable Word source](Proposal_December_2026.docx). It asks the same questions as the [analysis plan](../analysis_plan.md). If the two ever differ, the analysis plan is newer.
 
 **Previous:** [Proposal_Refined_October_2026.pdf](Proposal_Refined_October_2026.pdf) (18 pages, SHA-256 `b402625faa15bd05bed1feb64d302d9f708245210c533885b8afe592f6cb3142`), kept as a record.
 
@@ -17,7 +17,7 @@
 
 ## Versions
 
-- **14 December 2026.** Current version, above. A first version of the same day (14 pages) had no RQ2 results and used wrong municipal-care limits for four districts ([correction](../municipal_care_limits.md)).
+- **14 December 2026.** Current version, above. A first version of the same day (14 pages) had no RQ2 results and used wrong municipal-care limits for four districts ([correction](../municipal_care_limits.md)). A second had no results yet on pump repairs, drought-sensitive species and scaling up.
 - **9 November 2026.** The [revised research design](../revised_research_design_2026_11.md) amended the October proposal.
 - **3 November 2026.** Appendix B added to the October proposal (RQ1 pilot, daily event model and reported-volume model, with every parameter defined).
 - **2 November 2026.** October proposal added to the repository as a 14-page PDF (SHA-256 `9dfeacfbbb61dc91b127b2f2cb19a2b6482144fddf121e0fd4209262bf27ae8e`).

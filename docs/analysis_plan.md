@@ -10,7 +10,7 @@
 
 1. **Volunteers respond to heat and drought.** A 30 °C day brings 1.6 times as many logs as a 25 °C day, and a 35 °C day 2.6 times.
 2. **The water is small against the need.** Logged water averages 1,986 L a day, 0.28–0.40% of what young street trees need. It would fully supply 139–199 of about 50,000 trees.
-3. **Reach follows water access and density.** In the same planning area, young street trees without a working pump nearby are reached 0.44 times as often as trees with one. The difference by social status is unresolved. Volunteers do not visibly step in when municipal watering ends.
+3. **Reach follows water access and density.** In the same planning area, young street trees without a working pump nearby are reached 0.44 times as often as trees with one. Whether repairing a pump brings more watering is unresolved, as is the difference by social status. Volunteers do not visibly step in when municipal watering ends.
 4. **The effect on trees is unresolved.** The survival and crown-health tests are both inconclusive.
 5. **So targeting matters, and it involves a trade-off.** Heat, water access and equity point to largely different trees.
 
@@ -18,10 +18,10 @@
 | --- | --- | --- |
 | **RQ1. Response.** How does logged watering respond to heat, rain and drought, and how much of young street trees' need does it cover? | Core | **Done.** [Main models](../output/rq1_hierarchical/report.md), [extensions](../output/rq1_extensions/report.md) |
 | **RQ2. Reach.** Does logged care reach the trees and neighbourhoods with the greatest need, the least water access and the lowest social status? | Core | **Done.** [Reach](../output/rq2_reach/report.md), [care-limit test](../output/rq2_care_limit/report.md) |
-| **RQ3. Tree outcomes.** What can the data say about crown health and survival of watered young street trees? | Core | **Crown health done: inconclusive** ([report](../output/rq3_crown_health/report.md)). One-year survival done: inconclusive ([note](rq3_one_year_survival_deviation.md)) |
-| **RQ4. Targeting.** With a fixed budget for supporting volunteer watering, how does the targeting rule change who is reached, and which choices hold up under uncertainty? | Core | **First comparison done** ([report](../output/rq4_targeting/comparison.md), [design](rq4_targeting_design.md)); further need data to add |
+| **RQ3. Tree outcomes.** What can the data say about crown health and survival of watered young street trees? | Core | **Crown health done: inconclusive** ([report](../output/rq3_crown_health/report.md)). One-year survival done: inconclusive, for logged care ([note](rq3_one_year_survival_deviation.md)) and for pumps and municipal care ([report](../output/rq3_levers/report.md)) |
+| **RQ4. Targeting.** With a fixed budget for supporting volunteer watering, how does the targeting rule change who is reached, and which choices hold up under uncertainty? | Core | **Done with the data available.** [Comparison](../output/rq4_targeting/comparison.md), [scenarios](../output/rq4_targeting/scenarios.md), [design](rq4_targeting_design.md) |
 | **Four-year survival** (extends RQ3) | Conditional | Waits for CityLAB's 2020–2024 tree tables |
-| **Effect of pump repairs and failures** (extends RQ2) | Conditional | Waits for dated repair records |
+| **Effect of pump repairs and failures** (extends RQ2) | Conditional | First version with OpenStreetMap dates: inconclusive ([report](../output/rq2_pump_changes/report.md)). The main version waits for official repair dates |
 
 ## Conditional analyses
 
@@ -30,9 +30,9 @@ Neither conditional analysis is needed for the thesis to be complete. Each runs 
 | Analysis | Needs | Requested? | Feasible if | If not |
 | --- | --- | --- | --- | --- |
 | Four-year survival ([plan](rq3_four_year_survival_protocol.md)) | CityLAB's yearly tree tables 2020–2024, with deleted trees | Yes, 18 November 2026; no reply recorded | The tables keep tree identifiers and show deletions by year. The test could then detect 0.47–0.66 points a year | RQ3 reports the one-year and crown-health results with their intervals |
-| Pump repairs and failures ([protocol](pump_status_protocol.md)) | Dated repair records, now with the Senate and the water company | No; letter drafted | Repairs are dated to the day and numerous enough. OpenStreetMap shows 400 repairs or failures since 2010, but only 7 repairs in 2025 | The RQ2 pump comparison stays an association |
+| Pump repairs and failures ([protocol](pump_status_protocol.md)) | Dated repair records, now with the Senate and the water company | No; letter drafted | Repairs are dated to the day and numerous enough. The records must give more than the 256 usable changes in OpenStreetMap, or more exact dates | The OpenStreetMap version stands: 1.22 times as much watering with a working pump (95% 0.79–1.86), inconclusive |
 
-The RQ2 result raises the value of the pump records: reach is lower where the only nearby pump is broken, and only dated repairs can show whether repairing one brings more watering.
+The pump records have become more valuable. Reach is lower where the only nearby pump is broken, OpenStreetMap dates are too few and too vague to show why, and the state budget holds no money for pump maintenance in 2026 ([Drucksache 19/26121](https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-26121.pdf)).
 
 ## RQ1
 
@@ -47,6 +47,8 @@ The RQ2 result raises the value of the pump records: reach is lower where the on
 **Finished** for the data available, as exploratory work. The population is street trees aged 5–19 in each season 2020–2025.
 
 - **Water access.** 3.0% of trees with a working pump within 200 m are reached in a season, against 0.6% without (ratio 0.21, 95% 0.17–0.26). Within the same planning area the ratio is 0.44 (0.37–0.53). Where the only nearby pump is broken it is 0.58 against a working one (0.46–0.72).
+- **Pump repairs and failures.** Around 256 changes dated in OpenStreetMap, trees were watered 1.22 times as often with a working pump as without (0.79–1.86), and 1.20 times in the next season (0.78–1.93). Inconclusive, but an effect as large as the gap between places is unlikely ([report](../output/rq2_pump_changes/report.md)).
+- **Pump status is credible.** The city reports 22.1% of its wells out of order in 2026; OpenStreetMap shows 23.8% of those with a known status.
 - **Heat.** Trees in high-heat areas are reached five times as often as in low-heat areas, but those areas are also dense and have more pumps. With the rest held equal, 1.34 (0.91–2.00), unresolved.
 - **Social status.** Unresolved: 1.42 (0.83–2.20).
 - **End of municipal watering.** No sign that volunteers step in, but a small gain is not ruled out: +0.71 points (−0.95 to 2.19), with +0.61 for the same comparison two years earlier. The [limits](municipal_care_limits.md) were corrected from the district statements first.
@@ -57,6 +59,7 @@ The RQ2 result raises the value of the pump records: reach is lower where the on
 
 - **Crown health.** Sustained care goes with +0.0055 NDVI (95% −0.0016 to 0.0123), so the result is inconclusive. Four of the planned checks are close to zero. The [report](../output/rq3_crown_health/report.md) lists every comparison. **The models are not changed further.**
 - **One-year survival.** Watered young trees had 0.21 points fewer removals (95% 0.86 fewer to 0.40 more). Older trees show a gap of the same size, which points to selection. The first run was void ([note](rq3_one_year_survival_deviation.md)).
+- **Survival near pumps and at the care limit.** Trees near a working pump had 0.16 points fewer removals in a year (95% 0.61 fewer to 0.24 more). The care-limit comparison is too imprecise to use. Both need several years of removals ([report](../output/rq3_levers/report.md)).
 - **Exploratory tests.** None of [eight](../output/rq3_exploratory/report.md) is significant after correction.
 - **Still open.** The crown comparison without survivor selection needs CityLAB's 2020 tree table.
 - **Dropped.** Area-level greenness regressions, which could detect only implausibly large effects (0.08–0.25 NDVI per tree).
@@ -67,10 +70,12 @@ The [design](rq4_targeting_design.md) compares seven targeting rules for a fixed
 
 - **Result so far** ([report](../output/rq4_targeting/comparison.md)). No rule serves every aim. Today's pattern already leans towards hot areas, pumps and trees past municipal care, but slightly away from low-status areas. Several mixes match or beat it on all four aims, at the price of reaching far fewer neighbourhoods. Only 6 of 506 planning areas rank high whatever the weights.
 - **Corrected.** The first run used wrong care limits for four districts. With the stated limits, the two districts that give none move less than 1% of need-first support.
-- **Still open.** Sealed pits and drought sensitivity are not yet part of need.
+- **Drought-sensitive species.** Counting them in need moves 35% of need-first support to other trees but hardly changes who is reached.
+- **Not available.** No open data on sealed tree pits were found: the city's sealing map covers building blocks and street surfaces, not pits. Adding them would need records from the districts.
+- **Still open.** The care limits of Spandau, Marzahn-Hellersdorf and Mitte.
 - **Link to RQ2.** Logged care follows pumps even within an area. Whether supported volunteers could reach trees without one is the main open question behind "water missing first".
 - **RQ3 enters as a range.** If care helps every tree equally, the size of the effect decides whether support is worth paying for, not where it should go. Targeting can therefore be answered with RQ3 unresolved.
-- **Supporting calculations.** Scale-up to 100,000 participants and break-even costs stay short and descriptive.
+- **Scenarios** ([report](../output/rq4_targeting/scenarios.md)). 100,000 participants giving 1,000 L each would cover 28–52% of young trees' need at today's pattern, and 77–142% if all of it went to young trees. Moving all litres from trees older than 20 would fully supply 74–137 trees in an average season. Avoided replacements alone do not pay for contractor watering.
 - **Cooling.** The satellite cooling study (Part I) stays optional. Since November its only role is to convert canopy into cooling for RQ4. Without it, cooling is named as a benefit the break-even figure leaves out.
 
 ## Rules for every analysis
@@ -87,6 +92,6 @@ The [design](rq4_targeting_design.md) compares seven targeting rules for a fixed
 | By | Work |
 | --- | --- |
 | 12 January 2027 | Seminar presentation ([outline](seminar_outline_2027_01.md)), with the first RQ4 comparison |
-| End of January | RQ4: sealed pits and drought sensitivity; confirm care limits with Spandau, Marzahn-Hellersdorf and Mitte |
+| End of January | Confirm care limits with Spandau, Marzahn-Hellersdorf and Mitte; request pump repair records |
 | 28 February (proposed) | Cut-off for the conditional data |
 | March onwards | Conditional analyses that passed, synthesis, writing and code release |

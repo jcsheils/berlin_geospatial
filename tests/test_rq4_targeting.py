@@ -22,6 +22,7 @@ def city() -> tuple[pd.DataFrame, pd.Series]:
         "care_limit": [10.0] * 4 + [np.nan] * 4,
         "m_to_working": [50, 250, 50, 250, 900, 900, 900, 900],
         "m_to_working_or_unknown": [50, 250, 50, 250, 900, 900, 900, 100],
+        "drought_grade": pd.array([1, 2, 1, 2, 4, 4, None, None], dtype="Float64"),
     })
     return raw, pd.Series({"a": 1, "b": 3})
 
@@ -60,6 +61,13 @@ class RuleTest(unittest.TestCase):
         raw, logs = city()
         self.assertEqual(t.prepare(raw, logs)["need"].iloc[6], 0)
         self.assertEqual(t.prepare(raw, logs, unstated_limit=10)["need"].iloc[6], 0.5)
+
+    def test_drought_sensitive_species_are_a_third_part_of_need(self):
+        raw, logs = city()
+        need = t.prepare(raw, logs, need="with_drought")["need"]
+        np.testing.assert_allclose(need, [1 / 3, 0.5, 2 / 3, 2.5 / 3, 1 / 3, 1 / 3, 0.5 / 3, 0.5 / 3])
+        strict = t.prepare(raw, logs, need="with_drought", drought_unrated=1.0)["need"]
+        np.testing.assert_allclose(strict.iloc[6:], [1 / 3, 1 / 3])
 
     def test_minimum_reserves_support_for_low_status_areas(self):
         raw, logs = city()

@@ -1,0 +1,318 @@
+{
+ "note": "Scenario arithmetic from recorded results. Not a forecast.",
+ "litres_by_season": {
+  "2020": {
+   "all": 485235,
+   "street": 434010,
+   "0-15": 151845,
+   "11-20": 83520,
+   "21 and older": 247985,
+   "0-15, trees": 1105
+  },
+  "2021": {
+   "all": 245115,
+   "street": 226280,
+   "0-15": 68850,
+   "11-20": 37840,
+   "21 and older": 138280,
+   "0-15, trees": 540
+  },
+  "2022": {
+   "all": 772957,
+   "street": 743891,
+   "0-15": 278410,
+   "11-20": 132835,
+   "21 and older": 414302,
+   "0-15, trees": 1164
+  },
+  "2023": {
+   "all": 386785,
+   "street": 369340,
+   "0-15": 147067,
+   "11-20": 63394,
+   "21 and older": 203861,
+   "0-15, trees": 662
+  },
+  "2024": {
+   "all": 162032,
+   "street": 152078,
+   "0-15": 76280,
+   "11-20": 15839,
+   "21 and older": 70259,
+   "0-15, trees": 472
+  },
+  "2025": {
+   "all": 166628,
+   "street": 162284,
+   "0-15": 83714,
+   "11-20": 17025,
+   "21 and older": 74110,
+   "0-15, trees": 666
+  }
+ },
+ "busiest_day": {
+  "busiest_day": "2020-08-16",
+  "litres": 19940.0,
+  "busiest_day_by_season": {
+   "2020": 5.6,
+   "2021": 10.1,
+   "2022": 4.6,
+   "2023": 6.8,
+   "2024": 5.3,
+   "2025": 7.9
+  }
+ },
+ "scale_up": {
+  "participants": 100000,
+  "share_of_litres_reaching_young_street_trees_today_pct": 36.3,
+  "by_litres_each": {
+   "100": {
+    "million_l": 10.0,
+    "times_the_best_season_so_far": 13,
+    "pct_of_young_need_at_todays_pattern": [
+     2.8,
+     5.2
+    ],
+    "pct_of_young_need_if_all_went_there": [
+     8,
+     14
+    ],
+    "pct_of_public_supply": 0.0047,
+    "busiest_day_million_l": 0.55,
+    "pump_hours_on_the_busiest_day": 0.2
+   },
+   "500": {
+    "million_l": 50.0,
+    "times_the_best_season_so_far": 65,
+    "pct_of_young_need_at_todays_pattern": [
+     13.9,
+     25.9
+    ],
+    "pct_of_young_need_if_all_went_there": [
+     38,
+     71
+    ],
+    "pct_of_public_supply": 0.0233,
+    "busiest_day_million_l": 2.76,
+    "pump_hours_on_the_busiest_day": 1.2
+   },
+   "1000": {
+    "million_l": 100.0,
+    "times_the_best_season_so_far": 129,
+    "pct_of_young_need_at_todays_pattern": [
+     27.8,
+     51.7
+    ],
+    "pct_of_young_need_if_all_went_there": [
+     77,
+     142
+    ],
+    "pct_of_public_supply": 0.0465,
+    "busiest_day_million_l": 5.52,
+    "pump_hours_on_the_busiest_day": 2.4
+   },
+   "2000": {
+    "million_l": 200.0,
+    "times_the_best_season_so_far": 259,
+    "pct_of_young_need_at_todays_pattern": [
+     55.7,
+     103.4
+    ],
+    "pct_of_young_need_if_all_went_there": [
+     153,
+     285
+    ],
+    "pct_of_public_supply": 0.093,
+    "busiest_day_million_l": 11.04,
+    "pump_hours_on_the_busiest_day": 4.8
+   }
+  },
+  "litres_each_to_meet_all_young_need": {
+   "todays_pattern": [
+    1933,
+    3591
+   ],
+   "all_to_young_trees": [
+    703,
+    1305
+   ]
+  },
+  "ten_litre_cans_per_person_and_week_to_meet_all_young_need": [
+   3.5,
+   5.0
+  ]
+ },
+ "pumps": {
+  "working": 1536,
+  "not_working": 435,
+  "litres_per_hour": 1500,
+  "source": "Drucksache 19/26121, answer of 4 June 2026",
+  "young_street_trees_within_200_m_2026": 13913,
+  "litres_per_pump_and_week": [
+   634,
+   906
+  ],
+  "minutes_per_pump_and_week": [
+   25,
+   36
+  ]
+ },
+ "retargeting": {
+  "street_trees_aged_11_20": 36257,
+  "effect_points_at_500_l": {
+   "estimate": 0.67,
+   "best_case": 1.67,
+   "worst_case": -0.64
+  },
+  "share_of_street_litres_on_trees_older_than_20_pct": 55.0,
+  "rows": {
+   "average season, 25%": {
+    "litres_moved": 47867,
+    "trees_fully_supplied": [
+     18,
+     34
+    ],
+    "trees_with_500_l": 96,
+    "pct_of_trees_aged_11_20": 0.3,
+    "fewer_removals_a_year": {
+     "estimate": 0.6,
+     "best_case": 1.6,
+     "worst_case": -0.6
+    }
+   },
+   "average season, 50%": {
+    "litres_moved": 95733,
+    "trees_fully_supplied": [
+     37,
+     68
+    ],
+    "trees_with_500_l": 191,
+    "pct_of_trees_aged_11_20": 0.5,
+    "fewer_removals_a_year": {
+     "estimate": 1.3,
+     "best_case": 3.2,
+     "worst_case": -1.2
+    }
+   },
+   "average season, 100%": {
+    "litres_moved": 191466,
+    "trees_fully_supplied": [
+     74,
+     137
+    ],
+    "trees_with_500_l": 383,
+    "pct_of_trees_aged_11_20": 1.1,
+    "fewer_removals_a_year": {
+     "estimate": 2.6,
+     "best_case": 6.4,
+     "worst_case": -2.5
+    }
+   },
+   "best season, 25%": {
+    "litres_moved": 103576,
+    "trees_fully_supplied": [
+     40,
+     74
+    ],
+    "trees_with_500_l": 207,
+    "pct_of_trees_aged_11_20": 0.6,
+    "fewer_removals_a_year": {
+     "estimate": 1.4,
+     "best_case": 3.5,
+     "worst_case": -1.3
+    }
+   },
+   "best season, 50%": {
+    "litres_moved": 207151,
+    "trees_fully_supplied": [
+     80,
+     148
+    ],
+    "trees_with_500_l": 414,
+    "pct_of_trees_aged_11_20": 1.1,
+    "fewer_removals_a_year": {
+     "estimate": 2.8,
+     "best_case": 6.9,
+     "worst_case": -2.7
+    }
+   },
+   "best season, 100%": {
+    "litres_moved": 414302,
+    "trees_fully_supplied": [
+     159,
+     296
+    ],
+    "trees_with_500_l": 829,
+    "pct_of_trees_aged_11_20": 2.3,
+    "fewer_removals_a_year": {
+     "estimate": 5.6,
+     "best_case": 13.8,
+     "worst_case": -5.3
+    }
+   }
+  }
+ },
+ "break_even": {
+  "replacement_eur": 3000,
+  "contractor_eur_per_tree_and_year": [
+   70,
+   156
+  ],
+  "removal_rate_pct": 1.51,
+  "worth_per_tree_and_year_eur": {
+   "survival_estimate": 6.3,
+   "upper_end_of_its_interval": 25.8,
+   "if_watering_prevented_every_removal": 45.3,
+   "the_same_at_published_loss_rates": [
+    105.0,
+    153.0
+   ]
+  },
+  "points_fewer_removals_to_repay_a_contractor": [
+   2.33,
+   5.2
+  ],
+  "replacement_price_at_which_a_contractor_repays_eur": {
+   "estimate": [
+    33300.0,
+    74300.0
+   ],
+   "best_case": [
+    8100.0,
+    18100.0
+   ]
+  },
+  "young_street_trees_logged_per_season": {
+   "mean": 768,
+   "max": 1164
+  },
+  "avoided_replacements_at_todays_reach_eur_a_year": {
+   "estimate": 4800.0,
+   "best_case": 19800.0
+  },
+  "by_yearly_cost": {
+   "50000": {
+    "avoided_losses_needed": 16.7,
+    "trees_to_support_at_upper_end": 1938,
+    "trees_to_support_at_estimate": 7937
+   },
+   "100000": {
+    "avoided_losses_needed": 33.3,
+    "trees_to_support_at_upper_end": 3876,
+    "trees_to_support_at_estimate": 15873
+   },
+   "200000": {
+    "avoided_losses_needed": 66.7,
+    "trees_to_support_at_upper_end": 7752,
+    "trees_to_support_at_estimate": 31746
+   }
+  }
+ },
+ "inputs_sha256": {
+  "output/feedback_benchmarks/benchmarks.json": "c7b9f4bb3e16e2e0377eeafbf12164a3563fc9b08547bbcc899bbeae4317970c",
+  "output/rq3_one_year_survival/corrected.json": "b63c85c8b1f2a91304620fd9a35ad1323c2e47bde1e9c44fab87793e8aa022e8",
+  "data/processed/rq2_pumps/pump_register_osm.csv": "6b6510dbd2b611333a750ee0a1c03b479d932156429b111d8f4276812b1b68d3",
+  "data/giessdenkiez_bewässerungsdaten (1).csv": "ba529100146dea90ee33700780da54ca296f9f23ab7b328f6f1a53fc4c136030",
+  "inventory": "68419dfc94880474c0a47139526f4bd8073d8ed7f2afa8bd35c4098743a241c0"
+ }
+}

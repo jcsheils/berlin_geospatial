@@ -35,7 +35,7 @@ The refined proposal covers the arrow into *logged* watering (RQ1–RQ2) and sim
 | Distinct trees with a linked log, May 2020–Dec 2025 | 11,127 = **1.2%** of 956,347 catalogued trees |
 | Street trees / catalogued green-space trees | 10,299 = 2.4% of 433,176 / 828 = 0.16% of 523,171 |
 | Trees watered per April–September season | 1,018 (2024) to 4,343 (2020): 0.1–0.45% of catalogued, 0.2–0.9% of street trees |
-| Street trees aged ≤ 15 reached per season | 0.8–1.9% |
+| Street trees aged ≤ 15 reached per season | 0.9–2.3% (corrected 14 December 2026; the first version, 0.8–1.9%, also counted trees not yet planted) |
 | Watered trees logged in only one season | 78% |
 | Litres received by the top 10% of watered trees | 58% |
 | Planning-area seasons (≥ 50 street trees) with no watered street tree | 44%; median reach 0.14%, 90th percentile 2.2% |

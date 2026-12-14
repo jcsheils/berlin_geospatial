@@ -17,7 +17,7 @@ Twelve slides with about one minute of speech each, so it can be cut to ten or s
 | 9 | The city still has to decide, and its aims conflict | Only 5% of young trees in high-heat areas are also in low-status areas; 71% have no working pump within 200 m | [Counts](../output/rq4_targeting/report.md) |
 | 10 | Seven ways to place support for 2,000 trees | The rules side by side: today, even, need, water nearby, water missing, equity, combined | [RQ4 design](rq4_targeting_design.md) |
 | 11 | No rule serves every aim | The [five-panel chart](../output/rq4_targeting/comparison.png). Point to three rows: today's pattern leans to heat and pumps; need first gives low-status areas 5%; equity first gives hot areas 12% | [RQ4 result](../output/rq4_targeting/comparison.md) |
-| 12 | What comes next | Sealed pits and drought sensitivity in January; survival and pumps only if the data arrive by the cut-off; then writing | [Analysis plan](analysis_plan.md) |
+| 12 | What comes next | Four-year survival and official pump repair dates, only if the data arrive by the cut-off; then writing | [Analysis plan](analysis_plan.md) |
 
 ## Questions to expect
 
@@ -37,13 +37,19 @@ Across the city it is small, but a single tree can receive a meaningful dose: 8%
 Only in part. Unlogged and municipal watering are not observed, so few logs are never read as no water.
 
 **Is this causal?**
-No. Weather, places and trees are compared, not assigned. A pump analysis could come closer, if dated repair records arrive.
+No. Weather, places and trees are compared, not assigned. The study of pump repairs and failures comes closest, and it is inconclusive.
 
 **Do volunteers take over when the city stops watering?**
 There is no sign of it. 1.8% of trees are watered in the last year of municipal care and 1.8% in the first year after. The comparison between districts is inconclusive: it cannot rule out a gain of up to 2.2 points.
 
 **Do pumps cause the watering?**
-The data cannot say. Trees whose only nearby pump is broken are watered 0.58 times as often as trees near a working one in the same neighbourhood, which fits. Only dated repairs could show it.
+Unresolved. Trees whose only nearby pump is broken are watered 0.58 times as often as trees near a working one in the same neighbourhood. But around 256 repairs and failures dated in OpenStreetMap, watering was only 1.22 times as high with a working pump, and the interval (0.79 to 1.86) includes no difference. Official repair dates could settle it.
+
+**What if many more people joined?**
+With 100,000 people giving 1,000 L each, young street trees would get 28–52% of their need, because only 36% of the litres go to them today. Which trees get the water matters as much as how many people join.
+
+**Would it pay for the city to water these trees?**
+Not through avoided replacements alone. Even if watering prevented every removal, that would be worth €45 per tree and year, against €70–156 for a contractor. Shade and cooling are not counted.
 
 **Where is the data science?**
 Hierarchical models of 52,884 logs with every quiet day included, a tree-level measurement of 232,000 crowns in each of five image layers, and a budget comparison that carries uncertainty through.

@@ -21,8 +21,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 6472,
-      "sha256": "7146edea56307c53235a1afbeffd4f5b5cb76d776f9e2f48ab7bb81ab8d2c1ea"
+      "bytes": 7119,
+      "sha256": "325679e552bfdf9f8d95f829cd30e7cbf056d859cb52ceaecc4669992d53de4d"
     },
     {
       "path": "analysis/build_equity_notebook.py",
@@ -61,8 +61,8 @@
     },
     {
       "path": "config/project.toml",
-      "bytes": 9350,
-      "sha256": "0e15154445457da5381fff3799d26c3524abe6f41f4fba34c606bb646a9a3240"
+      "bytes": 10296,
+      "sha256": "8383441a9d0575276bafed6ccca50df2ca65c626beecefd727975625661b9640"
     },
     {
       "path": "data/Berlin_heat_population_data.csv",
@@ -211,8 +211,8 @@
     },
     {
       "path": "docs/analysis_plan.md",
-      "bytes": 9895,
-      "sha256": "852f21497d5d97008ad6a5f0e429cb86db8a3d67a9d8e3506da5a04e0f022a04"
+      "bytes": 11763,
+      "sha256": "7f679e4c630f55d675ff8079dbe7860230eb629e9cc36b48bff1ea91923750c1"
     },
     {
       "path": "docs/proposal/Proposal_Refined_October_2026.pdf",
@@ -221,8 +221,8 @@
     },
     {
       "path": "docs/proposal/README.md",
-      "bytes": 2624,
-      "sha256": "e6ca537f5c3769b1f2b462a5ce44b1d7fece1898865fdc8ee2c2a993df0b43e2"
+      "bytes": 2711,
+      "sha256": "6f9b4f2b7be25b5f8d189259b88e6cb48a0c6de194865443b0c8dad335e2e22b"
     },
     {
       "path": "docs/related_literature.md",
@@ -341,8 +341,8 @@
     },
     {
       "path": "examination/reproducibility.md",
-      "bytes": 10330,
-      "sha256": "8fb0c598cfc07bb73d6003320289f2da0fe0534963492bea83dccb97e016ca60"
+      "bytes": 10874,
+      "sha256": "1aaf8d82961d60963b8774f99f101fdac5320a912254ec736a57c449818fa664"
     },
     {
       "path": "examination/results/Berlin_watering_monthly_exploration.xlsx",

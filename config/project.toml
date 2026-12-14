@@ -12,7 +12,7 @@ core_study = "02_civic_heat_response"
 examination_proposal = "examination/proposal/Proposal_October_2026.pdf"
 examination_proposal_notes = "examination/proposal/README.md"
 active_proposal = "docs/proposal/Proposal_December_2026.pdf"
-active_proposal_sha256 = "b7e50c83826f45f7c5fb193a6e06d33b8c67393fdffde184a51b9bef44455aaa"
+active_proposal_sha256 = "feba832ccb15cb9ebb8ea3d7a334e35dae48f19264a35112bf2ca66adb5defe8"
 analysis_plan = "docs/analysis_plan.md"
 claim = "RQ1 hierarchical models fitted (exploratory). RQ3 crown-health and one-year survival results inconclusive. First RQ4 targeting comparison run (exploratory); no rule serves every aim. Four-year survival and pump effects conditional on data."
 
@@ -89,7 +89,18 @@ care_limit_report = "output/rq2_care_limit/report.md"
 care_limit_builder = "analysis/rq2_care_limit.py"
 care_limits = "analysis/care_limits.py"
 care_limit_sources = "docs/municipal_care_limits.md"
-claim = "Trees without a working pump within 200 m are reached 0.44 times as often as trees with one in the same planning area (95% 0.37 to 0.53). No sign that volunteers step in when municipal watering ends: +0.71 points (95% -0.95 to 2.19), placebo +0.61."
+pump_changes = "output/rq2_pump_changes/result.json"
+pump_changes_report = "output/rq2_pump_changes/report.md"
+pump_changes_builder = "analysis/rq2_pump_changes.py"
+pump_status_check = "output/pump_status/official_comparison.json"
+claim = "Trees without a working pump within 200 m are reached 0.44 times as often as trees with one in the same planning area (95% 0.37 to 0.53). No sign that volunteers step in when municipal watering ends: +0.71 points (95% -0.95 to 2.19), placebo +0.61. Around 256 pump repairs and failures dated in OpenStreetMap, watering is 1.22 times as frequent with a working pump (95% 0.79 to 1.86): inconclusive."
+
+[project.rq3_levers]
+status = "run 2026-12-14; exploratory"
+result = "output/rq3_levers/result.json"
+report = "output/rq3_levers/report.md"
+builder = "analysis/rq3_levers.py"
+claim = "Trees near a working pump had 0.16 points fewer removals in a year (95% 0.61 fewer to 0.24 more): inconclusive. The comparison at the municipal care limit is too imprecise to use."
 
 [project.rq4_targeting]
 status = "design written and comparison run 2026-12-14; rerun the same day with corrected municipal-care limits; exploratory"
@@ -99,6 +110,10 @@ inputs_builder = "analysis/rq4_targeting_inputs.py"
 comparison = "output/rq4_targeting/comparison.json"
 comparison_report = "output/rq4_targeting/comparison.md"
 comparison_builder = "analysis/rq4_targeting.py"
+drought_grades = "analysis/drought_grades.py"
+scenarios = "output/rq4_targeting/scenarios.json"
+scenarios_report = "output/rq4_targeting/scenarios.md"
+scenarios_builder = "analysis/rq4_scenarios.py"
 budget_trees = [500, 1000, 2000, 4000]
 main_budget_trees = 2000
 
