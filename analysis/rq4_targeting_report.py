@@ -22,7 +22,8 @@ NAMES = {
 }
 ALTERNATIVES = {
     "heat_high_only": "Only high heat counts", "unstated_care_limit_10_years": "Unstated care limit is 10 years",
-    "unstated_care_limit_12_years": "Unstated care limit is 12 years", "need_is_heat_only": "Need is heat alone",
+    "unstated_care_limit_12_years": "Unstated care limit is 12 years", "mitte_waters_to_10_years": "Mitte waters to 10 years",
+    "need_is_heat_only": "Need is heat alone",
     "need_is_past_care_only": "Need is past municipal care alone", "pump_within_100_m": "Pump within 100 m",
     "pump_within_300_m": "Pump within 300 m", "unknown_pumps_work": "Pumps of unknown status work",
     "status_in_four_steps": "Social status in four steps", "logs_2025": "Logs of 2025 only",

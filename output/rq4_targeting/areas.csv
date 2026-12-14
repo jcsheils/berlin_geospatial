@@ -1,89 +1,89 @@
 plr_id,plr_name,district,young_street_trees,heat,social_status,near_working_pump_pct,supported_today,supported_even,supported_need_first,supported_water_nearby_first,supported_water_missing_first,supported_equity_first,supported_combined,share_of_mixes_in_top_group,group
-01100101,Stülerstraße,Mitte,71,high,mittel,5.6,2.04,2.91,0.0,0.56,3.89,0.0,0.0,0.0,never
-01100102,Großer Tiergarten,Mitte,250,high,hoch,3.2,0.57,10.24,0.0,1.11,14.05,0.0,0.0,0.0,never
+01100101,Stülerstraße,Mitte,71,high,mittel,5.6,2.04,2.91,17.32,0.56,3.89,0.0,0.5,0.061,depends on the weights
+01100102,Großer Tiergarten,Mitte,250,high,hoch,3.2,0.57,10.24,65.6,1.11,14.05,0.0,1.0,0.094,depends on the weights
 01100103,Lützowstraße,Mitte,24,medium,mittel,70.8,5.21,0.98,0.0,2.37,0.41,0.0,0.0,0.0,never
-01100104,Körnerstraße,Mitte,44,high,mittel,54.5,7.17,1.8,0.0,3.34,1.16,0.0,0.0,0.0,never
-01100205,Wilhelmstraße,Mitte,222,high,mittel,0.0,2.19,9.09,0.0,0.0,12.89,0.0,0.0,0.0,never
-01100206,Unter den Linden,Mitte,112,high,mittel,5.4,0.19,4.59,0.0,0.83,6.15,0.0,0.0,0.0,never
-01100207,Leipziger Straße,Mitte,276,high,mittel,31.9,4.95,11.31,0.0,12.25,10.91,0.0,0.0,0.0,never
-01100308,Charitéviertel,Mitte,285,high,hoch,19.6,13.74,11.67,0.0,7.79,13.29,0.0,0.0,0.0,never
-01100309,Oranienburger Straße,Mitte,41,high,mittel,7.3,2.83,1.68,0.0,0.42,2.21,0.0,0.0,0.0,never
-01100310,Alexanderplatzviertel,Mitte,266,high,mittel,44.4,1.17,10.9,0.0,16.42,8.59,0.0,0.0,0.0,never
+01100104,Körnerstraße,Mitte,44,high,mittel,54.5,7.17,1.8,9.18,3.34,1.16,0.0,2.51,0.045,depends on the weights
+01100205,Wilhelmstraße,Mitte,222,high,mittel,0.0,2.19,9.09,58.25,0.0,12.89,0.0,0.0,0.094,depends on the weights
+01100206,Unter den Linden,Mitte,112,high,mittel,5.4,0.19,4.59,29.39,0.83,6.15,0.0,0.75,0.094,depends on the weights
+01100207,Leipziger Straße,Mitte,276,high,mittel,31.9,4.95,11.31,67.17,12.25,10.91,0.0,9.66,0.091,depends on the weights
+01100308,Charitéviertel,Mitte,285,high,hoch,19.6,13.74,11.67,73.47,7.79,13.29,0.0,7.02,0.106,depends on the weights
+01100309,Oranienburger Straße,Mitte,41,high,mittel,7.3,2.83,1.68,10.5,0.42,2.21,0.0,0.38,0.076,depends on the weights
+01100310,Alexanderplatzviertel,Mitte,266,high,mittel,44.4,1.17,10.9,69.8,16.42,8.59,0.0,14.8,0.2,depends on the weights
 01100311,Karl-Marx-Allee,Mitte,146,medium,mittel,11.0,2.04,5.98,0.0,2.23,7.55,0.0,0.0,0.0,never
 01100312,Heine-Viertel West,Mitte,10,medium,mittel,40.0,3.55,0.41,0.0,0.56,0.35,0.0,0.0,0.0,never
 01100313,Heine-Viertel Ost,Mitte,151,medium,mittel,37.1,4.34,6.19,0.0,7.79,5.51,0.0,0.0,0.0,never
-01100414,Nordbahnhof,Mitte,98,high,hoch,59.2,2.15,4.01,0.0,8.07,2.32,0.0,0.0,0.0,never
-01100415,Invalidenstraße,Mitte,97,high,hoch,84.5,10.0,3.97,0.0,11.41,0.87,0.0,0.0,0.045,depends on the weights
-01100416,Arkonaplatz,Mitte,123,high,hoch,58.5,12.72,5.04,0.0,10.02,2.96,0.0,0.0,0.0,never
-01200517,Huttenkiez,Mitte,216,high,mittel,68.1,2.79,8.85,0.0,20.46,4.01,0.0,0.0,0.0,never
-01200518,Beusselkiez,Mitte,33,high,mittel,60.6,2.19,1.35,0.0,2.78,0.75,0.0,0.0,0.0,never
-01200519,Emdener Straße,Mitte,156,high,mittel,60.3,8.0,6.39,0.0,13.08,3.6,0.0,0.0,0.0,never
-01200520,Bremer Straße,Mitte,99,high,mittel,97.0,13.1,4.06,0.0,13.36,0.17,0.0,0.0,0.258,depends on the weights
-01200521,Zwinglistraße,Mitte,21,high,niedrig,0.0,0.0,0.86,0.0,0.0,1.22,9.56,0.0,0.222,depends on the weights
-01200522,Elberfelder Straße,Mitte,67,high,mittel,67.2,11.51,2.74,0.0,6.26,1.28,0.0,0.0,0.0,never
-01200623,Stephankiez,Mitte,121,high,mittel,90.1,8.04,4.96,0.0,15.17,0.7,0.0,0.0,0.167,depends on the weights
+01100414,Nordbahnhof,Mitte,98,high,hoch,59.2,2.15,4.01,25.72,8.07,2.32,0.0,7.27,0.246,depends on the weights
+01100415,Invalidenstraße,Mitte,97,high,hoch,84.5,10.0,3.97,25.45,11.41,0.87,0.0,10.28,0.518,depends on the weights
+01100416,Arkonaplatz,Mitte,123,high,hoch,58.5,12.72,5.04,32.27,10.02,2.96,0.0,9.03,0.246,depends on the weights
+01200517,Huttenkiez,Mitte,216,high,mittel,68.1,2.79,8.85,56.42,20.46,4.01,0.0,18.31,0.318,depends on the weights
+01200518,Beusselkiez,Mitte,33,high,mittel,60.6,2.19,1.35,8.66,2.78,0.75,0.0,2.51,0.261,depends on the weights
+01200519,Emdener Straße,Mitte,156,high,mittel,60.3,8.0,6.39,40.15,13.08,3.6,0.0,11.41,0.212,depends on the weights
+01200520,Bremer Straße,Mitte,99,high,mittel,97.0,13.1,4.06,25.98,13.36,0.17,0.0,12.04,0.624,depends on the weights
+01200521,Zwinglistraße,Mitte,21,high,niedrig,0.0,0.0,0.86,5.51,0.0,1.22,9.56,2.63,0.495,depends on the weights
+01200522,Elberfelder Straße,Mitte,67,high,mittel,67.2,11.51,2.74,17.58,6.26,1.28,0.0,5.64,0.321,depends on the weights
+01200623,Stephankiez,Mitte,121,high,mittel,90.1,8.04,4.96,31.75,15.17,0.7,0.0,13.67,0.564,depends on the weights
 01200624,Heidestraße,Mitte,212,medium,mittel,0.5,0.53,8.68,0.0,0.14,12.25,0.0,0.0,0.0,never
 01200625,Lübecker Straße,Mitte,2,medium,mittel,100.0,1.13,0.08,0.0,0.28,0.0,0.0,0.0,,
-01200626,Thomasiusstraße,Mitte,112,medium,mittel,81.2,27.75,4.59,0.0,12.66,1.22,0.0,0.0,0.0,never
-01200627,Zillesiedlung,Mitte,13,medium,sehr niedrig,92.3,0.08,0.53,0.0,1.67,0.06,5.92,12.0,0.679,depends on the weights
-01200628,Lüneburger Straße,Mitte,129,high,mittel,14.0,1.51,5.28,0.0,2.5,6.44,0.0,0.0,0.0,never
+01200626,Thomasiusstraße,Mitte,112,medium,mittel,81.2,27.75,4.59,0.0,12.66,1.22,0.0,0.0,0.061,depends on the weights
+01200627,Zillesiedlung,Mitte,13,medium,sehr niedrig,92.3,0.08,0.53,0.0,1.67,0.06,5.92,12.0,0.752,depends on the weights
+01200628,Lüneburger Straße,Mitte,129,high,mittel,14.0,1.51,5.28,33.85,2.5,6.44,0.0,2.26,0.109,depends on the weights
 01200629,Hansaviertel,Mitte,65,medium,mittel,21.5,7.44,2.66,0.0,1.95,2.96,0.0,0.0,0.0,never
-01300730,Drontheimer Straße,Mitte,44,medium,sehr niedrig,56.8,5.7,1.8,0.0,3.48,1.1,20.04,25.0,0.437,depends on the weights
-01300731,Koloniestraße,Mitte,82,medium,sehr niedrig,41.5,4.95,3.36,0.0,4.73,2.79,37.34,34.0,0.376,depends on the weights
-01300732,Soldiner Straße,Mitte,72,medium,sehr niedrig,76.4,4.11,2.95,0.0,7.65,0.99,32.79,55.0,0.558,depends on the weights
-01300733,Gesundbrunnen,Mitte,69,medium,niedrig,71.0,1.55,2.83,0.0,6.82,1.16,31.42,49.0,0.498,depends on the weights
-01300834,Brunnenstraße,Mitte,52,medium,niedrig,76.9,4.45,2.13,0.0,5.57,0.7,23.68,40.0,0.558,depends on the weights
+01300730,Drontheimer Straße,Mitte,44,medium,sehr niedrig,56.8,5.7,1.8,0.0,3.48,1.1,20.04,25.0,0.646,depends on the weights
+01300731,Koloniestraße,Mitte,82,medium,sehr niedrig,41.5,4.95,3.36,0.0,4.73,2.79,37.34,34.0,0.54,depends on the weights
+01300732,Soldiner Straße,Mitte,72,medium,sehr niedrig,76.4,4.11,2.95,0.0,7.65,0.99,32.79,55.0,0.798,depends on the weights
+01300733,Gesundbrunnen,Mitte,69,medium,niedrig,71.0,1.55,2.83,0.0,6.82,1.16,31.42,49.0,0.767,depends on the weights
+01300834,Brunnenstraße,Mitte,52,medium,niedrig,76.9,4.45,2.13,0.0,5.57,0.7,23.68,40.0,0.798,depends on the weights
 01300835,Humboldthain Süd,Mitte,61,medium,mittel,75.4,6.34,2.5,0.0,6.4,0.87,0.0,0.0,0.0,never
-01300836,Humboldthain Nordwest,Mitte,92,high,sehr niedrig,52.2,9.63,3.77,0.0,6.68,2.55,41.89,48.0,0.585,depends on the weights
+01300836,Humboldthain Nordwest,Mitte,92,high,sehr niedrig,52.2,9.63,3.77,23.88,6.68,2.55,41.89,53.52,0.813,stable
 01400937,Afrikanische Straße,Mitte,124,low,mittel,74.2,23.07,5.08,0.0,12.8,1.86,0.0,0.0,0.0,never
 01400938,Kameruner Straße,Mitte,48,medium,mittel,12.5,6.3,1.97,0.0,0.83,2.44,0.0,0.0,0.0,never
-01400939,Glasgower Straße,Mitte,13,high,mittel,100.0,4.3,0.53,0.0,1.81,0.0,0.0,0.0,0.315,depends on the weights
-01400940,Schillerpark,Mitte,17,medium,mittel,100.0,0.68,0.7,0.0,2.37,0.0,0.0,0.0,0.189,depends on the weights
-01400941,Londoner Straße,Mitte,15,medium,mittel,100.0,0.79,0.61,0.0,2.09,0.0,0.0,0.0,0.189,depends on the weights
-01400942,Westliche Müllerstraße,Mitte,46,high,mittel,60.9,7.21,1.88,0.0,3.9,1.04,0.0,0.0,0.0,never
+01400939,Glasgower Straße,Mitte,13,high,mittel,100.0,4.3,0.53,3.41,1.81,0.0,0.0,1.63,0.67,depends on the weights
+01400940,Schillerpark,Mitte,17,medium,mittel,100.0,0.68,0.7,0.0,2.37,0.0,0.0,0.0,0.333,depends on the weights
+01400941,Londoner Straße,Mitte,15,medium,mittel,100.0,0.79,0.61,0.0,2.09,0.0,0.0,0.0,0.273,depends on the weights
+01400942,Westliche Müllerstraße,Mitte,46,high,mittel,60.9,7.21,1.88,12.07,3.9,1.04,0.0,3.51,0.261,depends on the weights
 01401043,Antonstraße,Mitte,7,medium,niedrig,85.7,0.98,0.29,0.0,0.83,0.06,3.19,6.0,,
-01401044,Uferstraße,Mitte,53,high,sehr niedrig,83.0,22.69,2.17,0.0,6.12,0.52,24.13,44.0,0.782,depends on the weights
-01401045,Schwedenstraße,Mitte,34,medium,niedrig,61.8,2.64,1.39,0.0,2.92,0.75,15.48,21.0,0.452,depends on the weights
-01401046,Nordufer,Mitte,37,high,mittel,83.8,6.27,1.52,0.0,4.31,0.35,0.0,0.0,0.045,depends on the weights
+01401044,Uferstraße,Mitte,53,high,sehr niedrig,83.0,22.69,2.17,10.5,6.12,0.52,24.13,45.13,0.964,stable
+01401045,Schwedenstraße,Mitte,34,medium,niedrig,61.8,2.64,1.39,0.0,2.92,0.75,15.48,21.0,0.707,depends on the weights
+01401046,Nordufer,Mitte,37,high,mittel,83.8,6.27,1.52,9.71,4.31,0.35,0.0,3.89,0.503,depends on the weights
 01401047,Sparrplatz,Mitte,19,medium,mittel,15.8,4.49,0.78,0.0,0.42,0.93,0.0,0.0,0.0,never
-01401048,Leopoldplatz,Mitte,41,high,mittel,97.6,3.81,1.68,0.0,5.57,0.06,0.0,0.0,0.258,depends on the weights
-01401049,Schulstraße,Mitte,39,medium,sehr niedrig,59.0,3.62,1.6,0.0,3.2,0.93,17.76,23.0,0.452,depends on the weights
-02100101,Askanischer Platz,Friedrichshain-Kreuzberg,19,medium,niedrig,10.5,0.53,0.78,0.0,0.28,0.99,8.65,2.0,0.131,depends on the weights
-02100102,Mehringplatz,Friedrichshain-Kreuzberg,27,medium,sehr niedrig,7.4,0.57,1.11,0.0,0.28,1.45,12.3,2.0,0.191,depends on the weights
-02100103,Am Berlin Museum,Friedrichshain-Kreuzberg,13,medium,niedrig,15.4,0.08,0.53,0.0,0.28,0.64,5.92,2.0,0.343,depends on the weights
-02100104,Moritzplatz,Friedrichshain-Kreuzberg,32,high,niedrig,81.2,1.25,1.31,7.94,3.62,0.35,14.57,26.45,0.949,stable
-02100105,Prinzenstraße,Friedrichshain-Kreuzberg,20,medium,sehr niedrig,15.0,0.42,0.82,0.0,0.42,0.99,9.11,3.0,0.419,depends on the weights
-02100106,Wassertorplatz,Friedrichshain-Kreuzberg,45,medium,sehr niedrig,97.8,5.21,1.84,0.0,6.12,0.06,20.49,44.0,0.888,stable
+01401048,Leopoldplatz,Mitte,41,high,mittel,97.6,3.81,1.68,10.76,5.57,0.06,0.0,5.02,0.655,depends on the weights
+01401049,Schulstraße,Mitte,39,medium,sehr niedrig,59.0,3.62,1.6,0.0,3.2,0.93,17.76,23.0,0.631,depends on the weights
+02100101,Askanischer Platz,Friedrichshain-Kreuzberg,19,medium,niedrig,10.5,0.53,0.78,0.0,0.28,0.99,8.65,2.0,0.085,depends on the weights
+02100102,Mehringplatz,Friedrichshain-Kreuzberg,27,medium,sehr niedrig,7.4,0.57,1.11,0.0,0.28,1.45,12.3,2.0,0.161,depends on the weights
+02100103,Am Berlin Museum,Friedrichshain-Kreuzberg,13,medium,niedrig,15.4,0.08,0.53,0.0,0.28,0.64,5.92,2.0,0.237,depends on the weights
+02100104,Moritzplatz,Friedrichshain-Kreuzberg,32,high,niedrig,81.2,1.25,1.31,3.67,3.62,0.35,14.57,26.25,0.843,stable
+02100105,Prinzenstraße,Friedrichshain-Kreuzberg,20,medium,sehr niedrig,15.0,0.42,0.82,0.0,0.42,0.99,9.11,3.0,0.358,depends on the weights
+02100106,Wassertorplatz,Friedrichshain-Kreuzberg,45,medium,sehr niedrig,97.8,5.21,1.84,0.0,6.12,0.06,20.49,44.0,0.798,depends on the weights
 02200207,Gleisdreieck,Friedrichshain-Kreuzberg,25,medium,hoch,52.0,7.66,1.02,0.0,1.81,0.7,0.0,0.0,0.0,never
-02200208,Rathaus Yorckstraße,Friedrichshain-Kreuzberg,74,high,mittel,59.5,6.98,3.03,28.36,6.12,1.74,0.0,5.45,0.227,depends on the weights
-02200209,Viktoriapark,Friedrichshain-Kreuzberg,67,high,mittel,64.2,21.74,2.74,19.29,5.98,1.39,0.0,4.54,0.136,depends on the weights
-02200210,Urbanstraße,Friedrichshain-Kreuzberg,122,high,mittel,65.6,16.61,5.0,40.27,11.13,2.44,0.0,10.67,0.212,depends on the weights
-02200211,Chamissokiez,Friedrichshain-Kreuzberg,85,high,mittel,69.4,14.61,3.48,23.26,8.21,1.51,0.0,7.27,0.152,depends on the weights
+02200208,Rathaus Yorckstraße,Friedrichshain-Kreuzberg,74,high,mittel,59.5,6.98,3.03,13.12,6.12,1.74,0.0,3.01,0.0,never
+02200209,Viktoriapark,Friedrichshain-Kreuzberg,67,high,mittel,64.2,21.74,2.74,8.92,5.98,1.39,0.0,2.51,0.0,never
+02200210,Urbanstraße,Friedrichshain-Kreuzberg,122,high,mittel,65.6,16.61,5.0,18.63,11.13,2.44,0.0,5.89,0.0,never
+02200211,Chamissokiez,Friedrichshain-Kreuzberg,85,high,mittel,69.4,14.61,3.48,10.76,8.21,1.51,0.0,4.01,0.0,never
 02200212,Graefekiez Süd,Friedrichshain-Kreuzberg,45,medium,mittel,62.2,5.74,1.84,0.0,3.9,0.99,0.0,0.0,0.0,never
-02200213,Graefekiez Nord,Friedrichshain-Kreuzberg,83,high,mittel,97.6,7.25,3.4,35.17,11.27,0.12,0.0,13.63,0.621,depends on the weights
-02300314,Oranienplatz,Friedrichshain-Kreuzberg,53,high,niedrig,88.7,2.15,2.17,23.82,6.54,0.35,24.13,48.36,0.995,stable
-02300315,Lausitzer Platz,Friedrichshain-Kreuzberg,93,high,mittel,84.9,6.23,3.81,27.23,10.99,0.81,0.0,9.31,0.409,depends on the weights
-02300316,Köpenicker Straße,Friedrichshain-Kreuzberg,47,high,mittel,78.7,6.04,1.93,4.54,5.15,0.58,0.0,1.59,0.0,never
-02300417,Reichenberger Straße West,Friedrichshain-Kreuzberg,23,high,mittel,87.0,4.42,0.94,9.64,2.78,0.17,0.0,3.63,0.53,depends on the weights
+02200213,Graefekiez Nord,Friedrichshain-Kreuzberg,83,high,mittel,97.6,7.25,3.4,16.27,11.27,0.12,0.0,7.52,0.5,depends on the weights
+02300314,Oranienplatz,Friedrichshain-Kreuzberg,53,high,niedrig,88.7,2.15,2.17,11.02,6.54,0.35,24.13,47.75,0.979,stable
+02300315,Lausitzer Platz,Friedrichshain-Kreuzberg,93,high,mittel,84.9,6.23,3.81,12.6,10.99,0.81,0.0,5.14,0.182,depends on the weights
+02300316,Köpenicker Straße,Friedrichshain-Kreuzberg,47,high,mittel,78.7,6.04,1.93,2.1,5.15,0.58,0.0,0.88,0.0,never
+02300417,Reichenberger Straße West,Friedrichshain-Kreuzberg,23,high,mittel,87.0,4.42,0.94,4.46,2.78,0.17,0.0,2.01,0.348,depends on the weights
 02300418,Reichenberger Straße Ost,Friedrichshain-Kreuzberg,60,medium,mittel,78.3,3.44,2.46,0.0,6.54,0.75,0.0,0.0,0.0,never
-02300419,Wrangelkiez,Friedrichshain-Kreuzberg,138,high,mittel,87.0,6.38,5.65,38.57,16.7,1.04,0.0,12.95,0.424,depends on the weights
+02300419,Wrangelkiez,Friedrichshain-Kreuzberg,138,high,mittel,87.0,6.38,5.65,17.84,16.7,1.04,0.0,7.15,0.197,depends on the weights
 02400520,Barnimkiez,Friedrichshain-Kreuzberg,33,medium,mittel,36.4,0.11,1.35,0.0,1.67,1.22,0.0,0.0,0.0,never
 02400521,Friedenstraße,Friedrichshain-Kreuzberg,82,medium,mittel,57.3,5.25,3.36,0.0,6.54,2.03,0.0,0.0,0.0,never
 02400522,Richard-Sorge-Viertel,Friedrichshain-Kreuzberg,124,medium,mittel,75.0,12.57,5.08,0.0,12.94,1.8,0.0,0.0,0.0,never
 02400623,Andreasviertel,Friedrichshain-Kreuzberg,24,medium,mittel,33.3,0.49,0.98,0.0,1.11,0.93,0.0,0.0,0.0,never
 02400624,Weberwiese,Friedrichshain-Kreuzberg,59,medium,mittel,39.0,4.53,2.42,0.0,3.2,2.09,0.0,0.0,0.0,never
-02400625,Wriezener Bahnhof,Friedrichshain-Kreuzberg,148,high,mittel,37.2,0.15,6.06,65.8,7.65,5.4,0.0,12.49,0.197,depends on the weights
-02500726,Hausburgviertel,Friedrichshain-Kreuzberg,75,high,mittel,82.7,6.08,3.07,13.05,8.63,0.75,0.0,5.22,0.167,depends on the weights
-02500727,Forckenbeckplatz,Friedrichshain-Kreuzberg,61,high,mittel,62.3,9.17,2.5,19.85,5.29,1.34,0.0,2.95,0.167,depends on the weights
-02500728,Samariterviertel,Friedrichshain-Kreuzberg,75,high,mittel,74.7,14.12,3.07,35.17,7.79,1.1,0.0,11.36,0.409,depends on the weights
+02400625,Wriezener Bahnhof,Friedrichshain-Kreuzberg,148,high,mittel,37.2,0.15,6.06,30.44,7.65,5.4,0.0,6.9,0.0,never
+02500726,Hausburgviertel,Friedrichshain-Kreuzberg,75,high,mittel,82.7,6.08,3.07,6.04,8.63,0.75,0.0,2.88,0.015,depends on the weights
+02500727,Forckenbeckplatz,Friedrichshain-Kreuzberg,61,high,mittel,62.3,9.17,2.5,9.18,5.29,1.34,0.0,1.63,0.0,never
+02500728,Samariterviertel,Friedrichshain-Kreuzberg,75,high,mittel,74.7,14.12,3.07,16.27,7.79,1.1,0.0,6.27,0.273,depends on the weights
 02500729,Pettenkofer Straße,Friedrichshain-Kreuzberg,54,medium,mittel,61.1,5.81,2.21,0.0,4.59,1.22,0.0,0.0,0.0,never
-02500830,Niederbarnimstraße,Friedrichshain-Kreuzberg,53,high,mittel,41.5,3.17,2.17,20.99,3.06,1.8,0.0,3.41,0.152,depends on the weights
-02500831,Wismarplatz,Friedrichshain-Kreuzberg,61,high,mittel,29.5,8.83,2.5,25.52,2.5,2.5,0.0,2.04,0.152,depends on the weights
-02500832,Traveplatz,Friedrichshain-Kreuzberg,131,high,mittel,48.1,4.72,5.37,60.69,8.77,3.95,0.0,11.36,0.242,depends on the weights
-02500833,Boxhagener Platz,Friedrichshain-Kreuzberg,103,high,mittel,88.3,5.29,4.22,36.87,12.66,0.7,0.0,12.72,0.53,depends on the weights
-02500834,Revaler Straße,Friedrichshain-Kreuzberg,171,high,mittel,59.1,10.15,7.0,49.91,14.06,4.06,0.0,14.54,0.106,depends on the weights
-02500835,Stralauer Kiez,Friedrichshain-Kreuzberg,45,high,mittel,73.3,4.11,1.84,10.21,4.59,0.7,0.0,2.5,0.091,depends on the weights
-02500836,Stralauer Halbinsel,Friedrichshain-Kreuzberg,72,high,hoch,19.4,8.08,2.95,26.09,1.95,3.37,0.0,1.14,0.076,depends on the weights
+02500830,Niederbarnimstraße,Friedrichshain-Kreuzberg,53,high,mittel,41.5,3.17,2.17,9.71,3.06,1.8,0.0,1.88,0.0,never
+02500831,Wismarplatz,Friedrichshain-Kreuzberg,61,high,mittel,29.5,8.83,2.5,11.81,2.5,2.5,0.0,1.13,0.0,never
+02500832,Traveplatz,Friedrichshain-Kreuzberg,131,high,mittel,48.1,4.72,5.37,28.08,8.77,3.95,0.0,6.27,0.015,depends on the weights
+02500833,Boxhagener Platz,Friedrichshain-Kreuzberg,103,high,mittel,88.3,5.29,4.22,17.06,12.66,0.7,0.0,7.02,0.318,depends on the weights
+02500834,Revaler Straße,Friedrichshain-Kreuzberg,171,high,mittel,59.1,10.15,7.0,23.09,14.06,4.06,0.0,8.03,0.0,never
+02500835,Stralauer Kiez,Friedrichshain-Kreuzberg,45,high,mittel,73.3,4.11,1.84,4.72,4.59,0.7,0.0,1.38,0.0,never
+02500836,Stralauer Halbinsel,Friedrichshain-Kreuzberg,72,high,hoch,19.4,8.08,2.95,12.07,1.95,3.37,0.0,0.63,0.0,never
 03100101,Bucher Forst,Pankow,300,low,mittel,12.7,0.0,12.29,0.0,5.29,15.21,0.0,0.0,0.0,never
 03100102,Klinikum Buch,Pankow,14,low,mittel,0.0,0.0,0.57,0.0,0.0,0.81,0.0,0.0,0.0,never
 03100103,Karower Chaussee,Pankow,79,low,niedrig,0.0,0.0,3.24,0.0,0.0,4.59,35.97,0.0,0.01,depends on the weights
@@ -115,35 +115,35 @@ plr_id,plr_name,district,young_street_trees,heat,social_status,near_working_pump
 03400830,Kissingenviertel,Pankow,233,medium,mittel,12.9,18.35,9.54,0.0,4.17,11.78,0.0,0.0,0.0,never
 03400831,,Pankow,15,,,13.3,0.0,0.61,0.0,0.28,0.75,0.0,0.0,0.0,never
 03500932,Bühringstraße,Pankow,32,medium,mittel,56.2,0.3,1.31,0.0,2.5,0.81,0.0,0.0,0.0,never
-03500933,Weißer See,Pankow,17,medium,mittel,82.4,1.74,0.7,0.0,1.95,0.17,0.0,0.0,0.341,depends on the weights
+03500933,Weißer See,Pankow,17,medium,mittel,82.4,1.74,0.7,0.0,1.95,0.17,0.0,0.0,0.098,depends on the weights
 03500934,Weißenseer Spitze,Pankow,107,medium,mittel,30.8,23.93,4.38,0.0,4.59,4.3,0.0,0.0,0.0,never
-03500935,Behaimstraße,Pankow,23,high,mittel,43.5,6.23,0.94,12.48,1.39,0.75,0.0,2.04,0.288,depends on the weights
-03500936,Komponistenviertel Weißensee,Pankow,69,medium,mittel,62.3,7.44,2.83,0.0,5.98,1.51,0.0,0.0,0.076,depends on the weights
+03500935,Behaimstraße,Pankow,23,high,mittel,43.5,6.23,0.94,5.77,1.39,0.75,0.0,1.13,0.136,depends on the weights
+03500936,Komponistenviertel Weißensee,Pankow,69,medium,mittel,62.3,7.44,2.83,0.0,5.98,1.51,0.0,0.0,0.0,never
 03501037,Rathaus Weißensee,Pankow,4,medium,mittel,0.0,0.08,0.16,0.0,0.0,0.23,0.0,0.0,,
 03501038,Hansastraße,Pankow,7,low,mittel,0.0,0.6,0.29,0.0,0.0,0.41,0.0,0.0,,
 03601139,Norweger Viertel,Pankow,68,medium,mittel,0.0,0.45,2.79,0.0,0.0,3.95,0.0,0.0,0.0,never
-03601140,Malmöer Straße,Pankow,91,high,mittel,67.0,6.34,3.73,24.39,8.49,1.74,0.0,7.27,0.076,depends on the weights
-03601141,Arnimplatz,Pankow,98,high,mittel,22.4,10.12,4.01,35.73,3.06,4.41,0.0,0.23,0.076,depends on the weights
-03601142,Falkplatz,Pankow,241,high,mittel,54.4,16.23,9.87,125.92,18.23,6.39,0.0,26.35,0.303,depends on the weights
-03601243,Rodenbergstraße,Pankow,172,high,mittel,46.5,11.74,7.05,60.69,11.13,5.34,0.0,12.95,0.121,depends on the weights
+03601140,Malmöer Straße,Pankow,91,high,mittel,67.0,6.34,3.73,11.02,8.49,1.74,0.0,4.01,0.0,never
+03601141,Arnimplatz,Pankow,98,high,mittel,22.4,10.12,4.01,16.53,3.06,4.41,0.0,0.13,0.0,never
+03601142,Falkplatz,Pankow,241,high,mittel,54.4,16.23,9.87,56.68,18.23,6.39,0.0,13.79,0.152,depends on the weights
+03601243,Rodenbergstraße,Pankow,172,high,mittel,46.5,11.74,7.05,28.08,11.13,5.34,0.0,7.15,0.0,never
 03601244,Humannplatz,Pankow,135,medium,mittel,28.1,9.82,5.53,0.0,5.29,5.63,0.0,0.0,0.0,never
 03601245,Ostseestraße,Pankow,78,medium,mittel,0.0,7.06,3.2,0.0,0.0,4.53,0.0,0.0,0.0,never
-03601346,Gethsemanekirche,Pankow,95,high,mittel,38.9,4.49,3.89,26.66,5.15,3.37,0.0,7.27,0.03,depends on the weights
-03601347,Helmholtzplatz,Pankow,98,high,mittel,8.2,2.3,4.01,44.24,1.11,5.22,0.0,1.36,0.136,depends on the weights
-03601348,Senefelderstraße,Pankow,40,high,mittel,60.0,14.08,1.64,10.78,3.34,0.93,0.0,3.63,0.045,depends on the weights
-03601449,Michelangelostraße,Pankow,20,medium,niedrig,5.0,0.04,0.82,0.0,0.14,1.1,9.11,1.0,0.449,depends on the weights
-03601450,Volkspark Prenzlauer Berg,Pankow,52,medium,sehr niedrig,0.0,0.11,2.13,0.0,0.0,3.02,23.68,0.0,0.298,depends on the weights
-03601451,Anton-Saefkow-Park,Pankow,17,medium,mittel,88.2,3.17,0.7,0.0,2.09,0.12,0.0,0.0,0.144,depends on the weights
-03601452,Velodrom,Pankow,15,medium,mittel,86.7,2.38,0.61,0.0,1.81,0.12,0.0,0.0,0.318,depends on the weights
-03601453,Alter Schlachthof,Pankow,51,high,hoch,54.9,3.51,2.09,28.93,3.9,1.34,0.0,6.36,0.333,depends on the weights
-03701554,Teutoburger Platz,Pankow,85,high,mittel,0.0,3.89,3.48,29.5,0.0,4.93,0.0,0.0,0.061,depends on the weights
-03701555,Sredzkistraße,Pankow,37,high,mittel,78.4,3.36,1.52,19.29,4.04,0.46,0.0,6.13,0.455,depends on the weights
-03701556,Kollwitzplatz,Pankow,28,high,hoch,32.1,1.77,1.15,5.1,1.25,1.1,0.0,1.14,0.0,never
+03601346,Gethsemanekirche,Pankow,95,high,mittel,38.9,4.49,3.89,11.55,5.15,3.37,0.0,3.76,0.0,never
+03601347,Helmholtzplatz,Pankow,98,high,mittel,8.2,2.3,4.01,16.79,1.11,5.22,0.0,0.5,0.0,never
+03601348,Senefelderstraße,Pankow,40,high,mittel,60.0,14.08,1.64,3.41,3.34,0.93,0.0,1.38,0.0,never
+03601449,Michelangelostraße,Pankow,20,medium,niedrig,5.0,0.04,0.82,0.0,0.14,1.1,9.11,1.0,0.343,depends on the weights
+03601450,Volkspark Prenzlauer Berg,Pankow,52,medium,sehr niedrig,0.0,0.11,2.13,0.0,0.0,3.02,23.68,0.0,0.222,depends on the weights
+03601451,Anton-Saefkow-Park,Pankow,17,medium,mittel,88.2,3.17,0.7,0.0,2.09,0.12,0.0,0.0,0.076,depends on the weights
+03601452,Velodrom,Pankow,15,medium,mittel,86.7,2.38,0.61,0.0,1.81,0.12,0.0,0.0,0.136,depends on the weights
+03601453,Alter Schlachthof,Pankow,51,high,hoch,54.9,3.51,2.09,13.38,3.9,1.34,0.0,3.51,0.246,depends on the weights
+03701554,Teutoburger Platz,Pankow,85,high,mittel,0.0,3.89,3.48,13.12,0.0,4.93,0.0,0.0,0.0,never
+03701555,Sredzkistraße,Pankow,37,high,mittel,78.4,3.36,1.52,8.92,4.04,0.46,0.0,3.39,0.364,depends on the weights
+03701556,Kollwitzplatz,Pankow,28,high,hoch,32.1,1.77,1.15,2.36,1.25,1.1,0.0,0.63,0.0,never
 03701657,Thälmannpark,Pankow,52,medium,mittel,34.6,0.98,2.13,0.0,2.5,1.97,0.0,0.0,0.0,never
-03701658,Christburger Straße,Pankow,13,high,mittel,38.5,3.17,0.53,2.84,0.7,0.46,0.0,0.91,0.0,never
-03701659,Immanuelkirchstraße,Pankow,22,high,mittel,31.8,3.81,0.9,11.34,0.97,0.87,0.0,1.14,0.224,depends on the weights
-03701660,Bötzowstraße,Pankow,152,high,mittel,84.2,21.67,6.23,73.17,17.81,1.39,0.0,24.07,0.53,depends on the weights
-04100101,Jungfernheide/Plötzensee,Charlottenburg-Wilmersdorf,94,medium,niedrig,78.7,1.51,3.85,0.0,10.3,1.16,42.81,74.0,0.573,depends on the weights
+03701658,Christburger Straße,Pankow,13,high,mittel,38.5,3.17,0.53,1.31,0.7,0.46,0.0,0.5,0.0,never
+03701659,Immanuelkirchstraße,Pankow,22,high,mittel,31.8,3.81,0.9,3.94,0.97,0.87,0.0,0.63,0.0,never
+03701660,Bötzowstraße,Pankow,152,high,mittel,84.2,21.67,6.23,30.7,17.81,1.39,0.0,11.91,0.333,depends on the weights
+04100101,Jungfernheide/Plötzensee,Charlottenburg-Wilmersdorf,94,medium,niedrig,78.7,1.51,3.85,0.0,10.3,1.16,42.81,74.0,0.767,depends on the weights
 04200203,Olympiagelände,Charlottenburg-Wilmersdorf,29,medium,hoch,3.4,0.04,1.19,0.0,0.14,1.63,0.0,0.0,0.0,never
 04200204,Angerburger Allee,Charlottenburg-Wilmersdorf,8,low,mittel,0.0,2.15,0.33,0.0,0.0,0.46,0.0,0.0,,
 04200205,Flatowallee,Charlottenburg-Wilmersdorf,33,low,mittel,42.4,0.04,1.35,0.0,1.95,1.1,0.0,0.0,0.0,never
@@ -152,20 +152,20 @@ plr_id,plr_name,district,young_street_trees,heat,social_status,near_working_pump
 04200308,Branitzer Platz,Charlottenburg-Wilmersdorf,164,low,mittel,19.5,4.08,6.72,0.0,4.45,7.66,0.0,0.0,0.0,never
 04200309,Neu Westend,Charlottenburg-Wilmersdorf,135,low,mittel,42.2,5.29,5.53,0.0,7.93,4.53,0.0,0.0,0.0,never
 04200310,Fürstenplatz,Charlottenburg-Wilmersdorf,235,medium,mittel,37.0,8.19,9.63,0.0,12.11,8.59,0.0,0.0,0.0,never
-04200311,Königin-Elisabeth-Straße,Charlottenburg-Wilmersdorf,62,high,mittel,17.7,8.38,2.54,0.0,1.53,2.96,0.0,0.0,0.0,never
+04200311,Königin-Elisabeth-Straße,Charlottenburg-Wilmersdorf,62,high,mittel,17.7,8.38,2.54,12.07,1.53,2.96,0.0,1.25,0.0,never
 04300412,Schlossgarten,Charlottenburg-Wilmersdorf,26,low,mittel,15.4,2.83,1.07,0.0,0.56,1.28,0.0,0.0,0.0,never
-04300413,Klausenerplatz,Charlottenburg-Wilmersdorf,40,medium,mittel,95.0,2.45,1.64,0.0,5.29,0.12,0.0,0.0,0.152,depends on the weights
-04300414,Schloßstraße,Charlottenburg-Wilmersdorf,76,high,mittel,65.8,24.99,3.11,0.0,6.96,1.51,0.0,0.0,0.0,never
+04300413,Klausenerplatz,Charlottenburg-Wilmersdorf,40,medium,mittel,95.0,2.45,1.64,0.0,5.29,0.12,0.0,0.0,0.333,depends on the weights
+04300414,Schloßstraße,Charlottenburg-Wilmersdorf,76,high,mittel,65.8,24.99,3.11,15.22,6.96,1.51,0.0,4.64,0.091,depends on the weights
 04300415,Lietzensee,Charlottenburg-Wilmersdorf,30,medium,mittel,40.0,12.0,1.23,0.0,1.67,1.04,0.0,0.0,0.0,never
-04300416,Amtsgerichtsplatz,Charlottenburg-Wilmersdorf,113,high,mittel,60.2,13.25,4.63,0.0,9.46,2.61,0.0,0.0,0.0,never
-04300517,Tegeler Weg,Charlottenburg-Wilmersdorf,54,high,mittel,70.4,8.12,2.21,0.0,5.29,0.93,0.0,0.0,0.0,never
-04300518,Kaiserin-Augusta-Allee,Charlottenburg-Wilmersdorf,88,high,mittel,76.1,10.04,3.6,0.0,9.32,1.22,0.0,0.0,0.0,never
+04300416,Amtsgerichtsplatz,Charlottenburg-Wilmersdorf,113,high,mittel,60.2,13.25,4.63,22.04,9.46,2.61,0.0,6.27,0.015,depends on the weights
+04300517,Tegeler Weg,Charlottenburg-Wilmersdorf,54,high,mittel,70.4,8.12,2.21,11.81,5.29,0.93,0.0,3.64,0.212,depends on the weights
+04300518,Kaiserin-Augusta-Allee,Charlottenburg-Wilmersdorf,88,high,mittel,76.1,10.04,3.6,19.16,9.32,1.22,0.0,6.77,0.288,depends on the weights
 04300619,Alt-Lietzow,Charlottenburg-Wilmersdorf,36,medium,mittel,41.7,4.61,1.47,0.0,2.09,1.22,0.0,0.0,0.0,never
-04300620,Spreestadt,Charlottenburg-Wilmersdorf,59,high,mittel,50.8,5.21,2.42,0.0,4.17,1.68,0.0,0.0,0.0,never
-04300621,Richard-Wagner-Straße,Charlottenburg-Wilmersdorf,61,high,mittel,93.4,23.97,2.5,0.0,7.93,0.23,0.0,0.0,0.227,depends on the weights
-04300622,Ernst-Reuter-Platz,Charlottenburg-Wilmersdorf,93,high,mittel,37.6,7.21,3.81,0.0,4.87,3.37,0.0,0.0,0.0,never
-04300623,Karl-August-Platz,Charlottenburg-Wilmersdorf,151,high,mittel,82.1,31.52,6.19,0.0,17.26,1.57,0.0,0.0,0.0,never
-04300624,Savignyplatz,Charlottenburg-Wilmersdorf,79,high,mittel,29.1,4.15,3.24,0.0,3.2,3.25,0.0,0.0,0.0,never
+04300620,Spreestadt,Charlottenburg-Wilmersdorf,59,high,mittel,50.8,5.21,2.42,13.64,4.17,1.68,0.0,3.51,0.106,depends on the weights
+04300621,Richard-Wagner-Straße,Charlottenburg-Wilmersdorf,61,high,mittel,93.4,23.97,2.5,14.96,7.93,0.23,0.0,6.77,0.576,depends on the weights
+04300622,Ernst-Reuter-Platz,Charlottenburg-Wilmersdorf,93,high,mittel,37.6,7.21,3.81,22.04,4.87,3.37,0.0,4.26,0.091,depends on the weights
+04300623,Karl-August-Platz,Charlottenburg-Wilmersdorf,151,high,mittel,82.1,31.52,6.19,35.42,17.26,1.57,0.0,14.42,0.379,depends on the weights
+04300624,Savignyplatz,Charlottenburg-Wilmersdorf,79,high,mittel,29.1,4.15,3.24,17.32,3.2,3.25,0.0,2.88,0.03,depends on the weights
 04400726,Bismarckallee,Charlottenburg-Wilmersdorf,172,low,mittel,15.1,1.89,7.05,0.0,3.62,8.48,0.0,0.0,0.0,never
 04400727,Flinsberger Platz,Charlottenburg-Wilmersdorf,33,medium,mittel,33.3,2.49,1.35,0.0,1.53,1.28,0.0,0.0,0.0,never
 04400728,Hagenplatz,Charlottenburg-Wilmersdorf,65,low,mittel,6.2,3.55,2.66,0.0,0.56,3.54,0.0,0.0,0.0,never
@@ -173,73 +173,73 @@ plr_id,plr_name,district,young_street_trees,heat,social_status,near_working_pump
 04400830,Forckenbeckstraße,Charlottenburg-Wilmersdorf,52,medium,mittel,19.2,3.59,2.13,0.0,1.39,2.44,0.0,0.0,0.0,never
 04400831,Messelpark,Charlottenburg-Wilmersdorf,39,low,hoch,20.5,1.28,1.6,0.0,1.11,1.8,0.0,0.0,0.0,never
 04400832,Breite Straße,Charlottenburg-Wilmersdorf,73,medium,hoch,4.1,5.17,2.99,0.0,0.42,4.06,0.0,0.0,0.0,never
-04400833,Schlangenbader Straße,Charlottenburg-Wilmersdorf,14,medium,niedrig,14.3,0.38,0.57,0.0,0.28,0.7,6.38,2.0,0.058,depends on the weights
+04400833,Schlangenbader Straße,Charlottenburg-Wilmersdorf,14,medium,niedrig,14.3,0.38,0.57,0.0,0.28,0.7,6.38,2.0,0.404,depends on the weights
 04400834,Binger Straße,Charlottenburg-Wilmersdorf,36,medium,hoch,72.2,1.17,1.47,0.0,3.62,0.58,0.0,0.0,0.0,never
 04400835,Rüdesheimer Platz,Charlottenburg-Wilmersdorf,154,medium,mittel,66.9,12.34,6.31,0.0,14.33,2.96,0.0,0.0,0.0,never
-04500936,Droysenstraße,Charlottenburg-Wilmersdorf,31,high,mittel,93.5,4.64,1.27,0.0,4.04,0.12,0.0,0.0,0.227,depends on the weights
+04500936,Droysenstraße,Charlottenburg-Wilmersdorf,31,high,mittel,93.5,4.64,1.27,7.08,4.04,0.12,0.0,3.39,0.53,depends on the weights
 04500937,Halensee,Charlottenburg-Wilmersdorf,30,medium,mittel,53.3,2.79,1.23,0.0,2.23,0.81,0.0,0.0,0.0,never
-04500938,Hochmeisterplatz,Charlottenburg-Wilmersdorf,63,high,mittel,36.5,9.21,2.58,0.0,3.2,2.32,0.0,0.0,0.0,never
-04500939,Eisenzahnstraße,Charlottenburg-Wilmersdorf,31,high,mittel,45.2,3.47,1.27,0.0,1.95,0.99,0.0,0.0,0.0,never
-04501040,Hindemithplatz,Charlottenburg-Wilmersdorf,32,high,mittel,100.0,10.95,1.31,0.0,4.45,0.0,0.0,0.0,0.315,depends on the weights
-04501041,George-Grosz-Platz,Charlottenburg-Wilmersdorf,48,high,mittel,27.1,2.38,1.97,0.0,1.81,2.03,0.0,0.0,0.0,never
-04501042,Breitscheidplatz,Charlottenburg-Wilmersdorf,95,high,mittel,15.8,3.89,3.89,0.0,2.09,4.64,0.0,0.0,0.0,never
+04500938,Hochmeisterplatz,Charlottenburg-Wilmersdorf,63,high,mittel,36.5,9.21,2.58,10.23,3.2,2.32,0.0,1.13,0.0,never
+04500939,Eisenzahnstraße,Charlottenburg-Wilmersdorf,31,high,mittel,45.2,3.47,1.27,7.61,1.95,0.99,0.0,1.76,0.136,depends on the weights
+04501040,Hindemithplatz,Charlottenburg-Wilmersdorf,32,high,mittel,100.0,10.95,1.31,6.56,4.45,0.0,0.0,3.13,0.53,depends on the weights
+04501041,George-Grosz-Platz,Charlottenburg-Wilmersdorf,48,high,mittel,27.1,2.38,1.97,10.76,1.81,2.03,0.0,1.13,0.03,depends on the weights
+04501042,Breitscheidplatz,Charlottenburg-Wilmersdorf,95,high,mittel,15.8,3.89,3.89,24.14,2.09,4.64,0.0,1.88,0.076,depends on the weights
 04501043,Preußenpark,Charlottenburg-Wilmersdorf,71,medium,mittel,7.0,9.93,2.91,0.0,0.7,3.83,0.0,0.0,0.0,never
 04501044,Ludwigkirchplatz,Charlottenburg-Wilmersdorf,23,medium,mittel,0.0,1.89,0.94,0.0,0.0,1.34,0.0,0.0,0.0,never
-04501045,Schaperstraße,Charlottenburg-Wilmersdorf,37,high,mittel,35.1,3.74,1.52,0.0,1.81,1.39,0.0,0.0,0.0,never
+04501045,Schaperstraße,Charlottenburg-Wilmersdorf,37,high,mittel,35.1,3.74,1.52,8.92,1.81,1.39,0.0,1.5,0.091,depends on the weights
 04501146,Barstraße,Charlottenburg-Wilmersdorf,8,medium,mittel,12.5,4.95,0.33,0.0,0.14,0.41,0.0,0.0,,
-04501147,Leon-Jessel-Platz,Charlottenburg-Wilmersdorf,27,high,mittel,0.0,2.27,1.11,0.0,0.0,1.57,0.0,0.0,0.0,never
+04501147,Leon-Jessel-Platz,Charlottenburg-Wilmersdorf,27,high,mittel,0.0,2.27,1.11,5.51,0.0,1.57,0.0,0.0,0.0,never
 04501148,Brabanter Platz,Charlottenburg-Wilmersdorf,26,medium,mittel,0.0,4.11,1.07,0.0,0.0,1.51,0.0,0.0,0.0,never
-04501149,Nikolsburger Platz,Charlottenburg-Wilmersdorf,84,high,mittel,51.2,8.38,3.44,0.0,5.98,2.38,0.0,0.0,0.0,never
+04501149,Nikolsburger Platz,Charlottenburg-Wilmersdorf,84,high,mittel,51.2,8.38,3.44,21.78,5.98,2.38,0.0,5.39,0.197,depends on the weights
 04501150,Wilhelmsaue,Charlottenburg-Wilmersdorf,2,medium,mittel,50.0,2.0,0.08,0.0,0.14,0.06,0.0,0.0,,
-04501151,Hildegardstraße,Charlottenburg-Wilmersdorf,19,high,mittel,78.9,1.74,0.78,0.0,2.09,0.23,0.0,0.0,0.0,never
-04501152,Prager Platz,Charlottenburg-Wilmersdorf,50,high,mittel,10.0,5.32,2.05,0.0,0.7,2.61,0.0,0.0,0.0,never
-04501153,Babelsberger Straße,Charlottenburg-Wilmersdorf,16,high,mittel,87.5,5.55,0.66,0.0,1.95,0.12,0.0,0.0,0.129,depends on the weights
+04501151,Hildegardstraße,Charlottenburg-Wilmersdorf,19,high,mittel,78.9,1.74,0.78,4.99,2.09,0.23,0.0,1.88,0.443,depends on the weights
+04501152,Prager Platz,Charlottenburg-Wilmersdorf,50,high,mittel,10.0,5.32,2.05,6.04,0.7,2.61,0.0,0.5,0.0,never
+04501153,Babelsberger Straße,Charlottenburg-Wilmersdorf,16,high,mittel,87.5,5.55,0.66,4.2,1.95,0.12,0.0,1.76,0.533,depends on the weights
 05100101,Hakenfelde Nord,Spandau,19,low,mittel,5.3,0.23,0.78,0.0,0.14,1.04,0.0,0.0,0.0,never
 05100102,Am Forstacker,Spandau,1,low,mittel,0.0,0.0,0.04,0.0,0.0,0.06,0.0,0.0,,
 05100103,Mertensstraße,Spandau,55,medium,mittel,0.0,0.0,2.25,0.0,0.0,3.19,0.0,0.0,0.0,never
 05100104,Maselake,Spandau,86,medium,mittel,0.0,0.26,3.52,0.0,0.0,4.99,0.0,0.0,0.0,never
 05100105,Amorbacher Weg,Spandau,130,low,mittel,9.2,1.96,5.33,0.0,1.67,6.85,0.0,0.0,0.0,never
-05100206,Griesingerstraße,Spandau,16,low,niedrig,12.5,0.0,0.66,0.0,0.28,0.81,7.29,0.45,0.01,depends on the weights
+05100206,Griesingerstraße,Spandau,16,low,niedrig,12.5,0.0,0.66,0.0,0.28,0.81,7.29,0.25,0.01,depends on the weights
 05100207,An der Tränke,Spandau,1,low,mittel,0.0,0.0,0.04,0.0,0.0,0.06,0.0,0.0,,
-05100208,Im Spektefeld,Spandau,73,low,sehr niedrig,16.4,1.02,2.99,0.0,1.67,3.54,33.24,2.73,0.01,depends on the weights
-05100209,Westerwaldstraße,Spandau,55,low,sehr niedrig,32.7,0.0,2.25,0.0,2.5,2.15,25.05,4.09,0.146,depends on the weights
-05100210,Germersheimer Platz,Spandau,129,low,sehr niedrig,38.8,0.53,5.28,0.0,6.96,4.59,58.74,11.36,0.191,depends on the weights
+05100208,Im Spektefeld,Spandau,73,low,sehr niedrig,16.4,1.02,2.99,0.0,1.67,3.54,33.24,1.5,0.01,depends on the weights
+05100209,Westerwaldstraße,Spandau,55,low,sehr niedrig,32.7,0.0,2.25,0.0,2.5,2.15,25.05,2.26,0.131,depends on the weights
+05100210,Germersheimer Platz,Spandau,129,low,sehr niedrig,38.8,0.53,5.28,0.0,6.96,4.59,58.74,6.27,0.161,depends on the weights
 05100211,An der Kappe,Spandau,52,low,mittel,11.5,0.0,2.13,0.0,0.83,2.67,0.0,0.0,0.0,never
-05100312,Eckschanze,Spandau,46,medium,niedrig,87.0,0.23,1.88,0.0,5.57,0.35,20.95,40.0,0.634,depends on the weights
+05100312,Eckschanze,Spandau,46,medium,niedrig,87.0,0.23,1.88,0.0,5.57,0.35,20.95,40.0,0.54,depends on the weights
 05100313,Eiswerder,Spandau,122,medium,mittel,11.5,0.0,5.0,0.0,1.95,6.27,0.0,0.0,0.0,never
-05100314,Kurstraße,Spandau,44,medium,sehr niedrig,65.9,1.4,1.8,0.0,4.04,0.87,20.04,29.0,0.482,depends on the weights
+05100314,Kurstraße,Spandau,44,medium,sehr niedrig,65.9,1.4,1.8,0.0,4.04,0.87,20.04,29.0,0.404,depends on the weights
 05100315,Ackerstraße,Spandau,74,medium,mittel,44.6,1.51,3.03,0.0,4.59,2.38,0.0,0.0,0.0,never
-05100316,Carl-Schurz-Straße,Spandau,88,medium,niedrig,27.3,0.49,3.6,0.0,3.34,3.72,40.07,24.0,0.27,depends on the weights
-05100317,Freiheit,Spandau,13,medium,niedrig,7.7,0.19,0.53,0.0,0.14,0.7,5.92,1.0,0.058,depends on the weights
+05100316,Carl-Schurz-Straße,Spandau,88,medium,niedrig,27.3,0.49,3.6,0.0,3.34,3.72,40.07,24.0,0.161,depends on the weights
+05100317,Freiheit,Spandau,13,medium,niedrig,7.7,0.19,0.53,0.0,0.14,0.7,5.92,1.0,0.025,depends on the weights
 05200418,Isenburger Weg,Spandau,15,low,hoch,0.0,0.0,0.61,0.0,0.0,0.87,0.0,0.0,0.0,never
 05200419,Am Heideberg,Spandau,44,medium,mittel,2.3,0.6,1.8,0.0,0.14,2.5,0.0,0.0,0.0,never
 05200420,Staakener Straße,Spandau,48,medium,mittel,56.2,0.11,1.97,0.0,3.76,1.22,0.0,0.0,0.0,never
 05200421,Spandauer Straße,Spandau,15,low,mittel,0.0,0.11,0.61,0.0,0.0,0.87,0.0,0.0,0.0,never
 05200422,Werkstraße,Spandau,24,low,mittel,0.0,0.0,0.98,0.0,0.0,1.39,0.0,0.0,0.0,never
-05200423,Magistratsweg,Spandau,46,low,sehr niedrig,4.3,0.0,1.88,0.0,0.28,2.55,20.95,0.45,0.01,depends on the weights
+05200423,Magistratsweg,Spandau,46,low,sehr niedrig,4.3,0.0,1.88,0.0,0.28,2.55,20.95,0.25,0.01,depends on the weights
 05200524,Döberitzer Weg,Spandau,90,low,hoch,0.0,0.08,3.69,0.0,0.0,5.22,0.0,0.0,0.0,never
 05200525,Pillnitzer Weg,Spandau,13,low,hoch,0.0,0.04,0.53,0.0,0.0,0.75,0.0,0.0,0.0,never
-05200526,Rudolf-Wissell-Großsiedlung,Spandau,13,low,sehr niedrig,30.8,0.0,0.53,0.0,0.56,0.52,5.92,0.91,0.131,depends on the weights
-05200527,Maulbeerallee,Spandau,24,low,sehr niedrig,54.2,0.0,0.98,0.0,1.81,0.64,10.93,2.95,0.267,depends on the weights
+05200526,Rudolf-Wissell-Großsiedlung,Spandau,13,low,sehr niedrig,30.8,0.0,0.53,0.0,0.56,0.52,5.92,0.5,0.101,depends on the weights
+05200527,Maulbeerallee,Spandau,24,low,sehr niedrig,54.2,0.0,0.98,0.0,1.81,0.64,10.93,1.63,0.237,depends on the weights
 05200528,Weinmeisterhornweg,Spandau,82,low,mittel,41.5,0.83,3.36,0.0,4.73,2.79,0.0,0.0,0.0,never
 05200629,Borkumer Straße,Spandau,38,medium,mittel,2.6,1.06,1.56,0.0,0.14,2.15,0.0,0.0,0.0,never
 05200630,Wilhelmstadt West,Spandau,38,medium,mittel,42.1,1.32,1.56,0.0,2.23,1.28,0.0,0.0,0.0,never
 05200631,Wilhelmstadt Ost,Spandau,60,medium,mittel,5.0,0.34,2.46,0.0,0.42,3.31,0.0,0.0,0.0,never
 05200632,Tiefwerder,Spandau,5,medium,niedrig,0.0,0.0,0.2,0.0,0.0,0.29,2.28,0.0,,
-05200633,Graetschelsteig,Spandau,16,medium,niedrig,37.5,0.15,0.66,0.0,0.83,0.58,7.29,6.0,0.331,depends on the weights
+05200633,Graetschelsteig,Spandau,16,medium,niedrig,37.5,0.15,0.66,0.0,0.83,0.58,7.29,6.0,0.267,depends on the weights
 05200634,Börnicker Straße,Spandau,3,low,mittel,0.0,0.0,0.12,0.0,0.0,0.17,0.0,0.0,,
 05300735,Haveleck,Spandau,29,medium,mittel,0.0,0.0,1.19,0.0,0.0,1.68,0.0,0.0,0.0,never
 05300736,Zitadellenweg,Spandau,6,medium,mittel,0.0,0.11,0.25,0.0,0.0,0.35,0.0,0.0,,
-05300737,Gartenfelder Straße,Spandau,19,medium,niedrig,0.0,0.11,0.78,0.0,0.0,1.1,8.65,0.0,0.058,depends on the weights
-05300840,Nonnendammallee,Spandau,14,medium,sehr niedrig,14.3,0.0,0.57,0.0,0.28,0.7,6.38,2.0,0.058,depends on the weights
-05300841,Siemensdamm,Spandau,21,high,mittel,100.0,0.98,0.86,0.0,2.92,0.0,0.0,0.0,0.315,depends on the weights
+05300737,Gartenfelder Straße,Spandau,19,medium,niedrig,0.0,0.11,0.78,0.0,0.0,1.1,8.65,0.0,0.025,depends on the weights
+05300840,Nonnendammallee,Spandau,14,medium,sehr niedrig,14.3,0.0,0.57,0.0,0.28,0.7,6.38,2.0,0.025,depends on the weights
+05300841,Siemensdamm,Spandau,21,high,mittel,100.0,0.98,0.86,0.0,2.92,0.0,0.0,0.0,0.227,depends on the weights
 05400942,Alt-Gatow,Spandau,20,low,hoch,0.0,0.0,0.82,0.0,0.0,1.16,0.0,0.0,0.0,never
 05400943,Jägerallee,Spandau,315,low,hoch,0.0,0.83,12.9,0.0,0.0,18.29,0.0,0.0,0.0,never
 05400944,Kladower Damm,Spandau,7,low,hoch,0.0,0.0,0.29,0.0,0.0,0.41,0.0,0.0,,
 05400945,Kafkastraße,Spandau,17,low,hoch,17.6,0.0,0.7,0.0,0.42,0.81,0.0,0.0,0.0,never
 06100101,Fichtenberg,Steglitz-Zehlendorf,66,medium,hoch,53.0,2.98,2.7,0.0,4.87,1.8,0.0,0.0,0.0,never
-06100102,Schloßstraße,Steglitz-Zehlendorf,59,high,mittel,59.3,11.82,2.42,21.55,4.87,1.39,0.0,5.0,0.212,depends on the weights
-06100103,Markelstraße,Steglitz-Zehlendorf,68,high,hoch,72.1,6.8,2.79,16.45,6.82,1.1,0.0,4.09,0.106,depends on the weights
+06100102,Schloßstraße,Steglitz-Zehlendorf,59,high,mittel,59.3,11.82,2.42,13.38,4.87,1.39,0.0,3.76,0.136,depends on the weights
+06100103,Markelstraße,Steglitz-Zehlendorf,68,high,hoch,72.1,6.8,2.79,16.01,6.82,1.1,0.0,5.39,0.288,depends on the weights
 06100204,Munsterdamm,Steglitz-Zehlendorf,34,low,mittel,23.5,0.72,1.39,0.0,1.11,1.51,0.0,0.0,0.0,never
 06100205,Südende,Steglitz-Zehlendorf,83,medium,mittel,10.8,2.38,3.4,0.0,1.25,4.3,0.0,0.0,0.0,never
 06100206,Stadtpark,Steglitz-Zehlendorf,90,medium,mittel,44.4,1.66,3.69,0.0,5.57,2.9,0.0,0.0,0.0,never
@@ -266,7 +266,7 @@ plr_id,plr_name,district,young_street_trees,heat,social_status,near_working_pump
 06300528,Teltower Damm,Steglitz-Zehlendorf,221,low,hoch,3.6,3.7,9.05,0.0,1.11,12.36,0.0,0.0,0.0,never
 06300629,Botanischer Garten,Steglitz-Zehlendorf,52,medium,mittel,1.9,1.13,2.13,0.0,0.14,2.96,0.0,0.0,0.0,never
 06300630,Hindenburgdamm,Steglitz-Zehlendorf,28,low,mittel,46.4,0.04,1.15,0.0,1.81,0.87,0.0,0.0,0.0,never
-06300631,Goerzwerke,Steglitz-Zehlendorf,19,low,hoch,89.5,1.59,0.78,0.0,2.37,0.12,0.0,0.0,0.106,depends on the weights
+06300631,Goerzwerke,Steglitz-Zehlendorf,19,low,hoch,89.5,1.59,0.78,0.0,2.37,0.12,0.0,0.0,0.091,depends on the weights
 06300632,Schweizer Viertel,Steglitz-Zehlendorf,380,low,hoch,27.6,7.66,15.57,0.0,14.61,15.96,0.0,0.0,0.0,never
 06300633,Augustaplatz,Steglitz-Zehlendorf,194,low,mittel,17.0,17.14,7.95,0.0,4.59,9.35,0.0,0.0,0.0,never
 06300634,Lichterfelde West,Steglitz-Zehlendorf,145,low,hoch,58.6,7.47,5.94,0.0,11.83,3.48,0.0,0.0,0.0,never
@@ -280,34 +280,34 @@ plr_id,plr_name,district,young_street_trees,heat,social_status,near_working_pump
 06400842,Hüttenweg,Steglitz-Zehlendorf,43,low,hoch,0.0,0.0,1.76,0.0,0.0,2.5,0.0,0.0,0.0,never
 06400843,Thielallee,Steglitz-Zehlendorf,188,low,hoch,19.1,1.13,7.7,0.0,5.01,8.82,0.0,0.0,0.0,never
 06400844,Dahlem,Steglitz-Zehlendorf,289,low,hoch,34.3,5.02,11.84,0.0,13.78,11.03,0.0,0.0,0.0,never
-07100101,Wittenbergplatz,Tempelhof-Schöneberg,89,high,mittel,95.5,3.25,3.65,29.5,11.83,0.23,0.0,11.81,0.561,depends on the weights
-07100102,Kalckreuthstraße,Tempelhof-Schöneberg,59,high,mittel,91.5,9.06,2.42,10.21,7.51,0.29,0.0,3.18,0.333,depends on the weights
+07100101,Wittenbergplatz,Tempelhof-Schöneberg,89,high,mittel,95.5,3.25,3.65,13.64,11.83,0.23,0.0,6.52,0.379,depends on the weights
+07100102,Kalckreuthstraße,Tempelhof-Schöneberg,59,high,mittel,91.5,9.06,2.42,4.72,7.51,0.29,0.0,1.76,0.197,depends on the weights
 07100103,Frobenstraße,Tempelhof-Schöneberg,48,medium,mittel,56.2,5.55,1.97,0.0,3.76,1.22,0.0,0.0,0.0,never
 07100204,Barbarossaplatz,Tempelhof-Schöneberg,79,medium,mittel,20.3,13.82,3.24,0.0,2.23,3.66,0.0,0.0,0.0,never
-07100205,Alvenslebenstraße,Tempelhof-Schöneberg,89,medium,niedrig,88.8,2.98,3.65,0.0,10.99,0.58,40.53,79.0,0.828,stable
-07100206,Großgörschenstraße,Tempelhof-Schöneberg,49,medium,mittel,98.0,9.1,2.01,0.0,6.68,0.06,0.0,0.0,0.333,depends on the weights
-07200307,Bayerischer Platz,Tempelhof-Schöneberg,101,high,mittel,56.4,21.4,4.14,23.82,7.93,2.55,0.0,7.04,0.0,never
-07200308,Volkspark (Rudolph-Wilde-Park),Tempelhof-Schöneberg,114,high,mittel,92.1,7.59,4.67,24.39,14.61,0.52,0.0,8.18,0.394,depends on the weights
-07200409,Belziger Straße,Tempelhof-Schöneberg,85,high,mittel,84.7,9.51,3.48,19.29,10.02,0.75,0.0,7.27,0.288,depends on the weights
-07200410,Feurigstraße,Tempelhof-Schöneberg,66,high,mittel,19.7,0.94,2.7,16.45,1.81,3.08,0.0,0.91,0.0,never
-07200411,Julius-Leber-Brücke,Tempelhof-Schöneberg,31,high,mittel,93.5,1.96,1.27,5.1,4.04,0.12,0.0,2.04,0.379,depends on the weights
-07200412,Schöneberger Linse,Tempelhof-Schöneberg,12,high,mittel,50.0,1.02,0.49,4.54,0.83,0.35,0.0,0.45,0.179,depends on the weights
+07100205,Alvenslebenstraße,Tempelhof-Schöneberg,89,medium,niedrig,88.8,2.98,3.65,0.0,10.99,0.58,40.53,79.0,0.737,depends on the weights
+07100206,Großgörschenstraße,Tempelhof-Schöneberg,49,medium,mittel,98.0,9.1,2.01,0.0,6.68,0.06,0.0,0.0,0.227,depends on the weights
+07200307,Bayerischer Platz,Tempelhof-Schöneberg,101,high,mittel,56.4,21.4,4.14,11.02,7.93,2.55,0.0,3.89,0.0,never
+07200308,Volkspark (Rudolph-Wilde-Park),Tempelhof-Schöneberg,114,high,mittel,92.1,7.59,4.67,11.28,14.61,0.52,0.0,4.51,0.258,depends on the weights
+07200409,Belziger Straße,Tempelhof-Schöneberg,85,high,mittel,84.7,9.51,3.48,8.92,10.02,0.75,0.0,4.01,0.091,depends on the weights
+07200410,Feurigstraße,Tempelhof-Schöneberg,66,high,mittel,19.7,0.94,2.7,7.61,1.81,3.08,0.0,0.5,0.0,never
+07200411,Julius-Leber-Brücke,Tempelhof-Schöneberg,31,high,mittel,93.5,1.96,1.27,2.36,4.04,0.12,0.0,1.13,0.242,depends on the weights
+07200412,Schöneberger Linse,Tempelhof-Schöneberg,12,high,mittel,50.0,1.02,0.49,2.1,0.83,0.35,0.0,0.25,0.0,never
 07200413,Cheruskerstraße,Tempelhof-Schöneberg,205,medium,mittel,63.9,8.49,8.4,0.0,18.23,4.3,0.0,0.0,0.0,never
-07200414,Hohenfriedbergstraße,Tempelhof-Schöneberg,30,medium,mittel,86.7,2.53,1.23,0.0,3.62,0.23,0.0,0.0,0.136,depends on the weights
-07300515,Taunusstraße,Tempelhof-Schöneberg,103,high,hoch,83.5,33.94,4.22,6.81,11.97,0.99,0.0,2.27,0.076,depends on the weights
-07300516,Odenwaldstraße,Tempelhof-Schöneberg,107,high,hoch,92.5,13.25,4.38,28.36,13.78,0.46,0.0,9.99,0.47,depends on the weights
-07300517,Perelsplatz,Tempelhof-Schöneberg,186,high,mittel,91.9,12.65,7.62,20.42,23.8,0.87,0.0,7.27,0.273,depends on the weights
-07300618,Ceciliengärten,Tempelhof-Schöneberg,124,medium,mittel,97.6,10.23,5.08,0.0,16.84,0.17,0.0,0.0,0.242,depends on the weights
+07200414,Hohenfriedbergstraße,Tempelhof-Schöneberg,30,medium,mittel,86.7,2.53,1.23,0.0,3.62,0.23,0.0,0.0,0.061,depends on the weights
+07300515,Taunusstraße,Tempelhof-Schöneberg,103,high,hoch,83.5,33.94,4.22,3.15,11.97,0.99,0.0,1.25,0.015,depends on the weights
+07300516,Odenwaldstraße,Tempelhof-Schöneberg,107,high,hoch,92.5,13.25,4.38,13.12,13.78,0.46,0.0,5.52,0.303,depends on the weights
+07300517,Perelsplatz,Tempelhof-Schöneberg,186,high,mittel,91.9,12.65,7.62,9.45,23.8,0.87,0.0,4.01,0.167,depends on the weights
+07300618,Ceciliengärten,Tempelhof-Schöneberg,124,medium,mittel,97.6,10.23,5.08,0.0,16.84,0.17,0.0,0.0,0.167,depends on the weights
 07300619,Grazer Platz,Tempelhof-Schöneberg,262,medium,mittel,43.1,23.59,10.73,0.0,15.73,8.65,0.0,0.0,0.0,never
 07400720,Gontermannstraße,Tempelhof-Schöneberg,132,medium,mittel,46.2,17.48,5.41,0.0,8.49,4.12,0.0,0.0,0.0,never
 07400721,Paradestraße,Tempelhof-Schöneberg,188,medium,mittel,40.4,1.59,7.7,0.0,10.58,6.5,0.0,0.0,0.0,never
 07400822,Lindenhofsiedlung,Tempelhof-Schöneberg,85,medium,mittel,24.7,0.15,3.48,0.0,2.92,3.72,0.0,0.0,0.0,never
 07400823,Wittekindstraße,Tempelhof-Schöneberg,102,medium,mittel,23.5,3.78,4.18,0.0,3.34,4.53,0.0,0.0,0.0,never
 07400824,Bosepark,Tempelhof-Schöneberg,63,medium,mittel,42.9,6.3,2.58,0.0,3.76,2.09,0.0,0.0,0.0,never
-07400825,Friedrich-Karl-Straße,Tempelhof-Schöneberg,27,high,mittel,81.5,21.1,1.11,3.97,3.06,0.29,0.0,1.59,0.106,depends on the weights
+07400825,Friedrich-Karl-Straße,Tempelhof-Schöneberg,27,high,mittel,81.5,21.1,1.11,1.84,3.06,0.29,0.0,0.88,0.0,never
 07400826,Marienhöhe,Tempelhof-Schöneberg,119,low,mittel,19.3,0.15,4.87,0.0,3.2,5.57,0.0,0.0,0.0,never
-07400927,Rathaus Tempelhof,Tempelhof-Schöneberg,185,high,mittel,27.0,16.61,7.58,34.03,6.96,7.84,0.0,2.27,0.0,never
-07400928,Germaniagarten,Tempelhof-Schöneberg,50,medium,sehr niedrig,40.0,0.08,2.05,0.0,2.78,1.74,22.77,20.0,0.464,depends on the weights
+07400927,Rathaus Tempelhof,Tempelhof-Schöneberg,185,high,mittel,27.0,16.61,7.58,15.74,6.96,7.84,0.0,1.25,0.0,never
+07400928,Germaniagarten,Tempelhof-Schöneberg,50,medium,sehr niedrig,40.0,0.08,2.05,0.0,2.78,1.74,22.77,20.0,0.419,depends on the weights
 07501029,Ringstraße,Tempelhof-Schöneberg,57,low,mittel,12.3,0.83,2.33,0.0,0.97,2.9,0.0,0.0,0.0,never
 07501030,Machonstraße,Tempelhof-Schöneberg,16,medium,mittel,6.2,0.87,0.66,0.0,0.14,0.87,0.0,0.0,0.0,never
 07501031,Eisenacher Straße,Tempelhof-Schöneberg,150,medium,mittel,38.0,0.26,6.14,0.0,7.93,5.4,0.0,0.0,0.0,never
@@ -315,7 +315,7 @@ plr_id,plr_name,district,young_street_trees,heat,social_status,near_working_pump
 07501133,Fritz-Werner-Straße,Tempelhof-Schöneberg,76,medium,mittel,51.3,0.6,3.11,0.0,5.43,2.15,0.0,0.0,0.0,never
 07501134,Hundsteinweg,Tempelhof-Schöneberg,36,low,mittel,30.6,0.45,1.47,0.0,1.53,1.45,0.0,0.0,0.0,never
 07501135,Birnhornweg,Tempelhof-Schöneberg,27,low,hoch,37.0,0.49,1.11,0.0,1.39,0.99,0.0,0.0,0.0,never
-07601236,Marienfelder Allee Nordwest,Tempelhof-Schöneberg,19,medium,niedrig,52.6,0.34,0.78,0.0,1.39,0.52,8.65,10.0,0.525,depends on the weights
+07601236,Marienfelder Allee Nordwest,Tempelhof-Schöneberg,19,medium,niedrig,52.6,0.34,0.78,0.0,1.39,0.52,8.65,10.0,0.495,depends on the weights
 07601237,Kirchstraße,Tempelhof-Schöneberg,35,medium,hoch,25.7,0.42,1.43,0.0,1.25,1.51,0.0,0.0,0.0,never
 07601238,Marienfelde Nordost,Tempelhof-Schöneberg,17,medium,mittel,29.4,0.0,0.7,0.0,0.7,0.7,0.0,0.0,0.0,never
 07601339,Tirschenreuther Ring West,Tempelhof-Schöneberg,1,low,niedrig,0.0,1.0,0.04,0.0,0.0,0.06,0.46,0.0,,
@@ -324,55 +324,55 @@ plr_id,plr_name,district,young_street_trees,heat,social_status,near_working_pump
 07601442,Kettinger Straße,Tempelhof-Schöneberg,251,low,mittel,25.9,2.0,10.28,0.0,9.05,10.8,0.0,0.0,0.0,never
 07601443,Töpchiner Weg,Tempelhof-Schöneberg,51,low,mittel,37.3,0.26,2.09,0.0,2.64,1.86,0.0,0.0,0.0,never
 07601544,John-Locke-Straße,Tempelhof-Schöneberg,76,low,mittel,51.3,1.02,3.11,0.0,5.43,2.15,0.0,0.0,0.0,never
-07601545,Nahariyastraße,Tempelhof-Schöneberg,28,low,sehr niedrig,7.1,0.0,1.15,0.0,0.28,1.51,12.75,2.0,0.267,depends on the weights
+07601545,Nahariyastraße,Tempelhof-Schöneberg,28,low,sehr niedrig,7.1,0.0,1.15,0.0,0.28,1.51,12.75,2.0,0.176,depends on the weights
 07601546,Franziusweg,Tempelhof-Schöneberg,118,low,hoch,2.5,4.3,4.83,0.0,0.42,6.68,0.0,0.0,0.0,never
 07601547,Horstwalder Straße,Tempelhof-Schöneberg,300,low,mittel,23.0,0.11,12.29,0.0,9.6,13.41,0.0,0.0,0.0,never
 07601548,Wittelsbacherstraße,Tempelhof-Schöneberg,134,low,mittel,30.6,0.23,5.49,0.0,5.71,5.4,0.0,0.0,0.0,never
 08100101,Hasenheide,Neukölln,7,medium,mittel,100.0,0.64,0.29,0.0,0.97,0.0,0.0,0.0,,
-08100102,Schillerpromenade Nord,Neukölln,150,high,mittel,36.7,12.87,6.14,79.98,7.65,5.51,0.0,10.9,0.242,depends on the weights
-08100103,Schillerpromenade Süd,Neukölln,43,high,mittel,2.3,2.0,1.76,12.48,0.14,2.44,0.0,0.23,0.03,depends on the weights
-08100104,Wartheplatz,Neukölln,45,medium,sehr niedrig,82.2,2.0,1.84,0.0,5.15,0.46,20.49,37.0,0.767,depends on the weights
-08100105,Silbersteinstraße,Neukölln,29,medium,niedrig,69.0,1.43,1.19,0.0,2.78,0.52,13.21,20.0,0.585,depends on the weights
-08100206,Flughafenstraße,Neukölln,25,high,mittel,16.0,7.17,1.02,6.81,0.56,1.22,0.0,0.23,0.0,never
-08100207,Rollberg,Neukölln,29,medium,sehr niedrig,62.1,0.38,1.19,0.0,2.5,0.64,13.21,18.0,0.661,depends on the weights
-08100208,Körnerpark,Neukölln,68,high,mittel,91.2,6.83,2.79,26.09,8.63,0.35,0.0,9.54,0.545,depends on the weights
-08100209,Glasower Straße,Neukölln,47,high,niedrig,78.7,4.83,1.93,14.18,5.15,0.58,21.4,37.91,0.964,stable
-08100310,Maybachufer,Neukölln,103,high,mittel,89.3,9.06,4.22,46.51,12.8,0.64,0.0,16.35,0.561,depends on the weights
-08100311,Reuterplatz,Neukölln,23,high,mittel,91.3,9.36,0.94,9.08,2.92,0.12,0.0,3.18,0.561,depends on the weights
-08100312,Weichselplatz,Neukölln,127,high,mittel,42.5,11.4,5.2,34.03,7.51,4.24,0.0,4.54,0.0,never
+08100102,Schillerpromenade Nord,Neukölln,150,high,mittel,36.7,12.87,6.14,37.0,7.65,5.51,0.0,6.02,0.136,depends on the weights
+08100103,Schillerpromenade Süd,Neukölln,43,high,mittel,2.3,2.0,1.76,5.77,0.14,2.44,0.0,0.13,0.0,never
+08100104,Wartheplatz,Neukölln,45,medium,sehr niedrig,82.2,2.0,1.84,0.0,5.15,0.46,20.49,37.0,0.691,depends on the weights
+08100105,Silbersteinstraße,Neukölln,29,medium,niedrig,69.0,1.43,1.19,0.0,2.78,0.52,13.21,20.0,0.525,depends on the weights
+08100206,Flughafenstraße,Neukölln,25,high,mittel,16.0,7.17,1.02,3.15,0.56,1.22,0.0,0.13,0.0,never
+08100207,Rollberg,Neukölln,29,medium,sehr niedrig,62.1,0.38,1.19,0.0,2.5,0.64,13.21,18.0,0.585,depends on the weights
+08100208,Körnerpark,Neukölln,68,high,mittel,91.2,6.83,2.79,12.07,8.63,0.35,0.0,5.27,0.394,depends on the weights
+08100209,Glasower Straße,Neukölln,47,high,niedrig,78.7,4.83,1.93,6.56,5.15,0.58,21.4,37.5,0.858,stable
+08100310,Maybachufer,Neukölln,103,high,mittel,89.3,9.06,4.22,21.52,12.8,0.64,0.0,9.03,0.47,depends on the weights
+08100311,Reuterplatz,Neukölln,23,high,mittel,91.3,9.36,0.94,4.2,2.92,0.12,0.0,1.76,0.409,depends on the weights
+08100312,Weichselplatz,Neukölln,127,high,mittel,42.5,11.4,5.2,15.74,7.51,4.24,0.0,2.51,0.0,never
 08100313,Bouchéstraße,Neukölln,59,medium,mittel,16.9,6.0,2.42,0.0,1.39,2.84,0.0,0.0,0.0,never
-08100314,Donaustraße,Neukölln,34,high,mittel,82.4,13.36,1.39,11.34,3.9,0.35,0.0,4.09,0.386,depends on the weights
-08100415,Ganghoferstraße,Neukölln,144,high,mittel,62.5,15.4,5.9,42.54,12.52,3.13,0.0,10.67,0.136,depends on the weights
-08100416,Alt-Rixdorf,Neukölln,27,high,mittel,66.7,1.17,1.11,9.08,2.5,0.52,0.0,2.04,0.258,depends on the weights
-08100417,Braunschweiger Straße,Neukölln,79,high,niedrig,32.9,3.21,3.24,24.96,3.62,3.08,35.97,31.9,0.676,depends on the weights
+08100314,Donaustraße,Neukölln,34,high,mittel,82.4,13.36,1.39,5.25,3.9,0.35,0.0,2.26,0.174,depends on the weights
+08100415,Ganghoferstraße,Neukölln,144,high,mittel,62.5,15.4,5.9,19.68,12.52,3.13,0.0,5.89,0.0,never
+08100416,Alt-Rixdorf,Neukölln,27,high,mittel,66.7,1.17,1.11,4.2,2.5,0.52,0.0,1.13,0.0,never
+08100417,Braunschweiger Straße,Neukölln,79,high,niedrig,32.9,3.21,3.24,11.55,3.62,3.08,35.97,29.26,0.57,depends on the weights
 08100418,Hertzbergplatz,Neukölln,151,medium,mittel,60.9,6.68,6.19,0.0,12.8,3.42,0.0,0.0,0.0,never
-08100419,Treptower Straße Nord,Neukölln,77,medium,sehr niedrig,40.3,1.13,3.15,0.0,4.31,2.67,35.06,31.0,0.57,depends on the weights
-08100520,Weiße Siedlung,Neukölln,42,medium,sehr niedrig,33.3,1.02,1.72,0.0,1.95,1.63,19.13,14.0,0.449,depends on the weights
-08100521,Schulenburgpark,Neukölln,127,high,sehr niedrig,29.9,0.04,5.2,41.97,5.29,5.17,57.83,50.04,0.661,depends on the weights
-08200622,Jahnstraße,Neukölln,38,high,sehr niedrig,26.3,2.23,1.56,13.05,1.39,1.63,17.3,13.86,0.646,depends on the weights
+08100419,Treptower Straße Nord,Neukölln,77,medium,sehr niedrig,40.3,1.13,3.15,0.0,4.31,2.67,35.06,31.0,0.495,depends on the weights
+08100520,Weiße Siedlung,Neukölln,42,medium,sehr niedrig,33.3,1.02,1.72,0.0,1.95,1.63,19.13,14.0,0.419,depends on the weights
+08100521,Schulenburgpark,Neukölln,127,high,sehr niedrig,29.9,0.04,5.2,19.42,5.29,5.17,57.83,44.65,0.54,depends on the weights
+08200622,Jahnstraße,Neukölln,38,high,sehr niedrig,26.3,2.23,1.56,6.04,1.39,1.63,17.3,12.13,0.555,depends on the weights
 08200623,Park am Buschkrug,Neukölln,121,medium,mittel,43.8,1.77,4.96,0.0,7.38,3.95,0.0,0.0,0.0,never
-08200624,Tempelhofer Weg,Neukölln,108,medium,niedrig,17.6,0.04,4.42,0.0,2.64,5.17,49.18,19.0,0.419,depends on the weights
+08200624,Tempelhofer Weg,Neukölln,108,medium,niedrig,17.6,0.04,4.42,0.0,2.64,5.17,49.18,19.0,0.358,depends on the weights
 08200725,Mohriner Allee Nord,Neukölln,29,medium,mittel,0.0,2.57,1.19,0.0,0.0,1.68,0.0,0.0,0.0,never
 08200726,Hufeisensiedlung,Neukölln,104,medium,mittel,75.0,3.25,4.26,0.0,10.85,1.51,0.0,0.0,0.0,never
 08200727,Parchimer Allee Süd,Neukölln,37,low,mittel,62.2,1.17,1.52,0.0,3.2,0.81,0.0,0.0,0.0,never
-08200728,Ortolanweg,Neukölln,16,medium,niedrig,0.0,1.17,0.66,0.0,0.0,0.93,7.29,0.0,0.176,depends on the weights
+08200728,Ortolanweg,Neukölln,16,medium,niedrig,0.0,1.17,0.66,0.0,0.0,0.93,7.29,0.0,0.146,depends on the weights
 08200729,Britzer Garten,Neukölln,28,low,hoch,35.7,0.26,1.15,0.0,1.39,1.04,0.0,0.0,0.0,never
 08200730,Handwerker-Siedlung,Neukölln,41,low,mittel,4.9,0.79,1.68,0.0,0.28,2.26,0.0,0.0,0.0,never
 08200831,Buckow West,Neukölln,9,low,mittel,11.1,0.83,0.37,0.0,0.14,0.46,0.0,0.0,,
 08200832,Buckow Mitte,Neukölln,45,low,mittel,35.6,3.59,1.84,0.0,2.23,1.68,0.0,0.0,0.0,never
 08200833,Buckow Ost,Neukölln,21,low,mittel,61.9,0.0,0.86,0.0,1.81,0.46,0.0,0.0,0.0,never
-08300934,Gropiusstadt Nord-West,Neukölln,38,low,niedrig,15.8,0.0,1.56,0.0,0.83,1.86,17.3,4.45,0.101,depends on the weights
+08300934,Gropiusstadt Nord-West,Neukölln,38,low,niedrig,15.8,0.0,1.56,0.0,0.83,1.86,17.3,4.25,0.085,depends on the weights
 08300935,Gropiusstadt Süd-West,Neukölln,24,low,mittel,4.2,0.0,0.98,0.0,0.14,1.34,0.0,0.0,0.0,never
 08301036,Gropiusstadt Mitte,Neukölln,12,low,mittel,16.7,5.66,0.49,0.0,0.28,0.58,0.0,0.0,0.0,never
 08301037,Gropiusstadt Süd-Ost,Neukölln,8,low,niedrig,37.5,0.0,0.33,0.0,0.42,0.29,3.64,3.0,,
 08401138,Goldhähnchenweg,Neukölln,1,low,sehr niedrig,100.0,0.0,0.04,0.0,0.14,0.0,0.46,1.0,,
-08401139,Vogelviertel Süd,Neukölln,21,medium,mittel,100.0,0.0,0.86,0.0,2.92,0.0,0.0,0.0,0.348,depends on the weights
+08401139,Vogelviertel Süd,Neukölln,21,medium,mittel,100.0,0.0,0.86,0.0,2.92,0.0,0.0,0.0,0.227,depends on the weights
 08401140,Vogelviertel Nord,Neukölln,2,low,mittel,50.0,0.0,0.08,0.0,0.14,0.06,0.0,0.0,,
 08401241,Blumenviertel,Neukölln,64,low,mittel,25.0,0.76,2.62,0.0,2.23,2.79,0.0,0.0,0.0,never
 08401242,Zittauer Straße,Neukölln,56,low,mittel,25.0,0.3,2.29,0.0,1.95,2.44,0.0,0.0,0.0,never
 08401243,Alt-Rudow,Neukölln,83,medium,mittel,56.6,2.87,3.4,0.0,6.54,2.09,0.0,0.0,0.0,never
 08401244,Waßmannsdorfer Chaussee,Neukölln,22,low,mittel,40.9,0.0,0.9,0.0,1.25,0.75,0.0,0.0,0.0,never
-08401245,Frauenviertel,Neukölln,29,medium,mittel,0.0,0.0,1.19,0.0,0.0,1.68,0.0,0.0,0.03,depends on the weights
+08401245,Frauenviertel,Neukölln,29,medium,mittel,0.0,0.0,1.19,0.0,0.0,1.68,0.0,0.0,0.0,never
 08401246,Waltersdorfer Chaussee Ost,Neukölln,43,low,mittel,20.9,0.64,1.76,0.0,1.25,1.97,0.0,0.0,0.0,never
 09100101,Alt-Treptow,Treptow-Köpenick,344,medium,mittel,28.5,7.93,14.09,0.0,13.64,14.28,0.0,0.0,0.0,never
 09100202,Plänterwald West,Treptow-Köpenick,78,medium,mittel,0.0,3.85,3.2,0.0,0.0,4.53,0.0,0.0,0.0,never
@@ -384,7 +384,7 @@ plr_id,plr_name,district,young_street_trees,heat,social_status,near_working_pump
 09100408,Johannisthal Ost,Treptow-Köpenick,308,medium,mittel,36.4,3.55,12.62,0.0,15.59,11.38,0.0,0.0,0.0,never
 09100409,Landschaftspark Adlershof,Treptow-Köpenick,866,medium,mittel,0.0,2.98,35.47,0.0,0.0,50.27,0.0,0.0,0.0,never
 09200510,Helmholtz-Kiez,Treptow-Köpenick,175,medium,mittel,0.0,0.76,7.17,0.0,0.0,10.16,0.0,0.0,0.0,never
-09200511,Griechischer Park,Treptow-Köpenick,260,high,mittel,21.2,15.14,10.65,79.41,7.65,11.9,0.0,1.14,0.03,depends on the weights
+09200511,Griechischer Park,Treptow-Köpenick,260,high,mittel,21.2,15.14,10.65,36.74,7.65,11.9,0.0,0.63,0.0,never
 09200512,Wuhlheide,Treptow-Köpenick,36,medium,mittel,25.0,1.74,1.47,0.0,1.25,1.57,0.0,0.0,0.0,never
 09200613,Bahnhof Schöneweide,Treptow-Köpenick,141,medium,mittel,17.7,8.23,5.78,0.0,3.48,6.73,0.0,0.0,0.0,never
 09200614,Oberspree,Treptow-Köpenick,15,low,mittel,0.0,3.32,0.61,0.0,0.0,0.87,0.0,0.0,0.0,never
@@ -395,19 +395,19 @@ plr_id,plr_name,district,young_street_trees,heat,social_status,near_working_pump
 09200819,Köllnische Vorstadt,Treptow-Köpenick,62,medium,mittel,53.2,2.57,2.54,0.0,4.59,1.68,0.0,0.0,0.0,never
 09300920,Dorf Altglienicke,Treptow-Köpenick,418,low,mittel,0.0,0.76,17.12,0.0,0.0,24.26,0.0,0.0,0.0,never
 09300921,Preußen Siedlung,Treptow-Köpenick,161,low,hoch,0.0,0.42,6.59,0.0,0.0,9.35,0.0,0.0,0.0,never
-09300922,Kosmos Viertel,Treptow-Köpenick,29,low,sehr niedrig,0.0,0.04,1.19,0.0,0.0,1.68,13.21,0.0,0.222,depends on the weights
+09300922,Kosmos Viertel,Treptow-Köpenick,29,low,sehr niedrig,0.0,0.04,1.19,0.0,0.0,1.68,13.21,0.0,0.191,depends on the weights
 09300923,Kölner Viertel,Treptow-Köpenick,32,low,mittel,0.0,0.0,1.31,0.0,0.0,1.86,0.0,0.0,0.0,never
 09301024,Falkenberg,Treptow-Köpenick,48,low,mittel,0.0,0.0,1.97,0.0,0.0,2.79,0.0,0.0,0.0,never
 09301025,Alt-Bohnsdorf,Treptow-Köpenick,608,low,mittel,2.1,0.34,24.91,0.0,1.81,34.54,0.0,0.0,0.0,never
 09301126,Grünau,Treptow-Köpenick,122,low,hoch,0.0,0.0,5.0,0.0,0.0,7.08,0.0,0.0,0.0,never
-09301227,Karolinenhof,Treptow-Köpenick,18,low,hoch,100.0,0.11,0.74,0.0,2.5,0.0,0.0,0.0,0.273,depends on the weights
+09301227,Karolinenhof,Treptow-Köpenick,18,low,hoch,100.0,0.11,0.74,0.0,2.5,0.0,0.0,0.0,0.227,depends on the weights
 09301228,Schmöckwitz/Rauchfangswerder,Treptow-Köpenick,54,low,hoch,11.1,0.76,2.21,0.0,0.83,2.79,0.0,0.0,0.0,never
 09401329,Kietzer Feld/Nachtheide,Treptow-Köpenick,97,low,mittel,0.0,0.53,3.97,0.0,0.0,5.63,0.0,0.0,0.0,never
 09401330,Wendenschloß,Treptow-Köpenick,188,low,hoch,26.6,3.78,7.7,0.0,6.96,8.01,0.0,0.0,0.0,never
 09401431,Allende I,Treptow-Köpenick,54,low,mittel,1.9,0.04,2.21,0.0,0.14,3.08,0.0,0.0,0.0,never
 09401432,Siedlung Kämmereiheide,Treptow-Köpenick,13,low,mittel,7.7,0.0,0.53,0.0,0.14,0.7,0.0,0.0,0.0,never
 09401433,Allende II,Treptow-Köpenick,1,low,mittel,100.0,0.0,0.04,0.0,0.14,0.0,0.0,0.0,,
-09401534,Altstadt Köpenick,Treptow-Köpenick,69,high,mittel,24.6,0.08,2.83,23.26,2.37,3.02,0.0,2.73,0.076,depends on the weights
+09401534,Altstadt Köpenick,Treptow-Köpenick,69,high,mittel,24.6,0.08,2.83,10.76,2.37,3.02,0.0,1.5,0.0,never
 09401635,Müggelheim,Treptow-Köpenick,48,low,hoch,31.2,0.0,1.97,0.0,2.09,1.92,0.0,0.0,0.0,never
 09501736,Hirschgarten,Treptow-Köpenick,155,low,mittel,49.7,2.42,6.35,0.0,10.72,4.53,0.0,0.0,0.0,never
 09501737,Alt-Friedrichshagen,Treptow-Köpenick,477,low,mittel,39.4,13.89,19.54,0.0,26.16,16.78,0.0,0.0,0.0,never
@@ -417,23 +417,23 @@ plr_id,plr_name,district,young_street_trees,heat,social_status,near_working_pump
 09501941,Friedrichshagener Straße,Treptow-Köpenick,15,low,mittel,0.0,0.26,0.61,0.0,0.0,0.87,0.0,0.0,0.0,never
 09502042,Mittelheide,Treptow-Köpenick,74,low,hoch,21.6,0.3,3.03,0.0,2.23,3.37,0.0,0.0,0.0,never
 09502043,Dammheide,Treptow-Köpenick,74,low,mittel,1.4,0.23,3.03,0.0,0.14,4.24,0.0,0.0,0.0,never
-10100101,Marzahn West,Marzahn-Hellersdorf,3,low,sehr niedrig,66.7,0.0,0.12,0.0,0.28,0.06,1.37,0.45,,
-10100102,Rosenbecker Straße,Marzahn-Hellersdorf,40,medium,niedrig,87.5,0.0,1.64,0.0,4.87,0.29,18.21,35.0,0.634,depends on the weights
-10100103,Wittenberger Straße,Marzahn-Hellersdorf,37,low,niedrig,18.9,0.0,1.52,0.0,0.97,1.74,16.85,1.59,0.085,depends on the weights
-10100104,Golliner Straße,Marzahn-Hellersdorf,67,low,sehr niedrig,67.2,0.0,2.74,0.0,6.26,1.28,30.51,10.22,0.298,depends on the weights
+10100101,Marzahn West,Marzahn-Hellersdorf,3,low,sehr niedrig,66.7,0.0,0.12,0.0,0.28,0.06,1.37,0.25,,
+10100102,Rosenbecker Straße,Marzahn-Hellersdorf,40,medium,niedrig,87.5,0.0,1.64,0.0,4.87,0.29,18.21,35.0,0.555,depends on the weights
+10100103,Wittenberger Straße,Marzahn-Hellersdorf,37,low,niedrig,18.9,0.0,1.52,0.0,0.97,1.74,16.85,0.88,0.085,depends on the weights
+10100104,Golliner Straße,Marzahn-Hellersdorf,67,low,sehr niedrig,67.2,0.0,2.74,0.0,6.26,1.28,30.51,5.64,0.298,depends on the weights
 10100205,,Marzahn-Hellersdorf,385,,,0.0,0.0,15.77,0.0,0.0,22.35,0.0,0.0,0.0,never
 10100206,Wuhletalstraße,Marzahn-Hellersdorf,71,low,mittel,23.9,0.68,2.91,0.0,2.37,3.13,0.0,0.0,0.0,never
-10100207,Ahrensfelder Berge,Marzahn-Hellersdorf,18,low,niedrig,22.2,0.0,0.74,0.0,0.56,0.81,8.2,0.91,0.085,depends on the weights
+10100207,Ahrensfelder Berge,Marzahn-Hellersdorf,18,low,niedrig,22.2,0.0,0.74,0.0,0.56,0.81,8.2,0.5,0.085,depends on the weights
 10100208,Bürgerpark,Marzahn-Hellersdorf,37,low,mittel,37.8,0.0,1.52,0.0,1.95,1.34,0.0,0.0,0.0,never
 10100209,Lea-Grundig-Straße,Marzahn-Hellersdorf,25,low,mittel,20.0,0.0,1.02,0.0,0.7,1.16,0.0,0.0,0.0,never
-10100210,Marzahner Promenade,Marzahn-Hellersdorf,139,low,niedrig,45.3,0.91,5.69,0.0,8.77,4.41,63.3,14.31,0.191,depends on the weights
+10100210,Marzahner Promenade,Marzahn-Hellersdorf,139,low,niedrig,45.3,0.91,5.69,0.0,8.77,4.41,63.3,7.9,0.191,depends on the weights
 10100311,Marzahner Chaussee,Marzahn-Hellersdorf,274,low,mittel,1.8,0.0,11.22,0.0,0.7,15.62,0.0,0.0,0.0,never
 10100312,Springpfuhl,Marzahn-Hellersdorf,96,low,mittel,34.4,3.32,3.93,0.0,4.59,3.66,0.0,0.0,0.0,never
 10100313,Alt-Marzahn,Marzahn-Hellersdorf,18,medium,mittel,50.0,0.0,0.74,0.0,1.25,0.52,0.0,0.0,0.0,never
 10100314,Auersbergstraße,Marzahn-Hellersdorf,9,low,mittel,66.7,0.0,0.37,0.0,0.83,0.17,0.0,0.0,,
 10100315,Bärenstein,Marzahn-Hellersdorf,43,low,mittel,55.8,0.38,1.76,0.0,3.34,1.1,0.0,0.0,0.0,never
 10100316,Landsberger Tor,Marzahn-Hellersdorf,10,medium,mittel,10.0,4.42,0.41,0.0,0.14,0.52,0.0,0.0,0.0,never
-10200417,Zossener Straße,Marzahn-Hellersdorf,30,medium,sehr niedrig,0.0,0.0,1.23,0.0,0.0,1.74,13.66,0.0,0.058,depends on the weights
+10200417,Zossener Straße,Marzahn-Hellersdorf,30,medium,sehr niedrig,0.0,0.0,1.23,0.0,0.0,1.74,13.66,0.0,0.025,depends on the weights
 10200418,Kyritzer Straße,Marzahn-Hellersdorf,109,medium,mittel,1.8,0.0,4.46,0.0,0.28,6.21,0.0,0.0,0.0,never
 10200419,Havelländer Ring,Marzahn-Hellersdorf,19,medium,mittel,0.0,0.0,0.78,0.0,0.0,1.1,0.0,0.0,0.0,never
 10200420,Gut Hellersdorf,Marzahn-Hellersdorf,58,low,sehr niedrig,0.0,0.0,2.38,0.0,0.0,3.37,26.41,0.0,0.01,depends on the weights
@@ -442,9 +442,9 @@ plr_id,plr_name,district,young_street_trees,heat,social_status,near_working_pump
 10200423,Böhlener Straße,Marzahn-Hellersdorf,50,low,sehr niedrig,0.0,0.0,2.05,0.0,0.0,2.9,22.77,0.0,0.01,depends on the weights
 10200524,Adele-Sandrock-Straße,Marzahn-Hellersdorf,91,medium,mittel,0.0,0.0,3.73,0.0,0.0,5.28,0.0,0.0,0.0,never
 10200525,Schleipfuhl,Marzahn-Hellersdorf,19,low,sehr niedrig,0.0,0.0,0.78,0.0,0.0,1.1,8.65,0.0,0.01,depends on the weights
-10200526,Boulevard Kastanienallee,Marzahn-Hellersdorf,21,medium,sehr niedrig,0.0,0.0,0.86,0.0,0.0,1.22,9.56,0.0,0.058,depends on the weights
+10200526,Boulevard Kastanienallee,Marzahn-Hellersdorf,21,medium,sehr niedrig,0.0,0.0,0.86,0.0,0.0,1.22,9.56,0.0,0.025,depends on the weights
 10200627,Am Kienberg,Marzahn-Hellersdorf,72,medium,mittel,0.0,0.0,2.95,0.0,0.0,4.18,0.0,0.0,0.0,never
-10200628,Neue Grottkauer Straße,Marzahn-Hellersdorf,72,low,sehr niedrig,26.4,6.34,2.95,0.0,2.64,3.08,32.79,4.32,0.085,depends on the weights
+10200628,Neue Grottkauer Straße,Marzahn-Hellersdorf,72,low,sehr niedrig,26.4,6.34,2.95,0.0,2.64,3.08,32.79,2.38,0.085,depends on the weights
 10200629,Teterower Ring,Marzahn-Hellersdorf,110,medium,mittel,15.5,0.08,4.51,0.0,2.37,5.4,0.0,0.0,0.0,never
 10200630,Cecilienplatz,Marzahn-Hellersdorf,29,low,mittel,0.0,0.15,1.19,0.0,0.0,1.68,0.0,0.0,0.0,never
 10300731,Oberfeldstraße,Marzahn-Hellersdorf,178,low,hoch,5.1,2.34,7.29,0.0,1.25,9.81,0.0,0.0,0.0,never
@@ -462,9 +462,9 @@ plr_id,plr_name,district,young_street_trees,heat,social_status,near_working_pump
 11100102,Dorf Falkenberg,Lichtenberg,108,low,mittel,0.0,0.0,4.42,0.0,0.0,6.27,0.0,0.0,0.0,never
 11100203,Falkenberg Ost,Lichtenberg,90,low,sehr niedrig,0.0,0.08,3.69,0.0,0.0,5.22,40.98,0.0,0.01,depends on the weights
 11100204,Falkenberg West,Lichtenberg,78,medium,mittel,3.8,0.76,3.2,0.0,0.42,4.35,0.0,0.0,0.0,never
-11100205,Wartenberg Süd,Lichtenberg,65,low,sehr niedrig,93.8,4.3,2.66,0.0,8.49,0.23,29.6,17.72,0.51,depends on the weights
-11100206,Wartenberg Nord,Lichtenberg,152,low,sehr niedrig,60.5,0.76,6.23,0.0,12.8,3.48,69.22,57.99,0.404,depends on the weights
-11100307,Zingster Straße Ost,Lichtenberg,106,low,niedrig,8.5,7.36,4.34,0.0,1.25,5.63,48.27,4.36,0.01,depends on the weights
+11100205,Wartenberg Süd,Lichtenberg,65,low,sehr niedrig,93.8,4.3,2.66,0.0,8.49,0.23,29.6,12.02,0.479,depends on the weights
+11100206,Wartenberg Nord,Lichtenberg,152,low,sehr niedrig,60.5,0.76,6.23,0.0,12.8,3.48,69.22,53.52,0.358,depends on the weights
+11100307,Zingster Straße Ost,Lichtenberg,106,low,niedrig,8.5,7.36,4.34,0.0,1.25,5.63,48.27,3.75,0.01,depends on the weights
 11100308,Zingster Straße West,Lichtenberg,47,low,sehr niedrig,4.3,0.0,1.93,0.0,0.28,2.61,21.4,2.0,0.01,depends on the weights
 11100309,Mühlengrund,Lichtenberg,52,medium,mittel,0.0,0.94,2.13,0.0,0.0,3.02,0.0,0.0,0.0,never
 11200410,Malchower Weg,Lichtenberg,106,medium,mittel,0.0,0.64,4.34,0.0,0.0,6.15,0.0,0.0,0.0,never
@@ -474,17 +474,17 @@ plr_id,plr_name,district,young_street_trees,heat,social_status,near_working_pump
 11200514,Landsberger Allee,Lichtenberg,70,low,mittel,0.0,1.28,2.87,0.0,0.0,4.06,0.0,0.0,0.0,never
 11200515,Weiße Taube,Lichtenberg,99,medium,hoch,0.0,0.0,4.06,0.0,0.0,5.75,0.0,0.0,0.0,never
 11300616,Hohenschönhauser Straße,Lichtenberg,2,low,sehr niedrig,50.0,0.15,0.08,0.0,0.14,0.06,0.91,1.0,,
-11300617,Fennpfuhlpark,Lichtenberg,102,low,niedrig,79.4,4.11,4.18,0.0,11.27,1.22,46.45,78.68,0.752,depends on the weights
+11300617,Fennpfuhlpark,Lichtenberg,102,low,niedrig,79.4,4.11,4.18,0.0,11.27,1.22,46.45,78.38,0.661,depends on the weights
 11300618,Storkower Bogen,Lichtenberg,68,medium,mittel,1.5,2.15,2.79,0.0,0.14,3.89,0.0,0.0,0.0,never
 11300619,Rudolf-Seiffert-Park,Lichtenberg,5,medium,mittel,40.0,0.0,0.2,0.0,0.28,0.17,0.0,0.0,,
 11300620,Fennpfuhl Ost,Lichtenberg,58,medium,mittel,22.4,0.08,2.38,0.0,1.81,2.61,0.0,0.0,0.0,never
 11300721,Herzbergstraße,Lichtenberg,205,medium,mittel,0.5,0.0,8.4,0.0,0.14,11.84,0.0,0.0,0.0,never
 11300722,Rathaus Lichtenberg,Lichtenberg,160,medium,mittel,28.7,4.87,6.55,0.0,6.4,6.62,0.0,0.0,0.0,never
-11300723,Bornitzstraße,Lichtenberg,12,high,mittel,0.0,0.64,0.49,1.7,0.0,0.7,0.0,0.0,0.0,never
+11300723,Bornitzstraße,Lichtenberg,12,high,mittel,0.0,0.64,0.49,0.79,0.0,0.7,0.0,0.0,0.0,never
 11300724,Roedeliusplatz,Lichtenberg,100,medium,mittel,1.0,0.64,4.1,0.0,0.14,5.75,0.0,0.0,0.0,never
 11300725,Nibelungenviertel,Lichtenberg,127,medium,mittel,33.9,3.59,5.2,0.0,5.98,4.88,0.0,0.0,0.0,never
 11300826,Frankfurter Allee Süd,Lichtenberg,11,medium,mittel,63.6,0.15,0.45,0.0,0.97,0.23,0.0,0.0,0.0,never
-11400927,Victoriastadt,Lichtenberg,77,high,mittel,0.0,11.02,3.15,33.47,0.0,4.47,0.0,0.0,0.121,depends on the weights
+11400927,Victoriastadt,Lichtenberg,77,high,mittel,0.0,11.02,3.15,15.48,0.0,4.47,0.0,0.0,0.0,never
 11400928,Nöldnerplatz,Lichtenberg,75,medium,mittel,0.0,1.06,3.07,0.0,0.0,4.35,0.0,0.0,0.0,never
 11400929,Weitlingkiez,Lichtenberg,227,medium,mittel,41.4,10.12,9.3,0.0,13.08,7.72,0.0,0.0,0.0,never
 11400930,Zachertstraße,Lichtenberg,71,medium,mittel,33.8,9.55,2.91,0.0,3.34,2.73,0.0,0.0,0.0,never
@@ -499,19 +499,19 @@ plr_id,plr_name,district,young_street_trees,heat,social_status,near_working_pump
 11501339,Karlshorst West,Lichtenberg,183,medium,mittel,25.1,7.85,7.5,0.0,6.4,7.95,0.0,0.0,0.0,never
 11501340,Karlshorst Nord,Lichtenberg,607,low,mittel,13.7,12.91,24.86,0.0,11.55,30.42,0.0,0.0,0.0,never
 11501341,Karlshorst Süd,Lichtenberg,520,medium,hoch,4.2,6.87,21.3,0.0,3.06,28.91,0.0,0.0,0.0,never
-12100101,Letteplatz,Reinickendorf,145,medium,niedrig,27.6,1.09,5.94,0.0,5.57,6.1,66.03,40.0,0.51,depends on the weights
-12100102,Hausotterplatz,Reinickendorf,81,medium,niedrig,64.2,0.57,3.32,0.0,7.24,1.68,36.89,52.0,0.722,depends on the weights
-12100103,Breitkopfbecken,Reinickendorf,91,medium,niedrig,5.5,0.0,3.73,0.0,0.7,4.99,41.44,5.0,0.328,depends on the weights
+12100101,Letteplatz,Reinickendorf,145,medium,niedrig,27.6,1.09,5.94,0.0,5.57,6.1,66.03,40.0,0.434,depends on the weights
+12100102,Hausotterplatz,Reinickendorf,81,medium,niedrig,64.2,0.57,3.32,0.0,7.24,1.68,36.89,52.0,0.631,depends on the weights
+12100103,Breitkopfbecken,Reinickendorf,91,medium,niedrig,5.5,0.0,3.73,0.0,0.7,4.99,41.44,5.0,0.252,depends on the weights
 12100204,Schäfersee,Reinickendorf,89,medium,mittel,23.6,1.32,3.65,0.0,2.92,3.95,0.0,0.0,0.0,never
-12100205,Teichstraße,Reinickendorf,160,medium,niedrig,30.0,3.4,6.55,0.0,6.68,6.5,72.86,48.0,0.525,depends on the weights
+12100205,Teichstraße,Reinickendorf,160,medium,niedrig,30.0,3.4,6.55,0.0,6.68,6.5,72.86,48.0,0.464,depends on the weights
 12100206,Humboldtstraße,Reinickendorf,117,low,mittel,32.5,8.91,4.79,0.0,5.29,4.59,0.0,0.0,0.0,never
-12200307,Reinickes Hof,Reinickendorf,25,medium,niedrig,48.0,0.04,1.02,0.0,1.67,0.75,11.38,12.0,0.601,depends on the weights
-12200308,Meller Bogen,Reinickendorf,40,low,mittel,90.0,0.26,1.64,0.0,5.01,0.23,0.0,0.0,0.091,depends on the weights
-12200309,Scharnweberstraße,Reinickendorf,62,medium,sehr niedrig,53.2,0.0,2.54,0.0,4.59,1.68,28.23,33.0,0.661,depends on the weights
-12200310,Klixstraße,Reinickendorf,40,medium,sehr niedrig,62.5,1.21,1.64,0.0,3.48,0.87,18.21,25.0,0.722,depends on the weights
+12200307,Reinickes Hof,Reinickendorf,25,medium,niedrig,48.0,0.04,1.02,0.0,1.67,0.75,11.38,12.0,0.525,depends on the weights
+12200308,Meller Bogen,Reinickendorf,40,low,mittel,90.0,0.26,1.64,0.0,5.01,0.23,0.0,0.0,0.061,depends on the weights
+12200309,Scharnweberstraße,Reinickendorf,62,medium,sehr niedrig,53.2,0.0,2.54,0.0,4.59,1.68,28.23,33.0,0.555,depends on the weights
+12200310,Klixstraße,Reinickendorf,40,medium,sehr niedrig,62.5,1.21,1.64,0.0,3.48,0.87,18.21,25.0,0.616,depends on the weights
 12200411,,Reinickendorf,34,,,0.0,0.0,1.39,0.0,0.0,1.97,0.0,0.0,0.0,never
 12200412,Waldidyll/Flughafensee,Reinickendorf,110,medium,mittel,12.7,0.53,4.51,0.0,1.95,5.57,0.0,0.0,0.0,never
-12200413,Tegel Süd,Reinickendorf,60,low,niedrig,63.3,0.6,2.46,0.0,5.29,1.28,27.32,34.14,0.631,depends on the weights
+12200413,Tegel Süd,Reinickendorf,60,low,niedrig,63.3,0.6,2.46,0.0,5.29,1.28,27.32,33.63,0.525,depends on the weights
 12200414,TXL,Reinickendorf,10,medium,hoch,0.0,0.0,0.41,0.0,0.0,0.58,0.0,0.0,0.0,never
 12200515,Alt-Tegel,Reinickendorf,167,medium,mittel,53.9,26.43,6.84,0.0,12.52,4.47,0.0,0.0,0.0,never
 12400616,Konradshöhe/Tegelort,Reinickendorf,151,low,hoch,15.2,3.32,6.19,0.0,3.2,7.43,0.0,0.0,0.0,never
@@ -523,14 +523,14 @@ plr_id,plr_name,district,young_street_trees,heat,social_status,near_working_pump
 12400722,Hermsdorf West,Reinickendorf,284,low,hoch,38.4,14.95,11.63,0.0,15.17,10.16,0.0,0.0,0.0,never
 12400723,Hermsdorf Ost/Waldsee,Reinickendorf,234,low,hoch,47.0,3.1,9.59,0.0,15.31,7.2,0.0,0.0,0.0,never
 12500824,Ziekowstraße/Freie Scholle,Reinickendorf,159,low,mittel,56.0,0.83,6.51,0.0,12.39,4.06,0.0,0.0,0.0,never
-12500825,Borsigwalde,Reinickendorf,189,high,mittel,60.3,1.96,7.74,91.89,15.86,4.35,0.0,21.8,0.333,depends on the weights
+12500825,Borsigwalde,Reinickendorf,189,high,mittel,60.3,1.96,7.74,42.51,15.86,4.35,0.0,12.04,0.136,depends on the weights
 12500926,Wittenau Mitte,Reinickendorf,72,medium,mittel,31.9,0.04,2.95,0.0,3.2,2.84,0.0,0.0,0.0,never
 12500927,Wittenau Nord,Reinickendorf,87,low,mittel,24.1,1.13,3.56,0.0,2.92,3.83,0.0,0.0,0.0,never
 12500928,Waidmannslust,Reinickendorf,72,low,mittel,54.2,1.4,2.95,0.0,5.43,1.92,0.0,0.0,0.0,never
 12500929,Lübars,Reinickendorf,123,low,hoch,4.9,0.0,5.04,0.0,0.83,6.79,0.0,0.0,0.0,never
 12500930,Wittenau Süd,Reinickendorf,91,low,mittel,42.9,0.38,3.73,0.0,5.43,3.02,0.0,0.0,0.0,never
 12601031,Lübarser Straße,Reinickendorf,28,medium,mittel,10.7,1.7,1.15,0.0,0.42,1.45,0.0,0.0,0.0,never
-12601032,Rollbergesiedlung,Reinickendorf,37,medium,sehr niedrig,86.5,0.3,1.52,0.0,4.45,0.29,16.85,32.0,0.934,stable
+12601032,Rollbergesiedlung,Reinickendorf,37,medium,sehr niedrig,86.5,0.3,1.52,0.0,4.45,0.29,16.85,32.0,0.828,stable
 12601134,Märkisches Zentrum,Reinickendorf,7,low,sehr niedrig,14.3,0.0,0.29,0.0,0.14,0.35,3.19,1.0,,
 12601235,Dannenwalder Weg,Reinickendorf,3,low,sehr niedrig,0.0,0.6,0.12,0.0,0.0,0.17,1.37,0.0,,
 12601236,Schorfheidestraße,Reinickendorf,14,low,mittel,21.4,0.19,0.57,0.0,0.42,0.64,0.0,0.0,0.0,never

@@ -23,7 +23,8 @@ import pandas as pd
 import pyogrio
 from scipy.spatial import cKDTree
 
-from analysis.build_feedback_benchmarks import MUNICIPAL_CARE_LIMIT_YEARS, ROOT, sha256
+from analysis import care_limits
+from analysis.build_feedback_benchmarks import ROOT, sha256
 
 OUT = ROOT / "output/rq4_targeting/inputs.json"
 PUMPS = ROOT / "data/processed/rq2_pumps/pump_register_osm.csv"
@@ -55,6 +56,10 @@ def nearest(points: np.ndarray, targets: np.ndarray) -> np.ndarray:
 
 
 def young_street_trees(inventory: Path) -> pd.DataFrame:
+    return street_trees_aged(inventory, *AGES)
+
+
+def street_trees_aged(inventory: Path, youngest: int, oldest: int) -> pd.DataFrame:
     expected = json.loads((ROOT / "data/raw/tree_inventory/snapshot.json").read_text())["uncompressed_sha256"]
     if sha256(inventory) != expected:
         raise ValueError(f"{inventory} is not the frozen inventory snapshot")
@@ -64,7 +69,7 @@ def young_street_trees(inventory: Path) -> pd.DataFrame:
     trees = trees[trees["source_layer"].str.contains("strassenbaeume") & trees["pitid"].notna()]
     trees = trees.drop_duplicates("pitid").set_crs(25833, allow_override=True)
     trees["age"] = REFERENCE_YEAR - pd.to_numeric(trees["pflanzjahr"], errors="coerce")
-    return trees[trees["age"].between(*AGES)].copy()
+    return trees[trees["age"].between(youngest, oldest)].copy()
 
 
 def add_inputs(trees: gpd.GeoDataFrame) -> pd.DataFrame:
@@ -87,7 +92,7 @@ def add_inputs(trees: gpd.GeoDataFrame) -> pd.DataFrame:
     trees["heat"] = trees["thermal_burden"].map(HEAT)
     trees["low_status"] = trees["si_v"].isin(LOW_STATUS).where(trees["si_v"].notna())
     trees["near_pump"] = trees["m_to_working"] <= RADIUS_M
-    trees["care_limit"] = trees["bezirk"].map(MUNICIPAL_CARE_LIMIT_YEARS)
+    trees["care_limit"] = trees["bezirk"].map(care_limits.CURRENT)
     return trees
 
 

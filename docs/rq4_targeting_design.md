@@ -41,7 +41,7 @@ Every rule supports the same number of trees, drawn from the 48,825 street trees
 | Input | Definition | If uncertain |
 | --- | --- | --- |
 | Heat | Thermal burden of the planning area (Environmental Justice Atlas 2023/24): low 0, medium 0.5, high 1 | Cut-off at high only |
-| Past municipal care | 1 if older than the district's stated limit (10, 12 or 15 years) | Four districts state no limit: assume 10, then 12 |
+| Past municipal care | 1 if older than the district's [stated limit](municipal_care_limits.md) (5 to 12 years) | Two districts state no limit: assume 10, then 12. Mitte at 10 instead of 5 |
 | Need | Mean of heat and past municipal care | Each alone; add sealed pits and genus drought sensitivity once those data are in the repository |
 | Water nearby | Working pump within 200 m, straight line | 100 m and 300 m; unknown status counted as working |
 | Equity | Low or very low status in the social monitoring (MSS 2025) | The status score in place of the cut-off |
@@ -53,7 +53,7 @@ Drought itself cannot separate trees, because one weather station covers the cit
 The rules above left these points open. They were fixed on 14 December 2026, before the comparison ran.
 
 - **Today's pattern.** Street-tree logs of all six seasons (April–September 2020–2025) are totalled by planning area, for trees of every age. Young trees in an area share its total equally. No tree can be supported more than once; what an area cannot use goes to the others in proportion. Checks: the 2025 season alone, and trees watered instead of logs.
-- **No stated care limit.** In the four districts without one, trees count as not past municipal care. This keeps unknown apart from known need, but it puts those districts behind in need first, so the checks with 10 and 12 years matter.
+- **No stated care limit.** In the districts without one, trees count as not past municipal care. This keeps unknown apart from known need, but it puts those districts behind in need first, so the checks with 10 and 12 years matter. *Corrected on 14 December after the first run: the limits of four districts were wrong in the source table, and two districts state none instead of four. The comparison was run again.*
 - **No heat or status class.** The 438 trees without one score zero on both and are left out of the heat and status shares.
 - **Overlap.** The share of support that would go to the same trees if ties were broken alike. This is the highest overlap two rules can have. It is also given for planning areas.
 - **Areas reached.** The expected number of planning areas with at least one supported tree, treating trees as drawn independently.
@@ -94,7 +94,7 @@ This makes the targeting question answerable now, whatever the survival analysis
 
 - **Logged care is not proof of need.** Few logs do not show that trees go without water, or that residents are unwilling.
 - **No cut in municipal watering.** The rules place extra support. None reduces public care where volunteers are active.
-- **No watering by tree age.** The comparison uses logs only as totals per planning area. Tabulating them by age near the 10- and 12-year limits would reveal the result of the RQ2 care-limit test before it runs.
+- **No watering by tree age.** The comparison uses logs only as totals per planning area. The [RQ2 care-limit test](../output/rq2_care_limit/report.md) has since run, so young-tree logs can now be compared with today's pattern.
 
 ## What it cannot show
 
@@ -108,4 +108,5 @@ This makes the targeting question answerable now, whatever the survival analysis
 2. Seven rules at the main budget: done.
 3. Checks: done.
 4. Report: done ([comparison](../output/rq4_targeting/comparison.md)), recorded in the [results register](results_register.md).
-5. Open: confirm the care limits with the districts; add sealed pits and drought sensitivity once those data are available.
+5. Care limits corrected and comparison rerun: done.
+6. Open: confirm the limits of Spandau, Marzahn-Hellersdorf and Mitte; add sealed pits and drought sensitivity once those data are available.

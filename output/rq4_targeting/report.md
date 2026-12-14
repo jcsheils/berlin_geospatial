@@ -20,7 +20,7 @@ These counts show which inputs the [RQ4 design](../../docs/rq4_targeting_design.
 - **Heat and water access partly agree.** Half the trees in high-heat areas have a working pump within 200 m, against a fifth in low-heat areas (rank correlation across 532 planning areas: 0.39).
 - **Most young trees have no pump nearby.** 71% have no working pump within 200 m; 63% if every pump of unknown status works.
 - **Repairs alone reach few trees.** 3,116 young trees (6.4%) have only a broken or locked pump within 200 m.
-- **Many are past municipal watering.** In the eight districts with a stated age limit, 20,617 of 35,188 young trees (58.6%) are older than that limit. The other four districts state none.
+- **Many are past municipal watering.** In the ten districts with a [stated age limit](../../docs/municipal_care_limits.md), 29,156 of 42,834 young trees (68.1%) are older than that limit. Spandau and Marzahn-Hellersdorf state none. (An earlier version of this count used wrong limits for four districts.)
 
 ## How large is the problem?
 

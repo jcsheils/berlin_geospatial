@@ -103,7 +103,7 @@ def percent(part: float, whole: float) -> float | None:
 
 
 def prepare(trees: pd.DataFrame, area_logs: pd.Series, *, radius: int = inputs.RADIUS_M, pump: str = "m_to_working",
-            unstated_limit: int | None = None, need: str = "both", heat_high_only: bool = False,
+            unstated_limit: int | None = None, mitte_limit: int | None = None, need: str = "both", heat_high_only: bool = False,
             status_steps: bool = False) -> pd.DataFrame:
     """Inputs of the rules. The defaults are the design's main definitions."""
     out = trees.copy()
@@ -111,6 +111,8 @@ def prepare(trees: pd.DataFrame, area_logs: pd.Series, *, radius: int = inputs.R
     if heat_high_only:
         heat = (heat == 1).astype(float)
     limit = out["care_limit"] if unstated_limit is None else out["care_limit"].fillna(unstated_limit)
+    if mitte_limit is not None:
+        limit = limit.where(out["bezirk"] != "Mitte", mitte_limit)
     past = (out["age"] > limit).astype(float)
     out["need"] = {"both": (heat + past) / 2, "heat": heat, "past_care": past}[need]
     out["near"] = (out[pump] <= radius).astype(float)
@@ -232,6 +234,7 @@ ALTERNATIVES = {
     "heat_high_only": ({"heat_high_only": True}, ("need_first", "combined")),
     "unstated_care_limit_10_years": ({"unstated_limit": 10}, ("need_first", "combined")),
     "unstated_care_limit_12_years": ({"unstated_limit": 12}, ("need_first", "combined")),
+    "mitte_waters_to_10_years": ({"mitte_limit": 10}, ("need_first", "combined")),
     "need_is_heat_only": ({"need": "heat"}, ("need_first", "combined")),
     "need_is_past_care_only": ({"need": "past_care"}, ("need_first", "combined")),
     "pump_within_100_m": ({"radius": 100}, ("water_nearby_first", "water_missing_first", "combined")),

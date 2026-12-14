@@ -56,6 +56,7 @@ MUNICIPAL_COST_PER_WATERING_EUR = {
 }
 # Years after planting up to which districts water young trees (Drucksache 19/16001, 2023);
 # Steglitz-Zehlendorf extends care to 15 years on poor sites only. Other districts: not stated.
+# Kept as used for the November benchmarks. Partly wrong: analysis/care_limits.py has the corrected limits.
 MUNICIPAL_CARE_LIMIT_YEARS = {
     "Pankow": 10, "Neukölln": 10, "Treptow-Köpenick": 10, "Lichtenberg": 10, "Reinickendorf": 10,
     "Friedrichshain-Kreuzberg": 12, "Tempelhof-Schöneberg": 12, "Steglitz-Zehlendorf": 15,

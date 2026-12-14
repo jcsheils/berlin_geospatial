@@ -50,10 +50,10 @@
    "only_a_broken_or_locked_pump_within_200_m": 3116
   },
   "municipal_care": {
-   "limit_stated_for_district": 35188,
-   "limit_not_stated": 13637,
-   "past_the_stated_limit": 20617,
-   "past_the_stated_limit_pct_of_stated": 58.6
+   "limit_stated_for_district": 42834,
+   "limit_not_stated": 5991,
+   "past_the_stated_limit": 29156,
+   "past_the_stated_limit_pct_of_stated": 68.1
   },
   "planning_areas": {
    "with_young_street_trees_and_classes": 532,
