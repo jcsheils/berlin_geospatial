@@ -1,0 +1,377 @@
+{
+ "note": "Exploratory. Logged platform care only; the inventory lacks trees removed before 2026.",
+ "size_of_interest_pp": 1.0,
+ "design": {
+  "tree_seasons": [
+   2982,
+   4239,
+   15654,
+   17959
+  ],
+  "pooled_watered_share_pct": 1.15,
+  "icc_planning_area": 0.048,
+  "mde_pp_by_design_effect": {
+   "1": 0.79,
+   "2": 1.11
+  },
+  "note": "Both ages share an area, so part of the clustering cancels; the standard error of the estimate is the better guide."
+ },
+ "main": {
+  "unit": "percentage points",
+  "stop_at_10": {
+   "younger": 0.88,
+   "older": 0.71
+  },
+  "go_on_to_12": {
+   "younger": 3.35,
+   "older": 2.48
+  },
+  "tree_seasons": [
+   2982,
+   4239,
+   15654,
+   17959
+  ],
+  "planning_areas": 246,
+  "estimate": 0.71,
+  "ci95": [
+   -0.95,
+   2.19
+  ],
+  "standard_error": 0.807,
+  "leaving_out_one_district": {
+   "Friedrichshain-Kreuzberg": 1.02,
+   "Lichtenberg": 0.66,
+   "Neukölln": 0.76,
+   "Reinickendorf": 0.86,
+   "Tempelhof-Schöneberg": 0.47,
+   "Treptow-Köpenick": 0.52
+  }
+ },
+ "main_other_outcomes": {
+  "three_days": {
+   "unit": "percentage points",
+   "stop_at_10": {
+    "younger": 0.45,
+    "older": 0.29
+   },
+   "go_on_to_12": {
+    "younger": 0.97,
+    "older": 0.9
+   },
+   "tree_seasons": [
+    2982,
+    4239,
+    15654,
+    17959
+   ],
+   "planning_areas": 246,
+   "estimate": -0.08,
+   "ci95": [
+    -0.63,
+    0.46
+   ],
+   "standard_error": 0.276,
+   "leaving_out_one_district": {
+    "Friedrichshain-Kreuzberg": -0.0,
+    "Lichtenberg": -0.1,
+    "Neukölln": 0.0,
+    "Reinickendorf": -0.05,
+    "Tempelhof-Schöneberg": -0.14,
+    "Treptow-Köpenick": -0.21
+   }
+  },
+  "litres": {
+   "unit": "litres per 100 trees",
+   "stop_at_10": {
+    "younger": 212.18,
+    "older": 154.01
+   },
+   "go_on_to_12": {
+    "younger": 306.34,
+    "older": 401.7
+   },
+   "tree_seasons": [
+    2982,
+    4239,
+    15654,
+    17959
+   ],
+   "planning_areas": 246,
+   "estimate": -153.54,
+   "ci95": [
+    -392.43,
+    55.18
+   ],
+   "standard_error": 114.99,
+   "leaving_out_one_district": {
+    "Friedrichshain-Kreuzberg": -121.76,
+    "Lichtenberg": -144.13,
+    "Neukölln": -130.02,
+    "Reinickendorf": -111.93,
+    "Tempelhof-Schöneberg": -178.42,
+    "Treptow-Köpenick": -244.3
+   }
+  }
+ },
+ "placebo_two_years_earlier": {
+  "unit": "percentage points",
+  "stop_at_10": {
+   "younger": 1.47,
+   "older": 0.88
+  },
+  "go_on_to_12": {
+   "younger": 4.55,
+   "older": 3.35
+  },
+  "tree_seasons": [
+   2525,
+   2982,
+   12377,
+   15654
+  ],
+  "planning_areas": 244,
+  "estimate": 0.61,
+  "ci95": [
+   -1.1,
+   2.13
+  ],
+  "standard_error": 0.816,
+  "leaving_out_one_district": {
+   "Friedrichshain-Kreuzberg": 1.04,
+   "Lichtenberg": 0.51,
+   "Neukölln": 0.88,
+   "Reinickendorf": 0.52,
+   "Tempelhof-Schöneberg": 0.16,
+   "Treptow-Köpenick": 0.53
+  }
+ },
+ "all_limits": {
+  "any_log": {
+   "unit": "percentage points",
+   "tree_seasons": 224107,
+   "districts": 10,
+   "ages": [
+    3,
+    15
+   ],
+   "estimate": 0.85,
+   "ci95": [
+    0.31,
+    1.48
+   ],
+   "standard_error": 0.298,
+   "leaving_out_one_district": {
+    "Charlottenburg-Wilmersdorf": 0.96,
+    "Friedrichshain-Kreuzberg": 0.98,
+    "Lichtenberg": 0.84,
+    "Mitte": 0.62,
+    "Neukölln": 0.87,
+    "Pankow": 0.83,
+    "Reinickendorf": 0.92,
+    "Steglitz-Zehlendorf": 0.92,
+    "Tempelhof-Schöneberg": 0.75,
+    "Treptow-Köpenick": 0.79
+   }
+  },
+  "three_days": {
+   "unit": "percentage points",
+   "tree_seasons": 224107,
+   "districts": 10,
+   "ages": [
+    3,
+    15
+   ],
+   "estimate": 0.2,
+   "ci95": [
+    -0.03,
+    0.45
+   ],
+   "standard_error": 0.121,
+   "leaving_out_one_district": {
+    "Charlottenburg-Wilmersdorf": 0.22,
+    "Friedrichshain-Kreuzberg": 0.21,
+    "Lichtenberg": 0.19,
+    "Mitte": 0.25,
+    "Neukölln": 0.21,
+    "Pankow": 0.22,
+    "Reinickendorf": 0.21,
+    "Steglitz-Zehlendorf": 0.2,
+    "Tempelhof-Schöneberg": 0.15,
+    "Treptow-Köpenick": 0.16
+   }
+  },
+  "litres": {
+   "unit": "litres per 100 trees",
+   "tree_seasons": 224107,
+   "districts": 10,
+   "ages": [
+    3,
+    15
+   ],
+   "estimate": 118.14,
+   "ci95": [
+    1.49,
+    246.36
+   ],
+   "standard_error": 61.926,
+   "leaving_out_one_district": {
+    "Charlottenburg-Wilmersdorf": 163.54,
+    "Friedrichshain-Kreuzberg": 114.15,
+    "Lichtenberg": 122.42,
+    "Mitte": 66.72,
+    "Neukölln": 122.17,
+    "Pankow": 123.61,
+    "Reinickendorf": 140.53,
+    "Steglitz-Zehlendorf": 118.51,
+    "Tempelhof-Schöneberg": 104.86,
+    "Treptow-Köpenick": 95.77
+   }
+  }
+ },
+ "all_limits_checks": {
+  "note": "Added after the first run.",
+  "linear": {
+   "estimate_pp": 0.85,
+   "share_of_random_reassignments_at_least_as_large": 0.005
+  },
+  "ratio": {
+   "unit": "ratio of watered shares",
+   "tree_seasons": 224107,
+   "districts": 10,
+   "ages": [
+    3,
+    15
+   ],
+   "estimate": 1.26,
+   "ci95": [
+    1.02,
+    1.58
+   ],
+   "standard_error": 0.142,
+   "leaving_out_one_district": {
+    "Charlottenburg-Wilmersdorf": 1.32,
+    "Friedrichshain-Kreuzberg": 1.35,
+    "Lichtenberg": 1.26,
+    "Mitte": 1.21,
+    "Neukölln": 1.27,
+    "Pankow": 1.21,
+    "Reinickendorf": 1.33,
+    "Steglitz-Zehlendorf": 1.28,
+    "Tempelhof-Schöneberg": 1.16,
+    "Treptow-Köpenick": 1.24
+   },
+   "share_of_random_reassignments_at_least_as_large": 0.129
+  },
+  "false_limit_three_years_early": {
+   "linear_pp": 0.57,
+   "ratio": 1.32
+  },
+  "reassignments": 2000
+ },
+ "around_the_limit": [
+  {
+   "years_past_limit": -4,
+   "tree_seasons": 14497,
+   "watered_pct": 1.94,
+   "three_days_pct": 0.83,
+   "litres_per_100_trees": 421
+  },
+  {
+   "years_past_limit": -3,
+   "tree_seasons": 14922,
+   "watered_pct": 1.88,
+   "three_days_pct": 0.85,
+   "litres_per_100_trees": 345
+  },
+  {
+   "years_past_limit": -2,
+   "tree_seasons": 16269,
+   "watered_pct": 2.1,
+   "three_days_pct": 0.66,
+   "litres_per_100_trees": 316
+  },
+  {
+   "years_past_limit": -1,
+   "tree_seasons": 16751,
+   "watered_pct": 1.87,
+   "three_days_pct": 0.8,
+   "litres_per_100_trees": 342
+  },
+  {
+   "years_past_limit": 0,
+   "tree_seasons": 17764,
+   "watered_pct": 1.76,
+   "three_days_pct": 0.79,
+   "litres_per_100_trees": 368
+  },
+  {
+   "years_past_limit": 1,
+   "tree_seasons": 18178,
+   "watered_pct": 1.75,
+   "three_days_pct": 0.65,
+   "litres_per_100_trees": 318
+  },
+  {
+   "years_past_limit": 2,
+   "tree_seasons": 19512,
+   "watered_pct": 1.9,
+   "three_days_pct": 0.67,
+   "litres_per_100_trees": 323
+  },
+  {
+   "years_past_limit": 3,
+   "tree_seasons": 20036,
+   "watered_pct": 1.45,
+   "three_days_pct": 0.46,
+   "litres_per_100_trees": 255
+  },
+  {
+   "years_past_limit": 4,
+   "tree_seasons": 21873,
+   "watered_pct": 1.12,
+   "three_days_pct": 0.37,
+   "litres_per_100_trees": 211
+  },
+  {
+   "years_past_limit": 5,
+   "tree_seasons": 22317,
+   "watered_pct": 1.1,
+   "three_days_pct": 0.35,
+   "litres_per_100_trees": 151
+  }
+ ],
+ "limits": {
+  "current": {
+   "Mitte": 5,
+   "Charlottenburg-Wilmersdorf": 6,
+   "Steglitz-Zehlendorf": 8,
+   "Neukölln": 10,
+   "Treptow-Köpenick": 10,
+   "Lichtenberg": 10,
+   "Reinickendorf": 10,
+   "Pankow": 11,
+   "Friedrichshain-Kreuzberg": 12,
+   "Tempelhof-Schöneberg": 12
+  },
+  "earlier": {
+   "Charlottenburg-Wilmersdorf": [
+    2022,
+    5
+   ],
+   "Pankow": [
+    2022,
+    12
+   ],
+   "Tempelhof-Schöneberg": [
+    2022,
+    10
+   ]
+  }
+ },
+ "inputs_sha256": {
+  "raw_logs": "ba529100146dea90ee33700780da54ca296f9f23ab7b328f6f1a53fc4c136030",
+  "areas": "062a580dc6f9cf12f741a1cde21c116133bc0bd6f237f884f17d2753daf95624",
+  "inventory": "68419dfc94880474c0a47139526f4bd8073d8ed7f2afa8bd35c4098743a241c0"
+ }
+}
