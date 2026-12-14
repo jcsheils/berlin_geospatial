@@ -12,7 +12,7 @@ core_study = "02_civic_heat_response"
 examination_proposal = "examination/proposal/Proposal_October_2026.pdf"
 examination_proposal_notes = "examination/proposal/README.md"
 active_proposal = "docs/proposal/Proposal_December_2026.pdf"
-active_proposal_sha256 = "5ca9bde01cea665fe1eb45c8fea80b5f96d888440220a63c202ee1ea36f72f86"
+active_proposal_sha256 = "b7e50c83826f45f7c5fb193a6e06d33b8c67393fdffde184a51b9bef44455aaa"
 analysis_plan = "docs/analysis_plan.md"
 claim = "RQ1 hierarchical models fitted (exploratory). RQ3 crown-health and one-year survival results inconclusive. First RQ4 targeting comparison run (exploratory); no rule serves every aim. Four-year survival and pump effects conditional on data."
 
@@ -79,8 +79,20 @@ report = "output/rq3_crown_health/report.md"
 report_builder = "analysis/rq3_crown_health_report.py"
 claim = "Frozen plan. All checks passed; greenness change predicts removal, so the outcome reads as crown condition. Primary inconclusive: +0.0055 NDVI from no care to sustained care (95% bootstrap -0.0016 to 0.0123); placebo and older trees show no gap in the same direction; survivor bounds -0.0033 to 0.0134."
 
+[project.rq2_reach]
+status = "run 2026-12-14; exploratory"
+reach = "output/rq2_reach/result.json"
+reach_report = "output/rq2_reach/report.md"
+reach_builder = "analysis/rq2_reach.py"
+care_limit_test = "output/rq2_care_limit/result.json"
+care_limit_report = "output/rq2_care_limit/report.md"
+care_limit_builder = "analysis/rq2_care_limit.py"
+care_limits = "analysis/care_limits.py"
+care_limit_sources = "docs/municipal_care_limits.md"
+claim = "Trees without a working pump within 200 m are reached 0.44 times as often as trees with one in the same planning area (95% 0.37 to 0.53). No sign that volunteers step in when municipal watering ends: +0.71 points (95% -0.95 to 2.19), placebo +0.61."
+
 [project.rq4_targeting]
-status = "design written and comparison run 2026-12-14; exploratory"
+status = "design written and comparison run 2026-12-14; rerun the same day with corrected municipal-care limits; exploratory"
 design = "docs/rq4_targeting_design.md"
 inputs = "output/rq4_targeting/inputs.json"
 inputs_builder = "analysis/rq4_targeting_inputs.py"
@@ -111,13 +123,13 @@ datasets = ["legacy_heat_borough_snapshot", "supervisor_ortsteil_monthly_lst_rai
 [pillars.02_civic_heat_response]
 label = "Part II — Daily civic heat response (core)"
 status = "preliminary-only"
-reason = "RQ1 hierarchical event and volume models are fitted on street-tree logs and reported as exploratory; reach by need and water access (RQ2) remains to finish."
+reason = "RQ1 hierarchical event and volume models are fitted on street-tree logs and reported as exploratory; reach by need and water access (RQ2) and the municipal care-limit test are run and reported as exploratory."
 datasets = ["recorded_watering_events", "recorded_tree_day_watering_2020_2025", "area_day_behavioural_panel", "historical_young_tree_risk_set", "daily_weather", "lor_equity_environment_2024", "lor_population_by_age", "turnout_crosswalk", "heat_warning_calendar"]
 
 [pillars.03_allocation_comparison]
 label = "Part III — Targeting support for volunteer watering"
 status = "preliminary-only"
-reason = "A first comparison of seven targeting rules is run and reported as exploratory; municipal-care limits in four districts, sealed pits and genus drought sensitivity are still missing."
+reason = "A first comparison of seven targeting rules is run and reported as exploratory; sealed pits, genus drought sensitivity and municipal-care limits in two districts are still missing."
 datasets = ["tree_inventory", "historical_young_tree_risk_set", "lor_recorded_watering_equity_current", "landsat_lst_time_series", "built_form_controls"]
 
 [pillars.99_synthesis]

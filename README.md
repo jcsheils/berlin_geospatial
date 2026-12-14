@@ -9,7 +9,7 @@ This repository supports a thesis on Gieß den Kiez, Berlin's citizen tree-water
 | Topic | Documents |
 | --- | --- |
 | Research design | [Analysis plan](docs/analysis_plan.md) (start here) · [proposal](docs/proposal/README.md) · [RQ4 targeting design](docs/rq4_targeting_design.md) · [November revision](docs/revised_research_design_2026_11.md) (background) |
-| Results | [Results register](docs/results_register.md) (every run) · [RQ1 drought response](output/rq1_hierarchical/report.md) · [RQ3 crown health](output/rq3_crown_health/report.md) · [RQ4 targeting](output/rq4_targeting/comparison.md) · [benchmarks](docs/policy_feedback_2026_11.md) |
+| Results | [Results register](docs/results_register.md) (every run) · [RQ1 drought response](output/rq1_hierarchical/report.md) · [RQ2 reach](output/rq2_reach/report.md) and [care-limit test](output/rq2_care_limit/report.md) · [RQ3 crown health](output/rq3_crown_health/report.md) · [RQ4 targeting](output/rq4_targeting/comparison.md) · [benchmarks](docs/policy_feedback_2026_11.md) |
 | Earlier results | [RQ1 daily pilot](output/rq1_daily/report.md) · [monthly weather report](output/watering_response/report.html) · [map atlas](examination/atlas/README.md) |
 | Methods and literature | [RQ1 daily protocol](docs/rq1_daily_exploratory_protocol.md) · [temporal protocol](docs/temporal_analysis_protocol.md) · [monthly response protocol](docs/watering_response_exploratory_protocol.md) · [related literature](docs/related_literature.md) |
 | Data | [Data guide](data/README.md) · [dictionary](examination/data_dictionary.md) · [checksummed inventory](examination/data_inventory.csv) |
@@ -24,7 +24,7 @@ GitHub shows HTML files as source code, so download them to view the reports. Th
 The [analysis plan](docs/analysis_plan.md) governs current work.
 
 - **RQ1, response:** how logged watering responds to heat, rain and drought, and how much of young street trees' need it covers. Done.
-- **RQ2, reach:** whether logged care reaches the trees and neighbourhoods with the greatest need, the least water access and the lowest social status. Partly done.
+- **RQ2, reach:** whether logged care reaches the trees and neighbourhoods with the greatest need, the least water access and the lowest social status. Done with the data available.
 - **RQ3, tree outcomes:** what the data can say about crown health and survival of watered young street trees. Done with the data available.
 - **RQ4, targeting:** how the rule for targeting a fixed support budget changes who is reached, and which choices hold up under uncertainty. First comparison done.
 
@@ -34,9 +34,10 @@ A four-year survival test and the effect of pump repairs run only if their data 
 
 - **Volunteers respond to heat and drought.** A 30 °C day brings 1.6 times as many logs as a 25 °C day, and a 35 °C day 2.6 times ([report](output/rq1_hierarchical/report.md)).
 - **The logged water is small.** It averages 1,986 L a day, 0.28–0.40% of what young street trees need.
-- **Reach follows population density, not social status** (rank correlations 0.56 and 0.01; [benchmarks](docs/policy_feedback_2026_11.md)).
+- **Reach depends on water access.** In a season, 3.0% of young street trees with a working pump within 200 m are watered, against 0.6% without. In the same planning area, trees without a pump are reached 0.44 times as often ([report](output/rq2_reach/report.md)).
+- **No sign that volunteers step in when municipal watering ends,** though a small gain is not ruled out. 1.8% of trees are watered in the last year of municipal care and 1.8% in the first year after it ([test](output/rq2_care_limit/report.md)).
 - **The effect on trees is unresolved.** Crown health ([report](output/rq3_crown_health/report.md)) and one-year survival ([note](docs/rq3_one_year_survival_deviation.md)) are both inconclusive.
-- **No targeting rule serves every aim.** With support for 2,000 trees, putting need first sends 6% of it to low-status areas, and putting equity first sends 12% to high-heat areas. Only 6 of 506 planning areas rank high whatever the weights ([comparison](output/rq4_targeting/comparison.md)).
+- **No targeting rule serves every aim.** With support for 2,000 trees, putting need first sends 5% of it to low-status areas, and putting equity first sends 12% to high-heat areas. Only 6 of 506 planning areas rank high whatever the weights ([comparison](output/rq4_targeting/comparison.md)).
 
 These are associations in logged data, not causal effects, and logs are not all watering. The data cover May 2020 to December 2025: 57,786 linked events, 11,127 distinct trees and 2,249,502 litres across 542 planning areas.
 
@@ -67,7 +68,7 @@ The [reproduction guide](examination/reproducibility.md) gives the full build or
 
 | Folder | Contents |
 | --- | --- |
-| `docs/` | Analysis plan, proposal, RQ4 design, results register, benchmarks memo, protocols, literature |
+| `docs/` | Analysis plan, proposal, RQ4 design, municipal care limits, results register, benchmarks memo, protocols, literature |
 | `src/berlin_heat/` | Package: data contracts, panel builders, RQ1 pilot, pump status panel, CLI |
 | `pipelines/` | Numbered build scripts (03–09) for the shared panels, RQ1 and the RQ2 pump panel |
 | `analysis/` | Notebook, report and benchmark builders |

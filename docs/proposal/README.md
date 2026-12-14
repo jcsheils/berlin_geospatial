@@ -1,6 +1,6 @@
 # Thesis proposal
 
-**Current:** [Proposal_December_2026.pdf](Proposal_December_2026.pdf) (14 pages, SHA-256 `5ca9bde01cea665fe1eb45c8fea80b5f96d888440220a63c202ee1ea36f72f86`), with its [editable Word source](Proposal_December_2026.docx). It asks the same questions as the [analysis plan](../analysis_plan.md). If the two ever differ, the analysis plan is newer.
+**Current:** [Proposal_December_2026.pdf](Proposal_December_2026.pdf) (15 pages, SHA-256 `b7e50c83826f45f7c5fb193a6e06d33b8c67393fdffde184a51b9bef44455aaa`), with its [editable Word source](Proposal_December_2026.docx). It asks the same questions as the [analysis plan](../analysis_plan.md). If the two ever differ, the analysis plan is newer.
 
 **Previous:** [Proposal_Refined_October_2026.pdf](Proposal_Refined_October_2026.pdf) (18 pages, SHA-256 `b402625faa15bd05bed1feb64d302d9f708245210c533885b8afe592f6cb3142`), kept as a record.
 
@@ -11,13 +11,13 @@
 - **Results so far** are included, with the inconclusive ones stated as such.
 - **Core and conditional work** are separated. Four-year survival and the pump analysis depend on data and have a proposed cut-off of 28 February 2027.
 - **Cooling.** The satellite study is optional and no longer scheduled in the proposal. Appendix A still explains why watering cannot be tested from satellite temperature.
-- **Registration wording.** The October text promised to register the plan before fitting the main models. That did not happen, so the proposal labels RQ1 and RQ4 exploratory.
+- **Registration wording.** The October text promised to register the plan before fitting the main models. That did not happen, so the proposal labels RQ1, RQ2 and RQ4 exploratory.
 - **Title.** The main title is unchanged; the subtitles are dropped.
 - **Appendix B** keeps the RQ1 equations and adds a note on the version that was fitted.
 
 ## Versions
 
-- **14 December 2026.** Current version, above.
+- **14 December 2026.** Current version, above. A first version of the same day (14 pages) had no RQ2 results and used wrong municipal-care limits for four districts ([correction](../municipal_care_limits.md)).
 - **9 November 2026.** The [revised research design](../revised_research_design_2026_11.md) amended the October proposal.
 - **3 November 2026.** Appendix B added to the October proposal (RQ1 pilot, daily event model and reported-volume model, with every parameter defined).
 - **2 November 2026.** October proposal added to the repository as a 14-page PDF (SHA-256 `9dfeacfbbb61dc91b127b2f2cb19a2b6482144fddf121e0fd4209262bf27ae8e`).

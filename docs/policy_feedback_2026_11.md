@@ -48,7 +48,7 @@ Forest covers 15,800 ha, 17.7% of Berlin's 89,112 ha (end of 2025). Forest trees
 - The median watered tree-season receives **60 L** (mean 148 L, 90th percentile 350 L). Half of watered tree-seasons have only one logged day.
 - Trees aged ≤ 15 receive a median of 90 L, and 8% reach 500 L.
 - District guidance is 70–100 L per young tree per week (Charlottenburg-Wilmersdorf, Drucksache 19/16001), or 1,400–2,600 L over a 20–26-week season.
-- Municipal programmes give 6–13 waterings of 80–200 L each, about 500–2,600 L per tree per season. Pankow, Neukölln, Treptow-Köpenick, Lichtenberg and Reinickendorf water young trees to the 10th year after planting. Friedrichshain-Kreuzberg and Tempelhof-Schöneberg water to 12 years, and Steglitz-Zehlendorf waters poor sites to 15 years.
+- Municipal programmes give 6–13 waterings of 80–200 L each, about 500–2,600 L per tree per season. Pankow, Neukölln, Treptow-Köpenick, Lichtenberg and Reinickendorf water young trees to the 10th year after planting. Friedrichshain-Kreuzberg and Tempelhof-Schöneberg water to 12 years, and Steglitz-Zehlendorf waters poor sites to 15 years. **Corrected 14 December 2026:** these limits are partly wrong or incomplete; see [municipal care limits](municipal_care_limits.md).
 - 24% of watered tree-seasons involve trees ≤ 10 years old, which are within municipal-care age; 16% are aged 11–20 and 60% are older than 20.
 
 ### Water budget: rainfall, municipal watering and public supply
