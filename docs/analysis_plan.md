@@ -16,7 +16,7 @@
 
 | Question | Role | Status |
 | --- | --- | --- |
-| **RQ1. Response.** How does logged watering respond to heat, rain and drought, and how much of young street trees' need does it cover? | Core | **Done.** [Main models](../output/rq1_hierarchical/report.md), [extensions](../output/rq1_extensions/report.md) |
+| **RQ1. Response.** How does logged watering respond to heat, rain and drought, and how much of young street trees' need does it cover? | Core | **Done.** [Main models](../output/rq1_hierarchical/report.md), [extensions](../output/rq1_extensions/report.md), [benchmark](../output/rq1_benchmark/report.md) |
 | **RQ2. Reach.** Does logged care reach the trees and neighbourhoods with the greatest need, the least water access and the lowest social status? | Core | **Done.** [Reach](../output/rq2_reach/report.md), [care-limit test](../output/rq2_care_limit/report.md) |
 | **RQ3. Tree outcomes.** What can the data say about crown health and survival of watered young street trees? | Core | **Crown health done: inconclusive** ([report](../output/rq3_crown_health/report.md)). One-year survival done: inconclusive, for logged care ([note](rq3_one_year_survival_deviation.md)) and for pumps and municipal care ([report](../output/rq3_levers/report.md)) |
 | **RQ4. Targeting.** With a fixed budget for supporting volunteer watering, how does the targeting rule change who is reached, and which choices hold up under uncertainty? | Core | **Done with the data available.** [Comparison](../output/rq4_targeting/comparison.md), [scenarios](../output/rq4_targeting/scenarios.md), [design](rq4_targeting_design.md) |
@@ -38,6 +38,7 @@ The pump records have become more valuable. Reach is lower where the only nearby
 
 **Finished.** The [main report](../output/rq1_hierarchical/report.md) fits hierarchical negative-binomial event models and a two-part volume model to street-tree logs in 143 Bezirksregionen, zero days included. The [extensions](../output/rq1_extensions/report.md) check possible outages, school holidays and planning-area pooling; none changes the result. The [daily pilot](../output/rq1_daily/report.md) ([protocol](rq1_daily_exploratory_protocol.md)) came first and is not the main evidence.
 
+- **Benchmark.** A far more flexible model (TabPFN) predicts left-out seasons no better: mean correlation 0.768 against 0.767 ([report](../output/rq1_benchmark/report.md)). The simple heat and drought curves are enough for these inputs.
 - **Extra water on a warmer day.** 5 °C more adds about 1,160 L across Berlin (990–1,340), 0.16–0.23% of young street trees' daily need. That is far below the 1% set as the smallest effect of interest.
 - **Reading.** These are associations between weather and logging. Logs are not all watering.
 - **Disclosure.** All 2020–2025 data had been inspected before the main fit, so no year counts as an untouched hold-out.

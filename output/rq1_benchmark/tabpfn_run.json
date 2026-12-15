@@ -1,0 +1,12 @@
+{
+  "model": "TabPFN-2 regressor, default settings, mean of the predicted distribution",
+  "weights": "tabpfn-v2-regressor.ckpt",
+  "weights_sha256": "2ab5a07d5c41dfe6db9aa7ae106fc6de898326c2765be66505a07e2868c10736",
+  "tabpfn": "10.4.0",
+  "torch": "2.15.0",
+  "device": "cpu",
+  "machine": "arm64",
+  "seed": 42,
+  "fits": 24,
+  "seconds": 162
+}

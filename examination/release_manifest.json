@@ -211,8 +211,8 @@
     },
     {
       "path": "docs/analysis_plan.md",
-      "bytes": 11763,
-      "sha256": "7f679e4c630f55d675ff8079dbe7860230eb629e9cc36b48bff1ea91923750c1"
+      "bytes": 12048,
+      "sha256": "35d31ab705019a4f11484abf9251635045f1e2c24a54063f465a2c23dc9ae3cb"
     },
     {
       "path": "docs/proposal/Proposal_Refined_October_2026.pdf",
@@ -341,8 +341,8 @@
     },
     {
       "path": "examination/reproducibility.md",
-      "bytes": 10874,
-      "sha256": "1aaf8d82961d60963b8774f99f101fdac5320a912254ec736a57c449818fa664"
+      "bytes": 11328,
+      "sha256": "ca227a503874315ac2ac23adecf75d3646fd59291709817765280f7a556f55cc"
     },
     {
       "path": "examination/results/Berlin_watering_monthly_exploration.xlsx",

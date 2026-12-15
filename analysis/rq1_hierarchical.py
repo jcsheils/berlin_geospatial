@@ -375,24 +375,29 @@ def annual_slopes(frame: pd.DataFrame, spec: Spec) -> dict:
             "early_minus_late_se": math.sqrt(float(early_late @ V @ early_late))}
 
 
+def held_out_prediction(frame: pd.DataFrame, spec: Spec, tau: np.ndarray, year: int, weather: bool) -> pd.Series:
+    """Log of predicted citywide events on each day of `year`, from a fit to the other five seasons."""
+    train, test = frame[frame["year"] != year], frame[frame["year"] == year]
+    # The held-out year's dummy is empty in training; without 2020, 2021 becomes the baseline.
+    drop = {f"year_{year}", "year_2021" if year == 2020 else None}
+    d = design(train, spec, "events", weather=weather)
+    keep = np.array([n not in drop for n in d.names])
+    d.X, d.names = d.X[:, keep], [n for n, k in zip(d.names, keep) if k]
+    f = glmm.fit(d, "negbin", tau=tau, update_tau=False)
+    dt_ = design(test, spec, "events", weather=weather)
+    region_effect = np.einsum("ij,ij->i", dt_.Z[:, :-len(YEARS)], f.gamma[dt_.group][:, :-len(YEARS)])
+    eta = dt_.offset + dt_.X[:, keep] @ f.beta + region_effect
+    return np.log(pd.Series(np.exp(eta)).groupby(test["date"].to_numpy()).sum())
+
+
 def held_out(frame: pd.DataFrame, spec: Spec, tau: dict) -> dict:
     """Train on five seasons, predict citywide daily events in the sixth; correlations are level-free."""
     out = {}
     for year in YEARS:
-        train, test = frame[frame["year"] != year], frame[frame["year"] == year]
-        observed = np.log1p(test.groupby("date")["events"].sum().to_numpy())
+        observed = np.log1p(frame[frame["year"] == year].groupby("date")["events"].sum().to_numpy())
         row = {}
-        # The held-out year's dummy is empty in training; without 2020, 2021 becomes the baseline.
-        drop = {f"year_{year}", "year_2021" if year == 2020 else None}
         for label, weather in (("weather", True), ("calendar_only", False)):
-            d = design(train, spec, "events", weather=weather)
-            keep = np.array([n not in drop for n in d.names])
-            d.X, d.names = d.X[:, keep], [n for n, k in zip(d.names, keep) if k]
-            f = glmm.fit(d, "negbin", tau=tau[label], update_tau=False)
-            dt_ = design(test, spec, "events", weather=weather)
-            region_effect = np.einsum("ij,ij->i", dt_.Z[:, :-len(YEARS)], f.gamma[dt_.group][:, :-len(YEARS)])
-            eta = dt_.offset + dt_.X[:, keep] @ f.beta + region_effect
-            predicted = np.log(pd.Series(np.exp(eta)).groupby(test["date"].to_numpy()).sum().to_numpy())
+            predicted = held_out_prediction(frame, spec, tau[label], year, weather).to_numpy()
             row[label] = {"pearson_log": float(np.corrcoef(predicted, observed)[0, 1]),
                           "spearman": float(stats.spearmanr(predicted, observed).statistic)}
         out[str(year)] = row

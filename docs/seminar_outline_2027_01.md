@@ -52,7 +52,10 @@ With 100,000 people giving 1,000 L each, young street trees would get 28–52% o
 Not through avoided replacements alone. Even if watering prevented every removal, that would be worth €45 per tree and year, against €70–156 for a contractor. Shade and cooling are not counted.
 
 **Where is the data science?**
-Hierarchical models of 52,884 logs with every quiet day included, a tree-level measurement of 232,000 crowns in each of five image layers, and a budget comparison that carries uncertainty through.
+Hierarchical models of 52,884 logs with every quiet day included and checked against a pretrained neural network (next question), a tree-level measurement of 232,000 crowns in each of five image layers, and a budget comparison that carries uncertainty through.
+
+**Is the weather model too simple?**
+Not for these inputs. TabPFN, a neural network for small tables, predicts left-out seasons about as well: a mean correlation of 0.768 against 0.767 ([benchmark](../output/rq1_benchmark/report.md)). The simpler model stays because it also gives effects with intervals.
 
 **Which rule do you recommend?**
 None outright, because the weight given to heat, access and equity is a choice for the city. Two things can be said. Reserving a 9% minimum for low-status areas costs almost nothing. And putting need first with that minimum beats today's pattern on heat, past care and low status and is half a point lower on pumps, but reaches about 118 neighbourhoods instead of 331.

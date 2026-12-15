@@ -1,0 +1,8 @@
+# Optional: the TabPFN stage of analysis/rq1_benchmark.py, in an environment of its own.
+# TabPFN 10.4.0 does not load with scikit-learn 1.10. The first run downloads the TabPFN-2
+# weights (44 MB, Prior Labs License: Apache 2.0 with an attribution clause; no account needed).
+tabpfn==10.4.0
+torch==2.15.0
+scikit-learn==1.9.1
+numpy==2.5.5
+pandas==3.1.2
