@@ -13,11 +13,11 @@ Twelve slides with about one minute of speech each, so it can be cut to ten or s
 | 5 | But the water is tiny against the need | 1,986 L a day against 501,800–716,857 L; enough for 139–199 of 50,180 trees | [RQ1](../output/rq1_hierarchical/report.md), [counts](../output/rq4_targeting/report.md) |
 | 6 | Care follows water: trees near a working pump are watered far more often | The [reach chart](../output/rq2_reach/reach.png). 3.0% of young trees with a pump within 200 m a season, 0.6% without; 0.44 times as often in the same neighbourhood. Social status: unresolved | [RQ2](../output/rq2_reach/report.md) |
 | 7 | We measured crown health from the air, and the result is inconclusive | The chart of [every comparison](../output/rq3_crown_health/comparisons.png) with its interval. Point to the blue line only: +0.0055 NDVI, −0.0016 to 0.0123 | [RQ3](../output/rq3_crown_health/report.md) |
-| 8 | What the data rule out, and what they cannot | Rules out more than about three years of extra crown growth; cannot separate no gain from a small one. One-year survival: also inconclusive | [RQ3](../output/rq3_crown_health/report.md), [survival](rq3_one_year_survival_deviation.md) |
+| 8 | What the data rule out, and what they cannot | Rules out more than about three years of extra crown growth; cannot separate no gain from a small one. One-year survival: also inconclusive, leaving open up to 0.76 fewer removals per 100 young trees a year; unlogged watering cannot make either result clear | [RQ3](../output/rq3_crown_health/report.md), [survival](rq3_one_year_survival_deviation.md), [bounds](../output/rq3_bounds/report.md) |
 | 9 | The city still has to decide, and its aims conflict | Only 5% of young trees in high-heat areas are also in low-status areas; 71% have no working pump within 200 m | [Counts](../output/rq4_targeting/report.md) |
 | 10 | Seven ways to place support for 2,000 trees | The rules side by side: today, even, need, water nearby, water missing, equity, combined | [RQ4 design](rq4_targeting_design.md) |
 | 11 | No rule serves every aim | The [five-panel chart](../output/rq4_targeting/comparison.png). Point to three rows: today's pattern leans to heat and pumps; need first gives low-status areas 5%; equity first gives hot areas 12% | [RQ4 result](../output/rq4_targeting/comparison.md) |
-| 12 | What comes next | Four-year survival and official pump repair dates, only if the data arrive by the cut-off; then writing | [Analysis plan](analysis_plan.md) |
+| 12 | What comes next | Official pump repair dates, only if they arrive by the cut-off; four-year survival as future work; then writing | [Analysis plan](analysis_plan.md) |
 
 ## Questions to expect
 

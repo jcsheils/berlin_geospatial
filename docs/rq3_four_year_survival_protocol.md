@@ -1,6 +1,8 @@
 # RQ3 four-year survival test: pre-specified plan, draft of 18 November 2026
 
-**Status: draft, conditional on data.** This plan was written before any tree table from 2020–2024 was available. If CityLAB's tables arrive in usable form, the test runs as written here and its result is labelled exploratory, because the plan is not frozen or registered. If they do not, it is described as future work ([analysis plan](analysis_plan.md)). The [one-year test](rq3_one_year_survival_protocol.md) was preliminary.
+**Status: future work since 15 December 2026.** The analysis plan no longer counts on CityLAB's 2020–2024 tables, so this test is not part of the thesis results. The plan stays as written for whoever obtains the tables.
+
+**Earlier status: draft, conditional on data.** This plan was written before any tree table from 2020–2024 was available. If CityLAB's tables arrive in usable form, the test runs as written here and its result is labelled exploratory, because the plan is not frozen or registered. If they do not, it is described as future work ([analysis plan](analysis_plan.md)). The [one-year test](rq3_one_year_survival_protocol.md) was preliminary.
 
 ## Question
 

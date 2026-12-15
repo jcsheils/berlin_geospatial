@@ -120,22 +120,27 @@ def crown_estimate(name: str, data: pd.DataFrame, meta: dict, reps: int) -> dict
     return result
 
 
-def survival_estimates(inventory: Path, reps: int) -> dict:
-    logs = one_year.load_raw_logs()
-    cohort = one_year.attach_outcomes(one_year.add_exposure(one_year.load_cohort(), logs), inventory)
+def survival_rows(cohort: pd.DataFrame, logs: pd.DataFrame) -> dict[str, tuple[pd.DataFrame, str, str]]:
+    """Cohort, exposure column and estimand of each survival test."""
+    cohort = cohort.copy()
     exposure_logs = logs[logs["year"].between(*one_year.EXPOSURE_YEARS)]
     seasons = four_year.season_table(exposure_logs).groupby("tree_id").agg(days=("days", "max"), seasons=("year", "nunique"))
     cohort["three_days"] = cohort["watered"] & (cohort["pitid"].map(seasons["days"]).fillna(0) >= 3)
     cohort["two_seasons"] = cohort["watered"] & (cohort["pitid"].map(seasons["seasons"]).fillna(0) >= 2)
-    p0 = one_year.baseline_risks()["young"]
     young = cohort[cohort["age"].between(*one_year.YOUNG_AGES)]
-    rows = {
+    return {
         "x6_youngest_0_5": (cohort[cohort["age"].between(0, 5)], "watered", "any log 2020-2024 minus matched never watered, ages 0-5"),
         "x7_three_days": (young[young["watered"] == young["three_days"]], "three_days", "three or more log days in a season minus never watered"),
         "x8_two_seasons": (young[young["watered"] == young["two_seasons"]], "two_seasons", "logs in two or more seasons minus never watered"),
     }
+
+
+def survival_estimates(inventory: Path, reps: int) -> dict:
+    logs = one_year.load_raw_logs()
+    cohort = one_year.attach_outcomes(one_year.add_exposure(one_year.load_cohort(), logs), inventory)
+    p0 = one_year.baseline_risks()["young"]
     out = {}
-    for name, (frame, treat, estimand) in rows.items():
+    for name, (frame, treat, estimand) in survival_rows(cohort, logs).items():
         result = one_year.att(frame, treat, "removed", p0, bootstrap=reps)
         result["estimand"] = estimand + "; removal risk difference, percentage points"
         result["p_cluster_robust"] = result.pop("p_two_sided")

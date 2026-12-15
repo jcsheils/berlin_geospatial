@@ -21,8 +21,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 7119,
-      "sha256": "325679e552bfdf9f8d95f829cd30e7cbf056d859cb52ceaecc4669992d53de4d"
+      "bytes": 7516,
+      "sha256": "6ad729168a5da1ced3aefc5a2d771b9ed4f730e1da1ed4b156647a654390ef9f"
     },
     {
       "path": "analysis/build_equity_notebook.py",
@@ -211,8 +211,8 @@
     },
     {
       "path": "docs/analysis_plan.md",
-      "bytes": 12048,
-      "sha256": "35d31ab705019a4f11484abf9251635045f1e2c24a54063f465a2c23dc9ae3cb"
+      "bytes": 13993,
+      "sha256": "82feaa35990332734f9be7b7ab646be152e09bb4069a59ebde436e53d716641a"
     },
     {
       "path": "docs/proposal/Proposal_Refined_October_2026.pdf",
@@ -341,8 +341,8 @@
     },
     {
       "path": "examination/reproducibility.md",
-      "bytes": 11328,
-      "sha256": "ca227a503874315ac2ac23adecf75d3646fd59291709817765280f7a556f55cc"
+      "bytes": 12120,
+      "sha256": "230f4fc6123060d8fd36a3369a353a6d1fd100e915a6adf9e7d84393cef7b314"
     },
     {
       "path": "examination/results/Berlin_watering_monthly_exploration.xlsx",

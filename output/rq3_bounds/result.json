@@ -1,0 +1,1572 @@
+{
+ "stage": "exploratory; reading of recorded results plus four new tests (municipal care)",
+ "delta": {
+  "survival_pp_a_year": 0.5,
+  "crown_ndvi": 0.0018546225886985077
+ },
+ "tests": {
+  "A": "95% interval wholly on the side of benefit",
+  "B": "90% interval excludes a benefit of delta or more (one-sided 5%)"
+ },
+ "orientation": "positive = fewer removals or greener crowns with care or a working pump",
+ "unlogged_model": "observed contrast = true contrast x (1 - u), u = share of never-logged comparison trees with the same care unlogged",
+ "bootstrap": {
+  "reps": 2000,
+  "seed_survival": 42,
+  "seed_care_limit": 42,
+  "crown": "archived, 5,000 draws"
+ },
+ "survival": {
+  "one_year_primary": {
+   "label": "**Any log 2020–2024, ages 0–15 (one-year test)**",
+   "kind": "logged",
+   "source_sign_of_benefit": -1,
+   "treated": 2167,
+   "removals_treated": 22,
+   "estimate": -0.21,
+   "ci95": [
+    -0.86,
+    0.4
+   ],
+   "ci90": [
+    -0.76,
+    0.27
+   ],
+   "p_cluster_robust": 0.2041,
+   "reproduces_archived_ci95": true,
+   "reading": {
+    "benefit": 0.21,
+    "ci95": [
+     -0.4,
+     0.86
+    ],
+    "ci90": [
+     -0.27,
+     0.76
+    ],
+    "test_a_benefit": false,
+    "test_b_benefit_of_delta_ruled_out": false,
+    "harm_of_delta_ruled_out": true,
+    "largest_benefit_not_ruled_out": 0.76,
+    "reading": "Inconclusive"
+   },
+   "unlogged": {
+    "by_share": {
+     "0.1": {
+      "benefit": 0.23333333333333334,
+      "ci95": [
+       -0.4444444444444445,
+       0.9555555555555556
+      ],
+      "ci90": [
+       -0.30000000000000004,
+       0.8444444444444444
+      ],
+      "test_a_benefit": false,
+      "test_b_benefit_of_delta_ruled_out": false,
+      "harm_of_delta_ruled_out": true,
+      "largest_benefit_not_ruled_out": 0.8444444444444444,
+      "reading": "Inconclusive"
+     },
+     "0.25": {
+      "benefit": 0.27999999999999997,
+      "ci95": [
+       -0.5333333333333333,
+       1.1466666666666665
+      ],
+      "ci90": [
+       -0.36,
+       1.0133333333333332
+      ],
+      "test_a_benefit": false,
+      "test_b_benefit_of_delta_ruled_out": false,
+      "harm_of_delta_ruled_out": true,
+      "largest_benefit_not_ruled_out": 1.0133333333333332,
+      "reading": "Inconclusive"
+     },
+     "0.5": {
+      "benefit": 0.42,
+      "ci95": [
+       -0.8,
+       1.72
+      ],
+      "ci90": [
+       -0.54,
+       1.52
+      ],
+      "test_a_benefit": false,
+      "test_b_benefit_of_delta_ruled_out": false,
+      "harm_of_delta_ruled_out": false,
+      "largest_benefit_not_ruled_out": 1.52,
+      "reading": "Inconclusive"
+     }
+    },
+    "share_at_which_estimate_reaches_delta": 0.5800000000000001,
+    "test_b_holds_up_to_share": null
+   }
+  },
+  "one_year_s1_identifier_absent": {
+   "label": "S1. Any missing identifier counted as removed",
+   "kind": "logged",
+   "source_sign_of_benefit": -1,
+   "treated": 2167,
+   "removals_treated": 22,
+   "estimate": -0.22,
+   "ci95": [
+    -0.86,
+    0.4
+   ],
+   "ci90": [
+    -0.76,
+    0.27
+   ],
+   "p_cluster_robust": 0.1953,
+   "reproduces_archived_ci95": true,
+   "reading": {
+    "benefit": 0.22,
+    "ci95": [
+     -0.4,
+     0.86
+    ],
+    "ci90": [
+     -0.27,
+     0.76
+    ],
+    "test_a_benefit": false,
+    "test_b_benefit_of_delta_ruled_out": false,
+    "harm_of_delta_ruled_out": true,
+    "largest_benefit_not_ruled_out": 0.76,
+    "reading": "Inconclusive"
+   },
+   "unlogged": {
+    "by_share": {
+     "0.1": {
+      "benefit": 0.24444444444444446,
+      "ci95": [
+       -0.4444444444444445,
+       0.9555555555555556
+      ],
+      "ci90": [
+       -0.30000000000000004,
+       0.8444444444444444
+      ],
+      "test_a_benefit": false,
+      "test_b_benefit_of_delta_ruled_out": false,
+      "harm_of_delta_ruled_out": true,
+      "largest_benefit_not_ruled_out": 0.8444444444444444,
+      "reading": "Inconclusive"
+     },
+     "0.25": {
+      "benefit": 0.29333333333333333,
+      "ci95": [
+       -0.5333333333333333,
+       1.1466666666666665
+      ],
+      "ci90": [
+       -0.36,
+       1.0133333333333332
+      ],
+      "test_a_benefit": false,
+      "test_b_benefit_of_delta_ruled_out": false,
+      "harm_of_delta_ruled_out": true,
+      "largest_benefit_not_ruled_out": 1.0133333333333332,
+      "reading": "Inconclusive"
+     },
+     "0.5": {
+      "benefit": 0.44,
+      "ci95": [
+       -0.8,
+       1.72
+      ],
+      "ci90": [
+       -0.54,
+       1.52
+      ],
+      "test_a_benefit": false,
+      "test_b_benefit_of_delta_ruled_out": false,
+      "harm_of_delta_ruled_out": false,
+      "largest_benefit_not_ruled_out": 1.52,
+      "reading": "Inconclusive"
+     }
+    },
+    "share_at_which_estimate_reaches_delta": 0.56,
+    "test_b_holds_up_to_share": null
+   }
+  },
+  "one_year_s2_500_l": {
+   "label": "S2. 500 L or more in a season",
+   "kind": "logged",
+   "source_sign_of_benefit": -1,
+   "treated": 218,
+   "removals_treated": 1,
+   "estimate": -0.67,
+   "ci95": [
+    -1.67,
+    0.64
+   ],
+   "ci90": [
+    -1.49,
+    0.37
+   ],
+   "p_cluster_robust": 0.002,
+   "reproduces_archived_ci95": true,
+   "reading": {
+    "benefit": 0.67,
+    "ci95": [
+     -0.64,
+     1.67
+    ],
+    "ci90": [
+     -0.37,
+     1.49
+    ],
+    "test_a_benefit": false,
+    "test_b_benefit_of_delta_ruled_out": false,
+    "harm_of_delta_ruled_out": true,
+    "largest_benefit_not_ruled_out": 1.49,
+    "reading": "Inconclusive"
+   },
+   "unlogged": {
+    "by_share": {
+     "0.1": {
+      "benefit": 0.7444444444444446,
+      "ci95": [
+       -0.7111111111111111,
+       1.8555555555555556
+      ],
+      "ci90": [
+       -0.41111111111111115,
+       1.6555555555555557
+      ],
+      "test_a_benefit": false,
+      "test_b_benefit_of_delta_ruled_out": false,
+      "harm_of_delta_ruled_out": true,
+      "largest_benefit_not_ruled_out": 1.6555555555555557,
+      "reading": "Inconclusive"
+     },
+     "0.25": {
+      "benefit": 0.8933333333333333,
+      "ci95": [
+       -0.8533333333333333,
+       2.2266666666666666
+      ],
+      "ci90": [
+       -0.4933333333333333,
+       1.9866666666666666
+      ],
+      "test_a_benefit": false,
+      "test_b_benefit_of_delta_ruled_out": false,
+      "harm_of_delta_ruled_out": true,
+      "largest_benefit_not_ruled_out": 1.9866666666666666,
+      "reading": "Inconclusive"
+     },
+     "0.5": {
+      "benefit": 1.34,
+      "ci95": [
+       -1.28,
+       3.34
+      ],
+      "ci90": [
+       -0.74,
+       2.98
+      ],
+      "test_a_benefit": false,
+      "test_b_benefit_of_delta_ruled_out": false,
+      "harm_of_delta_ruled_out": false,
+      "largest_benefit_not_ruled_out": 2.98,
+      "reading": "Inconclusive"
+     }
+    },
+    "share_at_which_estimate_reaches_delta": 0.0,
+    "test_b_holds_up_to_share": null
+   }
+  },
+  "one_year_s3_older_16_40": {
+   "label": "S3. Check: older trees, 16–40",
+   "kind": "check",
+   "source_sign_of_benefit": -1,
+   "treated": 3863,
+   "removals_treated": 43,
+   "estimate": -0.3,
+   "ci95": [
+    -0.69,
+    0.12
+   ],
+   "ci90": [
+    -0.63,
+    0.06
+   ],
+   "p_cluster_robust": 0.0568,
+   "reproduces_archived_ci95": true,
+   "reading": {
+    "benefit": 0.3,
+    "ci95": [
+     -0.12,
+     0.69
+    ],
+    "ci90": [
+     -0.06,
+     0.63
+    ],
+    "test_a_benefit": false,
+    "test_b_benefit_of_delta_ruled_out": false,
+    "harm_of_delta_ruled_out": true,
+    "largest_benefit_not_ruled_out": 0.63,
+    "reading": "Inconclusive"
+   }
+  },
+  "one_year_s4_within_planning_area": {
+   "label": "S4. Matched within planning area",
+   "kind": "logged",
+   "source_sign_of_benefit": -1,
+   "treated": 1994,
+   "removals_treated": 21,
+   "estimate": -0.13,
+   "ci95": [
+    -0.86,
+    0.54
+   ],
+   "ci90": [
+    -0.72,
+    0.43
+   ],
+   "p_cluster_robust": 0.0,
+   "reproduces_archived_ci95": true,
+   "reading": {
+    "benefit": 0.13,
+    "ci95": [
+     -0.54,
+     0.86
+    ],
+    "ci90": [
+     -0.43,
+     0.72
+    ],
+    "test_a_benefit": false,
+    "test_b_benefit_of_delta_ruled_out": false,
+    "harm_of_delta_ruled_out": true,
+    "largest_benefit_not_ruled_out": 0.72,
+    "reading": "Inconclusive"
+   },
+   "unlogged": {
+    "by_share": {
+     "0.1": {
+      "benefit": 0.14444444444444446,
+      "ci95": [
+       -0.6000000000000001,
+       0.9555555555555556
+      ],
+      "ci90": [
+       -0.4777777777777778,
+       0.8
+      ],
+      "test_a_benefit": false,
+      "test_b_benefit_of_delta_ruled_out": false,
+      "harm_of_delta_ruled_out": true,
+      "largest_benefit_not_ruled_out": 0.8,
+      "reading": "Inconclusive"
+     },
+     "0.25": {
+      "benefit": 0.17333333333333334,
+      "ci95": [
+       -0.72,
+       1.1466666666666665
+      ],
+      "ci90": [
+       -0.5733333333333333,
+       0.96
+      ],
+      "test_a_benefit": false,
+      "test_b_benefit_of_delta_ruled_out": false,
+      "harm_of_delta_ruled_out": false,
+      "largest_benefit_not_ruled_out": 0.96,
+      "reading": "Inconclusive"
+     },
+     "0.5": {
+      "benefit": 0.26,
+      "ci95": [
+       -1.08,
+       1.72
+      ],
+      "ci90": [
+       -0.86,
+       1.44
+      ],
+      "test_a_benefit": false,
+      "test_b_benefit_of_delta_ruled_out": false,
+      "harm_of_delta_ruled_out": false,
+      "largest_benefit_not_ruled_out": 1.44,
+      "reading": "Inconclusive"
+     }
+    },
+    "share_at_which_estimate_reaches_delta": 0.74,
+    "test_b_holds_up_to_share": null
+   }
+  },
+  "x6_youngest_0_5": {
+   "label": "x6. Any log, ages 0–5",
+   "kind": "logged",
+   "source_sign_of_benefit": -1,
+   "treated": 349,
+   "removals_treated": 3,
+   "estimate": -0.21,
+   "ci95": [
+    -1.37,
+    0.9
+   ],
+   "ci90": [
+    -1.21,
+    0.72
+   ],
+   "p_cluster_robust": 0.5987,
+   "reproduces_archived_ci95": true,
+   "reading": {
+    "benefit": 0.21,
+    "ci95": [
+     -0.9,
+     1.37
+    ],
+    "ci90": [
+     -0.72,
+     1.21
+    ],
+    "test_a_benefit": false,
+    "test_b_benefit_of_delta_ruled_out": false,
+    "harm_of_delta_ruled_out": false,
+    "largest_benefit_not_ruled_out": 1.21,
+    "reading": "Inconclusive"
+   },
+   "unlogged": {
+    "by_share": {
+     "0.1": {
+      "benefit": 0.23333333333333334,
+      "ci95": [
+       -1.0,
+       1.5222222222222224
+      ],
+      "ci90": [
+       -0.8,
+       1.3444444444444446
+      ],
+      "test_a_benefit": false,
+      "test_b_benefit_of_delta_ruled_out": false,
+      "harm_of_delta_ruled_out": false,
+      "largest_benefit_not_ruled_out": 1.3444444444444446,
+      "reading": "Inconclusive"
+     },
+     "0.25": {
+      "benefit": 0.27999999999999997,
+      "ci95": [
+       -1.2,
+       1.8266666666666667
+      ],
+      "ci90": [
+       -0.96,
+       1.6133333333333333
+      ],
+      "test_a_benefit": false,
+      "test_b_benefit_of_delta_ruled_out": false,
+      "harm_of_delta_ruled_out": false,
+      "largest_benefit_not_ruled_out": 1.6133333333333333,
+      "reading": "Inconclusive"
+     },
+     "0.5": {
+      "benefit": 0.42,
+      "ci95": [
+       -1.8,
+       2.74
+      ],
+      "ci90": [
+       -1.44,
+       2.42
+      ],
+      "test_a_benefit": false,
+      "test_b_benefit_of_delta_ruled_out": false,
+      "harm_of_delta_ruled_out": false,
+      "largest_benefit_not_ruled_out": 2.42,
+      "reading": "Inconclusive"
+     }
+    },
+    "share_at_which_estimate_reaches_delta": 0.5800000000000001,
+    "test_b_holds_up_to_share": null
+   }
+  },
+  "x7_three_days": {
+   "label": "x7. Three or more log days in a season",
+   "kind": "logged",
+   "source_sign_of_benefit": -1,
+   "treated": 885,
+   "removals_treated": 8,
+   "estimate": -0.3,
+   "ci95": [
+    -1.14,
+    0.4
+   ],
+   "ci90": [
+    -1.0,
+    0.3
+   ],
+   "p_cluster_robust": 0.0989,
+   "reproduces_archived_ci95": true,
+   "reading": {
+    "benefit": 0.3,
+    "ci95": [
+     -0.4,
+     1.14
+    ],
+    "ci90": [
+     -0.3,
+     1.0
+    ],
+    "test_a_benefit": false,
+    "test_b_benefit_of_delta_ruled_out": false,
+    "harm_of_delta_ruled_out": true,
+    "largest_benefit_not_ruled_out": 1.0,
+    "reading": "Inconclusive"
+   },
+   "unlogged": {
+    "by_share": {
+     "0.1": {
+      "benefit": 0.3333333333333333,
+      "ci95": [
+       -0.4444444444444445,
+       1.2666666666666666
+      ],
+      "ci90": [
+       -0.3333333333333333,
+       1.1111111111111112
+      ],
+      "test_a_benefit": false,
+      "test_b_benefit_of_delta_ruled_out": false,
+      "harm_of_delta_ruled_out": true,
+      "largest_benefit_not_ruled_out": 1.1111111111111112,
+      "reading": "Inconclusive"
+     },
+     "0.25": {
+      "benefit": 0.39999999999999997,
+      "ci95": [
+       -0.5333333333333333,
+       1.5199999999999998
+      ],
+      "ci90": [
+       -0.39999999999999997,
+       1.3333333333333333
+      ],
+      "test_a_benefit": false,
+      "test_b_benefit_of_delta_ruled_out": false,
+      "harm_of_delta_ruled_out": true,
+      "largest_benefit_not_ruled_out": 1.3333333333333333,
+      "reading": "Inconclusive"
+     },
+     "0.5": {
+      "benefit": 0.6,
+      "ci95": [
+       -0.8,
+       2.28
+      ],
+      "ci90": [
+       -0.6,
+       2.0
+      ],
+      "test_a_benefit": false,
+      "test_b_benefit_of_delta_ruled_out": false,
+      "harm_of_delta_ruled_out": false,
+      "largest_benefit_not_ruled_out": 2.0,
+      "reading": "Inconclusive"
+     }
+    },
+    "share_at_which_estimate_reaches_delta": 0.4,
+    "test_b_holds_up_to_share": null
+   }
+  },
+  "x8_two_seasons": {
+   "label": "x8. Logs in two or more seasons",
+   "kind": "logged",
+   "source_sign_of_benefit": -1,
+   "treated": 583,
+   "removals_treated": 3,
+   "estimate": -0.5,
+   "ci95": [
+    -1.13,
+    0.33
+   ],
+   "ci90": [
+    -1.03,
+    0.19
+   ],
+   "p_cluster_robust": 0.0292,
+   "reproduces_archived_ci95": true,
+   "reading": {
+    "benefit": 0.5,
+    "ci95": [
+     -0.33,
+     1.13
+    ],
+    "ci90": [
+     -0.19,
+     1.03
+    ],
+    "test_a_benefit": false,
+    "test_b_benefit_of_delta_ruled_out": false,
+    "harm_of_delta_ruled_out": true,
+    "largest_benefit_not_ruled_out": 1.03,
+    "reading": "Inconclusive"
+   },
+   "unlogged": {
+    "by_share": {
+     "0.1": {
+      "benefit": 0.5555555555555556,
+      "ci95": [
+       -0.3666666666666667,
+       1.2555555555555555
+      ],
+      "ci90": [
+       -0.2111111111111111,
+       1.1444444444444446
+      ],
+      "test_a_benefit": false,
+      "test_b_benefit_of_delta_ruled_out": false,
+      "harm_of_delta_ruled_out": true,
+      "largest_benefit_not_ruled_out": 1.1444444444444446,
+      "reading": "Inconclusive"
+     },
+     "0.25": {
+      "benefit": 0.6666666666666666,
+      "ci95": [
+       -0.44,
+       1.5066666666666664
+      ],
+      "ci90": [
+       -0.2533333333333333,
+       1.3733333333333333
+      ],
+      "test_a_benefit": false,
+      "test_b_benefit_of_delta_ruled_out": false,
+      "harm_of_delta_ruled_out": true,
+      "largest_benefit_not_ruled_out": 1.3733333333333333,
+      "reading": "Inconclusive"
+     },
+     "0.5": {
+      "benefit": 1.0,
+      "ci95": [
+       -0.66,
+       2.26
+      ],
+      "ci90": [
+       -0.38,
+       2.06
+      ],
+      "test_a_benefit": false,
+      "test_b_benefit_of_delta_ruled_out": false,
+      "harm_of_delta_ruled_out": true,
+      "largest_benefit_not_ruled_out": 2.06,
+      "reading": "Inconclusive"
+     }
+    },
+    "share_at_which_estimate_reaches_delta": 0.0,
+    "test_b_holds_up_to_share": null
+   }
+  },
+  "pump_main_ages_0_15": {
+   "label": "**Working pump within 200 m, ages 0–15**",
+   "kind": "lever",
+   "source_sign_of_benefit": -1,
+   "treated": 10642,
+   "removals_treated": 106,
+   "estimate": -0.16,
+   "ci95": [
+    -0.61,
+    0.24
+   ],
+   "ci90": [
+    -0.53,
+    0.17
+   ],
+   "p_cluster_robust": 0.0,
+   "reproduces_archived_ci95": true,
+   "reading": {
+    "benefit": 0.16,
+    "ci95": [
+     -0.24,
+     0.61
+    ],
+    "ci90": [
+     -0.17,
+     0.53
+    ],
+    "test_a_benefit": false,
+    "test_b_benefit_of_delta_ruled_out": false,
+    "harm_of_delta_ruled_out": true,
+    "largest_benefit_not_ruled_out": 0.53,
+    "reading": "Inconclusive"
+   }
+  },
+  "pump_matched_on_genus_too": {
+   "label": "The same, also matched on genus group",
+   "kind": "lever",
+   "source_sign_of_benefit": -1,
+   "treated": 7665,
+   "removals_treated": 60,
+   "estimate": -0.4,
+   "ci95": [
+    -0.83,
+    0.01
+   ],
+   "ci90": [
+    -0.77,
+    -0.05
+   ],
+   "p_cluster_robust": 0.0,
+   "reproduces_archived_ci95": true,
+   "reading": {
+    "benefit": 0.4,
+    "ci95": [
+     -0.01,
+     0.83
+    ],
+    "ci90": [
+     0.05,
+     0.77
+    ],
+    "test_a_benefit": false,
+    "test_b_benefit_of_delta_ruled_out": false,
+    "harm_of_delta_ruled_out": true,
+    "largest_benefit_not_ruled_out": 0.77,
+    "reading": "Inconclusive"
+   }
+  },
+  "pump_past_municipal_watering": {
+   "label": "The same, only trees past municipal watering",
+   "kind": "lever",
+   "source_sign_of_benefit": -1,
+   "treated": 3836,
+   "removals_treated": 31,
+   "estimate": -0.44,
+   "ci95": [
+    -1.19,
+    0.24
+   ],
+   "ci90": [
+    -1.05,
+    0.14
+   ],
+   "p_cluster_robust": 0.0,
+   "reproduces_archived_ci95": true,
+   "reading": {
+    "benefit": 0.44,
+    "ci95": [
+     -0.24,
+     1.19
+    ],
+    "ci90": [
+     -0.14,
+     1.05
+    ],
+    "test_a_benefit": false,
+    "test_b_benefit_of_delta_ruled_out": false,
+    "harm_of_delta_ruled_out": true,
+    "largest_benefit_not_ruled_out": 1.05,
+    "reading": "Inconclusive"
+   }
+  },
+  "pump_older_trees_16_40": {
+   "label": "Check: the same, ages 16–40",
+   "kind": "check",
+   "source_sign_of_benefit": -1,
+   "treated": 33610,
+   "removals_treated": 481,
+   "estimate": 0.04,
+   "ci95": [
+    -0.27,
+    0.35
+   ],
+   "ci90": [
+    -0.22,
+    0.31
+   ],
+   "p_cluster_robust": 0.0,
+   "reproduces_archived_ci95": true,
+   "reading": {
+    "benefit": -0.04,
+    "ci95": [
+     -0.35,
+     0.27
+    ],
+    "ci90": [
+     -0.31,
+     0.22
+    ],
+    "test_a_benefit": false,
+    "test_b_benefit_of_delta_ruled_out": true,
+    "harm_of_delta_ruled_out": true,
+    "largest_benefit_not_ruled_out": 0.22,
+    "reading": "No benefit detected; a benefit of Δ or more is ruled out"
+   }
+  },
+  "pump_only_broken_against_working": {
+   "label": "Working pump against only a broken one, ages 0–15",
+   "kind": "lever",
+   "source_sign_of_benefit": 1,
+   "treated": 2310,
+   "removals_treated": 28,
+   "estimate": -0.06,
+   "ci95": [
+    -1.09,
+    0.75
+   ],
+   "ci90": [
+    -0.89,
+    0.65
+   ],
+   "p_cluster_robust": 0.0,
+   "reproduces_archived_ci95": true,
+   "reading": {
+    "benefit": -0.06,
+    "ci95": [
+     -1.09,
+     0.75
+    ],
+    "ci90": [
+     -0.89,
+     0.65
+    ],
+    "test_a_benefit": false,
+    "test_b_benefit_of_delta_ruled_out": false,
+    "harm_of_delta_ruled_out": false,
+    "largest_benefit_not_ruled_out": 0.65,
+    "reading": "Inconclusive"
+   }
+  },
+  "limit_main_9_10_to_11_12": {
+   "label": "**Care limit: ages 9–10 to 11–12**",
+   "kind": "lever",
+   "source_sign_of_benefit": 1,
+   "tree_seasons": 5208,
+   "estimate": 0.17,
+   "ci95": [
+    -2.05,
+    2.46
+   ],
+   "ci90": [
+    -1.76,
+    2.06
+   ],
+   "reproduces_archived_ci95": true,
+   "reading": {
+    "benefit": 0.17,
+    "ci95": [
+     -2.05,
+     2.46
+    ],
+    "ci90": [
+     -1.76,
+     2.06
+    ],
+    "test_a_benefit": false,
+    "test_b_benefit_of_delta_ruled_out": false,
+    "harm_of_delta_ruled_out": false,
+    "largest_benefit_not_ruled_out": 2.06,
+    "reading": "Inconclusive"
+   }
+  },
+  "limit_november_bands_8_10_to_11_13": {
+   "label": "Care limit: ages 8–10 to 11–13",
+   "kind": "lever",
+   "source_sign_of_benefit": 1,
+   "tree_seasons": 8801,
+   "estimate": -0.23,
+   "ci95": [
+    -2.04,
+    1.36
+   ],
+   "ci90": [
+    -1.76,
+    1.09
+   ],
+   "reproduces_archived_ci95": true,
+   "reading": {
+    "benefit": -0.23,
+    "ci95": [
+     -2.04,
+     1.36
+    ],
+    "ci90": [
+     -1.76,
+     1.09
+    ],
+    "test_a_benefit": false,
+    "test_b_benefit_of_delta_ruled_out": false,
+    "harm_of_delta_ruled_out": false,
+    "largest_benefit_not_ruled_out": 1.09,
+    "reading": "Inconclusive"
+   }
+  },
+  "limit_two_years_earlier_7_8_to_9_10": {
+   "label": "Check: care limit two years early, ages 7–8 to 9–10",
+   "kind": "check",
+   "source_sign_of_benefit": 1,
+   "tree_seasons": 4402,
+   "estimate": 0.49,
+   "ci95": [
+    -1.54,
+    2.54
+   ],
+   "ci90": [
+    -1.23,
+    2.24
+   ],
+   "reproduces_archived_ci95": true,
+   "reading": {
+    "benefit": 0.49,
+    "ci95": [
+     -1.54,
+     2.54
+    ],
+    "ci90": [
+     -1.23,
+     2.24
+    ],
+    "test_a_benefit": false,
+    "test_b_benefit_of_delta_ruled_out": false,
+    "harm_of_delta_ruled_out": false,
+    "largest_benefit_not_ruled_out": 2.24,
+    "reading": "Inconclusive"
+   }
+  }
+ },
+ "crown": {
+  "primary": {
+   "label": "**Trend over levels of care (primary)**",
+   "kind": "logged",
+   "treated": 1785,
+   "estimate": 0.005471922558442683,
+   "ci95": [
+    -0.0016422827198742575,
+    0.012331583948882853
+   ],
+   "ci90": [
+    -0.00048607502015341755,
+    0.011200803461712872
+   ],
+   "reading": {
+    "benefit": 0.005471922558442683,
+    "ci95": [
+     -0.0016422827198742575,
+     0.012331583948882853
+    ],
+    "ci90": [
+     -0.00048607502015341755,
+     0.011200803461712872
+    ],
+    "test_a_benefit": false,
+    "test_b_benefit_of_delta_ruled_out": false,
+    "harm_of_delta_ruled_out": true,
+    "largest_benefit_not_ruled_out": 0.011200803461712872,
+    "reading": "Inconclusive"
+   },
+   "unlogged": {
+    "by_share": {
+     "0.1": {
+      "benefit": 0.006079913953825204,
+      "ci95": [
+       -0.001824758577638064,
+       0.013701759943203171
+      ],
+      "ci90": [
+       -0.0005400833557260195,
+       0.012445337179680969
+      ],
+      "test_a_benefit": false,
+      "test_b_benefit_of_delta_ruled_out": false,
+      "harm_of_delta_ruled_out": true,
+      "largest_benefit_not_ruled_out": 0.012445337179680969,
+      "reading": "Inconclusive"
+     },
+     "0.25": {
+      "benefit": 0.007295896744590244,
+      "ci95": [
+       -0.0021897102931656767,
+       0.016442111931843802
+      ],
+      "ci90": [
+       -0.0006481000268712233,
+       0.014934404615617161
+      ],
+      "test_a_benefit": false,
+      "test_b_benefit_of_delta_ruled_out": false,
+      "harm_of_delta_ruled_out": true,
+      "largest_benefit_not_ruled_out": 0.014934404615617161,
+      "reading": "Inconclusive"
+     },
+     "0.5": {
+      "benefit": 0.010943845116885367,
+      "ci95": [
+       -0.003284565439748515,
+       0.024663167897765705
+      ],
+      "ci90": [
+       -0.0009721500403068351,
+       0.022401606923425743
+      ],
+      "test_a_benefit": false,
+      "test_b_benefit_of_delta_ruled_out": false,
+      "harm_of_delta_ruled_out": true,
+      "largest_benefit_not_ruled_out": 0.022401606923425743,
+      "reading": "Inconclusive"
+     }
+    },
+    "share_at_which_estimate_reaches_delta": 0.0,
+    "test_b_holds_up_to_share": null
+   }
+  },
+  "placebo_2015_2020": {
+   "label": "Check: change before the platform, 2015–2020",
+   "kind": "check",
+   "treated": 876,
+   "estimate": -0.0017857849226356475,
+   "ci95": [
+    -0.011477040611700328,
+    0.00809079369826223
+   ],
+   "ci90": [
+    -0.009815804158124358,
+    0.006677802309596587
+   ],
+   "reading": {
+    "benefit": -0.0017857849226356475,
+    "ci95": [
+     -0.011477040611700328,
+     0.00809079369826223
+    ],
+    "ci90": [
+     -0.009815804158124358,
+     0.006677802309596587
+    ],
+    "test_a_benefit": false,
+    "test_b_benefit_of_delta_ruled_out": false,
+    "harm_of_delta_ruled_out": false,
+    "largest_benefit_not_ruled_out": 0.006677802309596587,
+    "reading": "Inconclusive"
+   }
+  },
+  "older_16_40": {
+   "label": "Check: older trees, 16–40",
+   "kind": "check",
+   "treated": 2461,
+   "estimate": 0.0013739138695546146,
+   "ci95": [
+    -0.004458987227314992,
+    0.006632226157967957
+   ],
+   "ci90": [
+    -0.0034487087222589453,
+    0.005839330615466677
+   ],
+   "reading": {
+    "benefit": 0.0013739138695546146,
+    "ci95": [
+     -0.004458987227314992,
+     0.006632226157967957
+    ],
+    "ci90": [
+     -0.0034487087222589453,
+     0.005839330615466677
+    ],
+    "test_a_benefit": false,
+    "test_b_benefit_of_delta_ruled_out": false,
+    "harm_of_delta_ruled_out": false,
+    "largest_benefit_not_ruled_out": 0.005839330615466677,
+    "reading": "Inconclusive"
+   }
+  },
+  "s3_sustained": {
+   "label": "S3. Sustained care only",
+   "kind": "logged",
+   "treated": 152,
+   "estimate": 0.011806893089230368,
+   "ci95": [
+    -0.0004622740815174323,
+    0.022379211421110875
+   ],
+   "ci90": [
+    0.0018125267079537094,
+    0.020667652504471598
+   ],
+   "reading": {
+    "benefit": 0.011806893089230368,
+    "ci95": [
+     -0.0004622740815174323,
+     0.022379211421110875
+    ],
+    "ci90": [
+     0.0018125267079537094,
+     0.020667652504471598
+    ],
+    "test_a_benefit": false,
+    "test_b_benefit_of_delta_ruled_out": false,
+    "harm_of_delta_ruled_out": true,
+    "largest_benefit_not_ruled_out": 0.020667652504471598,
+    "reading": "Inconclusive"
+   },
+   "unlogged": {
+    "by_share": {
+     "0.1": {
+      "benefit": 0.013118770099144854,
+      "ci95": [
+       -0.0005136378683527025,
+       0.024865790467900974
+      ],
+      "ci90": [
+       0.0020139185643930106,
+       0.022964058338301778
+      ],
+      "test_a_benefit": false,
+      "test_b_benefit_of_delta_ruled_out": false,
+      "harm_of_delta_ruled_out": true,
+      "largest_benefit_not_ruled_out": 0.022964058338301778,
+      "reading": "Inconclusive"
+     },
+     "0.25": {
+      "benefit": 0.015742524118973825,
+      "ci95": [
+       -0.000616365442023243,
+       0.029838948561481164
+      ],
+      "ci90": [
+       0.0024167022772716125,
+       0.02755687000596213
+      ],
+      "test_a_benefit": false,
+      "test_b_benefit_of_delta_ruled_out": false,
+      "harm_of_delta_ruled_out": true,
+      "largest_benefit_not_ruled_out": 0.02755687000596213,
+      "reading": "Inconclusive"
+     },
+     "0.5": {
+      "benefit": 0.023613786178460737,
+      "ci95": [
+       -0.0009245481630348646,
+       0.04475842284222175
+      ],
+      "ci90": [
+       0.003625053415907419,
+       0.041335305008943196
+      ],
+      "test_a_benefit": false,
+      "test_b_benefit_of_delta_ruled_out": false,
+      "harm_of_delta_ruled_out": true,
+      "largest_benefit_not_ruled_out": 0.041335305008943196,
+      "reading": "Inconclusive"
+     }
+    },
+    "share_at_which_estimate_reaches_delta": 0.0,
+    "test_b_holds_up_to_share": null
+   }
+  },
+  "s4_any_log": {
+   "label": "S4. Any log",
+   "kind": "logged",
+   "treated": 1785,
+   "estimate": 0.0026384240117687872,
+   "ci95": [
+    -0.0012814929278116719,
+    0.006535843555633357
+   ],
+   "ci90": [
+    -0.0006518315368511885,
+    0.005876361467042314
+   ],
+   "reading": {
+    "benefit": 0.0026384240117687872,
+    "ci95": [
+     -0.0012814929278116719,
+     0.006535843555633357
+    ],
+    "ci90": [
+     -0.0006518315368511885,
+     0.005876361467042314
+    ],
+    "test_a_benefit": false,
+    "test_b_benefit_of_delta_ruled_out": false,
+    "harm_of_delta_ruled_out": true,
+    "largest_benefit_not_ruled_out": 0.005876361467042314,
+    "reading": "Inconclusive"
+   },
+   "unlogged": {
+    "by_share": {
+     "0.1": {
+      "benefit": 0.002931582235298653,
+      "ci95": [
+       -0.0014238810309018578,
+       0.007262048395148176
+      ],
+      "ci90": [
+       -0.0007242572631679873,
+       0.006529290518935905
+      ],
+      "test_a_benefit": false,
+      "test_b_benefit_of_delta_ruled_out": false,
+      "harm_of_delta_ruled_out": true,
+      "largest_benefit_not_ruled_out": 0.006529290518935905,
+      "reading": "Inconclusive"
+     },
+     "0.25": {
+      "benefit": 0.0035178986823583827,
+      "ci95": [
+       -0.001708657237082229,
+       0.00871445807417781
+      ],
+      "ci90": [
+       -0.0008691087158015846,
+       0.007835148622723085
+      ],
+      "test_a_benefit": false,
+      "test_b_benefit_of_delta_ruled_out": false,
+      "harm_of_delta_ruled_out": true,
+      "largest_benefit_not_ruled_out": 0.007835148622723085,
+      "reading": "Inconclusive"
+     },
+     "0.5": {
+      "benefit": 0.0052768480235375744,
+      "ci95": [
+       -0.0025629858556233437,
+       0.013071687111266715
+      ],
+      "ci90": [
+       -0.001303663073702377,
+       0.011752722934084628
+      ],
+      "test_a_benefit": false,
+      "test_b_benefit_of_delta_ruled_out": false,
+      "harm_of_delta_ruled_out": true,
+      "largest_benefit_not_ruled_out": 0.011752722934084628,
+      "reading": "Inconclusive"
+     }
+    },
+    "share_at_which_estimate_reaches_delta": 0.0,
+    "test_b_holds_up_to_share": null
+   }
+  },
+  "s5_500_l_or_more": {
+   "label": "S5. 500 L or more in a season",
+   "kind": "logged",
+   "treated": 148,
+   "estimate": 0.004069571160771003,
+   "ci95": [
+    -0.008878716829216206,
+    0.01568775247114773
+   ],
+   "ci90": [
+    -0.006188891103129264,
+    0.013966862347645857
+   ],
+   "reading": {
+    "benefit": 0.004069571160771003,
+    "ci95": [
+     -0.008878716829216206,
+     0.01568775247114773
+    ],
+    "ci90": [
+     -0.006188891103129264,
+     0.013966862347645857
+    ],
+    "test_a_benefit": false,
+    "test_b_benefit_of_delta_ruled_out": false,
+    "harm_of_delta_ruled_out": false,
+    "largest_benefit_not_ruled_out": 0.013966862347645857,
+    "reading": "Inconclusive"
+   },
+   "unlogged": {
+    "by_share": {
+     "0.1": {
+      "benefit": 0.004521745734190004,
+      "ci95": [
+       -0.00986524092135134,
+       0.017430836079053037
+      ],
+      "ci90": [
+       -0.006876545670143627,
+       0.01551873594182873
+      ],
+      "test_a_benefit": false,
+      "test_b_benefit_of_delta_ruled_out": false,
+      "harm_of_delta_ruled_out": false,
+      "largest_benefit_not_ruled_out": 0.01551873594182873,
+      "reading": "Inconclusive"
+     },
+     "0.25": {
+      "benefit": 0.005426094881028004,
+      "ci95": [
+       -0.011838289105621607,
+       0.02091700329486364
+      ],
+      "ci90": [
+       -0.008251854804172351,
+       0.018622483130194475
+      ],
+      "test_a_benefit": false,
+      "test_b_benefit_of_delta_ruled_out": false,
+      "harm_of_delta_ruled_out": false,
+      "largest_benefit_not_ruled_out": 0.018622483130194475,
+      "reading": "Inconclusive"
+     },
+     "0.5": {
+      "benefit": 0.008139142321542007,
+      "ci95": [
+       -0.017757433658432412,
+       0.03137550494229546
+      ],
+      "ci90": [
+       -0.012377782206258528,
+       0.027933724695291713
+      ],
+      "test_a_benefit": false,
+      "test_b_benefit_of_delta_ruled_out": false,
+      "harm_of_delta_ruled_out": false,
+      "largest_benefit_not_ruled_out": 0.027933724695291713,
+      "reading": "Inconclusive"
+     }
+    },
+    "share_at_which_estimate_reaches_delta": 0.0,
+    "test_b_holds_up_to_share": null
+   }
+  },
+  "s6_logs_in_dry_2022": {
+   "label": "S6. Logs in the dry 2022 season",
+   "kind": "logged",
+   "treated": 805,
+   "estimate": -6.063321616899077e-05,
+   "ci95": [
+    -0.004635726531985484,
+    0.004907423705977069
+   ],
+   "ci90": [
+    -0.0038762210336658934,
+    0.004071786347354117
+   ],
+   "reading": {
+    "benefit": -6.063321616899077e-05,
+    "ci95": [
+     -0.004635726531985484,
+     0.004907423705977069
+    ],
+    "ci90": [
+     -0.0038762210336658934,
+     0.004071786347354117
+    ],
+    "test_a_benefit": false,
+    "test_b_benefit_of_delta_ruled_out": false,
+    "harm_of_delta_ruled_out": false,
+    "largest_benefit_not_ruled_out": 0.004071786347354117,
+    "reading": "Inconclusive"
+   },
+   "unlogged": {
+    "by_share": {
+     "0.1": {
+      "benefit": -6.737024018776753e-05,
+      "ci95": [
+       -0.005150807257761649,
+       0.005452693006641187
+      ],
+      "ci90": [
+       -0.00430691225962877,
+       0.004524207052615686
+      ],
+      "test_a_benefit": false,
+      "test_b_benefit_of_delta_ruled_out": false,
+      "harm_of_delta_ruled_out": false,
+      "largest_benefit_not_ruled_out": 0.004524207052615686,
+      "reading": "Inconclusive"
+     },
+     "0.25": {
+      "benefit": -8.084428822532102e-05,
+      "ci95": [
+       -0.0061809687093139784,
+       0.006543231607969425
+      ],
+      "ci90": [
+       -0.005168294711554524,
+       0.005429048463138822
+      ],
+      "test_a_benefit": false,
+      "test_b_benefit_of_delta_ruled_out": false,
+      "harm_of_delta_ruled_out": false,
+      "largest_benefit_not_ruled_out": 0.005429048463138822,
+      "reading": "Inconclusive"
+     },
+     "0.5": {
+      "benefit": -0.00012126643233798154,
+      "ci95": [
+       -0.009271453063970968,
+       0.009814847411954137
+      ],
+      "ci90": [
+       -0.007752442067331787,
+       0.008143572694708234
+      ],
+      "test_a_benefit": false,
+      "test_b_benefit_of_delta_ruled_out": false,
+      "harm_of_delta_ruled_out": false,
+      "largest_benefit_not_ruled_out": 0.008143572694708234,
+      "reading": "Inconclusive"
+     }
+    },
+    "share_at_which_estimate_reaches_delta": null,
+    "test_b_holds_up_to_share": null
+   }
+  }
+ },
+ "municipal_care": {
+  "survival_past_care": {
+   "label": "One-year test, trees past municipal watering in 2025",
+   "measure": "removal risk, points",
+   "treated": 1066,
+   "removals_treated": 14,
+   "estimate": 0.14,
+   "ci95": [
+    -0.81,
+    1.0
+   ],
+   "ci90": [
+    -0.68,
+    0.82
+   ],
+   "p_cluster_robust": 0.59,
+   "reading": {
+    "benefit": -0.14,
+    "ci95": [
+     -1.0,
+     0.81
+    ],
+    "ci90": [
+     -0.82,
+     0.68
+    ],
+    "test_a_benefit": false,
+    "test_b_benefit_of_delta_ruled_out": false,
+    "harm_of_delta_ruled_out": false,
+    "largest_benefit_not_ruled_out": 0.68,
+    "reading": "Inconclusive"
+   },
+   "p_holm": 1.0
+  },
+  "survival_under_care": {
+   "label": "One-year test, trees still under it in 2025",
+   "measure": "removal risk, points",
+   "treated": 1059,
+   "removals_treated": 8,
+   "estimate": -0.52,
+   "ci95": [
+    -1.24,
+    0.29
+   ],
+   "ci90": [
+    -1.12,
+    0.18
+   ],
+   "p_cluster_robust": 0.0119,
+   "reading": {
+    "benefit": 0.52,
+    "ci95": [
+     -0.29,
+     1.24
+    ],
+    "ci90": [
+     -0.18,
+     1.12
+    ],
+    "test_a_benefit": false,
+    "test_b_benefit_of_delta_ruled_out": false,
+    "harm_of_delta_ruled_out": true,
+    "largest_benefit_not_ruled_out": 1.12,
+    "reading": "Inconclusive"
+   },
+   "p_holm": 0.0476
+  },
+  "crown_past_care": {
+   "label": "Crown trend, trees past municipal watering in every season 2020–2025",
+   "measure": "NDVI",
+   "treated": 569,
+   "by_level": {
+    "never": 18214,
+    "occasional": 322,
+    "repeated": 193,
+    "sustained": 54
+   },
+   "estimate": 0.003088426324868675,
+   "ci95": [
+    -0.007638155339716479,
+    0.01347641711872668
+   ],
+   "ci90": [
+    -0.005678927557068158,
+    0.011790971666822447
+   ],
+   "p_cluster_robust": 0.55806050576795,
+   "reading": {
+    "benefit": 0.003088426324868675,
+    "ci95": [
+     -0.007638155339716479,
+     0.01347641711872668
+    ],
+    "ci90": [
+     -0.005678927557068158,
+     0.011790971666822447
+    ],
+    "test_a_benefit": false,
+    "test_b_benefit_of_delta_ruled_out": false,
+    "harm_of_delta_ruled_out": false,
+    "largest_benefit_not_ruled_out": 0.011790971666822447,
+    "reading": "Inconclusive"
+   },
+   "p_holm": 1.0
+  },
+  "crown_under_care": {
+   "label": "Crown trend, the other trees of the same districts",
+   "measure": "NDVI",
+   "treated": 1183,
+   "by_level": {
+    "never": 21266,
+    "occasional": 621,
+    "repeated": 464,
+    "sustained": 98
+   },
+   "estimate": 0.006221082490681365,
+   "ci95": [
+    -0.002750203463538021,
+    0.014983501037443111
+   ],
+   "ci90": [
+    -0.0012845101660157673,
+    0.013579856985579335
+   ],
+   "p_cluster_robust": 0.17027765428918162,
+   "reading": {
+    "benefit": 0.006221082490681365,
+    "ci95": [
+     -0.002750203463538021,
+     0.014983501037443111
+    ],
+    "ci90": [
+     -0.0012845101660157673,
+     0.013579856985579335
+    ],
+    "test_a_benefit": false,
+    "test_b_benefit_of_delta_ruled_out": false,
+    "harm_of_delta_ruled_out": true,
+    "largest_benefit_not_ruled_out": 0.013579856985579335,
+    "reading": "Inconclusive"
+   },
+   "p_holm": 0.5108329628675449
+  }
+ },
+ "inputs_sha256": {
+  "output/rq3_one_year_survival/corrected.json": "b63c85c8b1f2a91304620fd9a35ad1323c2e47bde1e9c44fab87793e8aa022e8",
+  "output/rq3_levers/result.json": "1295cf0d33114ec84a220dbd0117aca86bcefb868169ca762445ee65867d33ea",
+  "output/rq3_exploratory/results.json": "cf00023762b29820b250f4f82d54866ed9533cad52388003e37b6fe9d8b343cc",
+  "output/rq3_crown_health/outcome.json": "491629ec38892083ed4e991d8178def5931758f1438250d7251e840e088e75c5",
+  "data/giessdenkiez_bewässerungsdaten (1).csv": "ba529100146dea90ee33700780da54ca296f9f23ab7b328f6f1a53fc4c136030",
+  "data/raw/tree_inventory/trees_2025_gbif.csv.gz": "d4c739f84c393584e4dccfb2168ca20346adb42fd3c0668c768c315c26bb86ad",
+  "inventory": "68419dfc94880474c0a47139526f4bd8073d8ed7f2afa8bd35c4098743a241c0"
+ }
+}

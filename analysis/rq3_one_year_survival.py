@@ -103,8 +103,9 @@ def load_raw_logs(path: Path = RAW_LOGS) -> pd.DataFrame:
     return logs[keep.fillna(False)]
 
 
-def cluster_bootstrap(data: pd.DataFrame, treat: str, y: np.ndarray, strata: list[str], reps: int, seed: int) -> list[float]:
-    """95% percentile interval for the risk difference, resampling planning areas with replacement."""
+def cluster_bootstrap(data: pd.DataFrame, treat: str, y: np.ndarray, strata: list[str], reps: int, seed: int,
+                      quantiles: tuple[float, ...] = (0.025, 0.975)) -> list[float]:
+    """Percentile interval (95% by default) for the risk difference, resampling planning areas with replacement."""
     cell = pd.DataFrame({"area": data["plr_id"].to_numpy(), "stratum": data.groupby(strata).ngroup().to_numpy(),
                          "treated": data[treat].to_numpy(), "y": y})
     areas = pd.Index(cell["area"].unique())
@@ -122,7 +123,16 @@ def cluster_bootstrap(data: pd.DataFrame, treat: str, y: np.ndarray, strata: lis
     treated = np.where(both, n1, 0).sum(axis=1)
     control_risk = np.where(both, n1 * e0 / np.where(n0 > 0, n0, 1), 0).sum(axis=1) / treated
     difference = np.where(both, e1, 0).sum(axis=1) / treated - control_risk
-    return [round(100 * float(q), 2) for q in np.quantile(difference, [0.025, 0.975])]
+    return [round(100 * float(q), 2) for q in np.quantile(difference, list(quantiles))]
+
+
+def matched(frame: pd.DataFrame, treat: str, strata: list[str] = STRATUM) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Trees in strata that hold both a treated tree and a control, with the stratum counts."""
+    data = frame.dropna(subset=["plr_id"]).copy()
+    counts = data.groupby(strata)[treat].agg(n1="sum", n="size")
+    counts["n0"] = counts["n"] - counts["n1"]
+    kept = counts[(counts["n1"] > 0) & (counts["n0"] > 0)]
+    return data.join(kept[["n1", "n0"]], on=strata, how="inner"), kept
 
 
 def att(frame: pd.DataFrame, treat: str, outcome: str | None = None, p0: float | None = None,
@@ -135,11 +145,7 @@ def att(frame: pd.DataFrame, treat: str, outcome: str | None = None, p0: float |
     planning area so trees in one area may be correlated. With no outcome, only sample
     sizes and the minimum detectable difference at baseline risk `p0` are returned.
     """
-    data = frame.dropna(subset=["plr_id"]).copy()
-    counts = data.groupby(strata)[treat].agg(n1="sum", n="size")
-    counts["n0"] = counts["n"] - counts["n1"]
-    kept = counts[(counts["n1"] > 0) & (counts["n0"] > 0)]
-    data = data.join(kept[["n1", "n0"]], on=strata, how="inner")
+    data, kept = matched(frame, treat, strata)
     treated = data[treat].to_numpy()
     n1_total = int(treated.sum())
     weight = np.where(treated, 1 / n1_total, data["n1"] / n1_total / data["n0"])
