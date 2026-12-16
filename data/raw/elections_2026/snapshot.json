@@ -1,0 +1,95 @@
+{
+  "retrieved_at_utc": "2026-12-16T10:20:19Z",
+  "script": "tools/fetch_elections_2026.py",
+  "results": {
+    "file": "DL_BE_AGHBVV2026.xlsx",
+    "url": "https://www.wahlen-berlin.de/wahlen/BE2026/AFSPRAES/agh/DL/DL_BE_AGHBVV2026.xlsx",
+    "page": "https://www.wahlen-berlin.de/wahlen/BE2026/AFSPRAES/agh/downloads.html",
+    "description": "Endgültiges Ergebnis nach Wahlbezirken (AGH-Wahl und BVV-Wahlen), amtliches Endergebnis 12.10.2026",
+    "provider": "Landeswahlleiterin Berlin / Amt für Statistik Berlin-Brandenburg",
+    "catalogue": "https://daten.berlin.de/datensaetze/wahlen-in-berlin-2026-abgeordnetenhaus-und-bezirksverordnetenversammlungen-endgultiges-ergebnis",
+    "licence": "CC BY (as registered for the same results in the Berlin open data register)",
+    "bytes": 2507052,
+    "sha256": "9f1ee12ff445b328c884b52c70ef31b8c38a9ece7f4400a3f2588d9d82d11560"
+  },
+  "layers": {
+    "agh2026_uwb": {
+      "file": "agh2026_uwb.geojson.gz",
+      "request": "https://gdi.berlin.de/services/wfs/wahlgebiete_agh2026?service=WFS&version=2.0.0&request=GetFeature&typeNames=wahlgebiete_agh2026%3Aagh2026_uwb&outputFormat=application%2Fjson&srsName=EPSG%3A25833",
+      "content": "Urnenwahlbezirke (polling precincts), each with its Briefwahlbezirk",
+      "catalogue": "https://daten.berlin.de/datensaetze/wahlgebiete-fur-die-wahl-zum-20-abgeordnetenhaus-von-berlin-2026-wfs-bc61142d",
+      "licence": "CC BY 3.0 DE",
+      "attribution": "Amt für Statistik Berlin-Brandenburg / Wahlgebiete für die Wahl zum 20. Abgeordnetenhaus von Berlin 2026",
+      "features": 2543,
+      "service_timestamp": "2026-12-16T10:20:21.278Z",
+      "crs": "urn:ogc:def:crs:EPSG::25833",
+      "properties": [
+        "awk",
+        "bez",
+        "bwb",
+        "bwk",
+        "id",
+        "uwb",
+        "uwb_kurz"
+      ],
+      "content_type": "application/json;charset=UTF-8",
+      "response_bytes": 4424253,
+      "response_sha256": "00bdf55acc92f6ec8cc4b18c15f0c5889be79ccb90a7ec934b80ff75e4b4082e",
+      "file_bytes": 1268583,
+      "file_sha256": "452025fae4cab192c3d02417d3496ac25deab9706d925d8b13ef2ae60bde830a",
+      "compression": "gzip level 6, no embedded filename, mtime 0"
+    },
+    "agh2026_bwb": {
+      "file": "agh2026_bwb.geojson.gz",
+      "request": "https://gdi.berlin.de/services/wfs/wahlgebiete_agh2026?service=WFS&version=2.0.0&request=GetFeature&typeNames=wahlgebiete_agh2026%3Aagh2026_bwb&outputFormat=application%2Fjson&srsName=EPSG%3A25833",
+      "content": "Briefwahlbezirke (postal districts)",
+      "catalogue": "https://daten.berlin.de/datensaetze/wahlgebiete-fur-die-wahl-zum-20-abgeordnetenhaus-von-berlin-2026-wfs-bc61142d",
+      "licence": "CC BY 3.0 DE",
+      "attribution": "Amt für Statistik Berlin-Brandenburg / Wahlgebiete für die Wahl zum 20. Abgeordnetenhaus von Berlin 2026",
+      "features": 1572,
+      "service_timestamp": "2026-12-16T10:20:23.364Z",
+      "crs": "urn:ogc:def:crs:EPSG::25833",
+      "properties": [
+        "awk",
+        "bez",
+        "bwb",
+        "bwb_kurz",
+        "bwk",
+        "id"
+      ],
+      "content_type": "application/json;charset=UTF-8",
+      "response_bytes": 3604959,
+      "response_sha256": "f5b99c1d5a1e4cbba71bfdf4dc16f12e6892cf2d726fe93eaba5f4043d58a9b7",
+      "file_bytes": 1147163,
+      "file_sha256": "ab2e3593fae3e08cd11f39c0f0cff4b82b42f905f3293ead64288ebf5aef7060",
+      "compression": "gzip level 6, no embedded filename, mtime 0"
+    },
+    "rbs_bloecke": {
+      "file": "rbs_bloecke.geojson.gz",
+      "request": "https://gdi.berlin.de/services/wfs/bloecke?service=WFS&version=2.0.0&request=GetFeature&typeNames=bloecke%3Arbs_bloecke&outputFormat=application%2Fjson&srsName=EPSG%3A25833",
+      "content": "Statistical blocks of the Regionales Bezugssystem with planning-area code (plr) and resident class (ewk)",
+      "catalogue": "https://daten.berlin.de/datensaetze/statistische-blocke-des-rbs-wfs-ccfcd96d",
+      "licence": "CC BY 3.0 DE",
+      "attribution": "Amt für Statistik Berlin-Brandenburg 2023",
+      "features": 15973,
+      "service_timestamp": "2026-12-16T10:20:25.586Z",
+      "crs": "urn:ogc:def:crs:EPSG::25833",
+      "properties": [
+        "area",
+        "bez",
+        "bezname",
+        "blknr",
+        "blktypname",
+        "datum",
+        "ewk",
+        "plr"
+      ],
+      "content_type": "application/json;charset=UTF-8",
+      "response_bytes": 18850223,
+      "response_sha256": "3d8d3ad69eb13a3aae3b85faf033003e4d2ef79ffe996bb9ea34a67d08ab1a48",
+      "file_bytes": 4391711,
+      "file_sha256": "0fc1a67d70cea2e358a5f7ce3466bae884c133ac3ff5ca67339c1fc15f9e40c1",
+      "compression": "gzip level 6, no embedded filename, mtime 0"
+    }
+  }
+}

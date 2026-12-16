@@ -25,7 +25,7 @@ class CommandLineTests(unittest.TestCase):
         self.assertIn("01_cooling_loss", text)
         self.assertIn("preliminary-only", text)
         self.assertIn("blocked-planned", text)
-        self.assertIn("9 core planned", text)
+        self.assertIn("8 core planned", text)
         self.assertIn("0 deferred extensions", text)
 
     def test_validate_current_repository(self):

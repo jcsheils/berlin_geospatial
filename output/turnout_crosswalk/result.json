@@ -1,0 +1,252 @@
+{
+ "stage": "descriptive input for RQ2; no watering read",
+ "election": "Berlin state election (Abgeordnetenhaus), 20 September 2026, final result of 12 October 2026, second-vote sheet",
+ "settings": {
+  "sliver": 0.001,
+  "small_eligible": 300,
+  "whole_share": 0.99,
+  "postal_key": "A2 (postal ballots issued)",
+  "weight": "inhabited block area x residents per inhabited m2 of the planning area (MSS 2025, 31 Dec 2024)",
+  "class_counts": {
+   "1-9 Einwohner": 5,
+   "10-99 Einwohner": 55,
+   "100-999 Einwohner": 550,
+   "mehr als 1.000 Einwohner": 1500
+  },
+  "variants": {
+   "area": "Inhabited area only, no residents",
+   "class": "Resident classes of the blocks (5, 55, 550, 1,500)",
+   "whole": "Each precinct wholly to its main planning area",
+   "postal_by_eligible": "Postal votes shared by eligible voters, not postal ballots"
+  }
+ },
+ "totals": {
+  "eligible": 2487318,
+  "in_person": 1096931,
+  "postal": 749413,
+  "voters": 1846344,
+  "turnout": 0.7423,
+  "allocated_eligible": 2487318.0,
+  "allocated_voters": 1846344.0
+ },
+ "postal": {
+  "districts": 1572,
+  "precincts_per_district": {
+   "min": 1.0,
+   "p10": 1.0,
+   "p25": 1.0,
+   "median": 2.0,
+   "p75": 2.0,
+   "p90": 2.0,
+   "max": 4.0
+  },
+  "districts_without_postal_ballots": 0,
+  "share_of_voters": 0.4059
+ },
+ "precincts": {
+  "count": 2542,
+  "eligible": {
+   "min": 85.0,
+   "p10": 817.0,
+   "p25": 893.0,
+   "median": 987.0,
+   "p75": 1069.0,
+   "p90": 1130.0,
+   "max": 1526.0
+  },
+  "turnout": {
+   "min": 0.4468,
+   "p10": 0.6208,
+   "p25": 0.6849,
+   "median": 0.7547,
+   "p75": 0.8105,
+   "p90": 0.8414,
+   "max": 0.9126
+  },
+  "turnout_above_one": 0
+ },
+ "nesting": {
+  "inhabited_blocks": 12766,
+  "pieces": 15683,
+  "inhabited_area_covered": 0.99999,
+  "links": 3386,
+  "sliver_links_dropped": 682,
+  "eligible_moved_by_dropping": 77.6,
+  "precincts_without_residents_weight": 0,
+  "planning_areas_per_precinct": {
+   "1": 1848,
+   "2": 611,
+   "3": 73,
+   "4": 10
+  },
+  "precincts_in_one_area": 0.727,
+  "eligible_in_such_precincts": 0.7209,
+  "area_share_from_whole_precincts": {
+   "min": 0.0,
+   "p10": 0.329,
+   "p25": 0.545,
+   "median": 0.733,
+   "p75": 0.874,
+   "p90": 0.968,
+   "max": 1.0
+  }
+ },
+ "areas": {
+  "total": 542,
+  "with_voters": 540,
+  "small": 6,
+  "small_names": [
+   "Blankenburger Süden (03300515)",
+   "Pankower Tor (03400831)",
+   "Güterbahnhof Grunewald (04400725)",
+   "Gartenfeld (05300838)",
+   "Landweg (06200418)",
+   "Schumacher-Quartier (12200411)"
+  ],
+  "read": 536,
+  "turnout": {
+   "min": 0.4942,
+   "p10": 0.6344,
+   "p25": 0.6863,
+   "median": 0.7507,
+   "p75": 0.7966,
+   "p90": 0.8292,
+   "max": 0.8638
+  },
+  "postal_share": {
+   "min": 0.2149,
+   "p10": 0.3205,
+   "p25": 0.3655,
+   "median": 0.408,
+   "p75": 0.4437,
+   "p90": 0.4655,
+   "max": 0.5135
+  },
+  "eligible_per_resident": {
+   "min": 0.162,
+   "p10": 0.51,
+   "p25": 0.577,
+   "median": 0.649,
+   "p75": 0.711,
+   "p90": 0.769,
+   "max": 1.017
+  },
+  "eligible_per_resident_above_one": 2,
+  "residents_vs_eligible_rank_correlation": 0.9389,
+  "lowest": [
+   {
+    "plr_id": "10100205",
+    "name": "Gewerbegebiet Bitterfelder Straße",
+    "turnout": 0.4942,
+    "eligible": 625
+   },
+   {
+    "plr_id": "08100520",
+    "name": "Weiße Siedlung",
+    "turnout": 0.5344,
+    "eligible": 2468
+   },
+   {
+    "plr_id": "12601133",
+    "name": "Treuenbrietzener Straße",
+    "turnout": 0.5361,
+    "eligible": 5847
+   }
+  ],
+  "highest": [
+   {
+    "plr_id": "03601453",
+    "name": "Alter Schlachthof",
+    "turnout": 0.8638,
+    "eligible": 2012
+   },
+   {
+    "plr_id": "07300515",
+    "name": "Taunusstraße",
+    "turnout": 0.8609,
+    "eligible": 5254
+   },
+   {
+    "plr_id": "06400838",
+    "name": "Krumme Lanke",
+    "turnout": 0.859,
+    "eligible": 6004
+   }
+  ]
+ },
+ "status": [
+  {
+   "status": "high",
+   "areas": 86,
+   "eligible": 363447,
+   "turnout": 0.8247,
+   "median_area_turnout": 0.8207
+  },
+  {
+   "status": "medium",
+   "areas": 356,
+   "eligible": 1715863,
+   "turnout": 0.7513,
+   "median_area_turnout": 0.7537
+  },
+  {
+   "status": "low",
+   "areas": 43,
+   "eligible": 195371,
+   "turnout": 0.6458,
+   "median_area_turnout": 0.6459
+  },
+  {
+   "status": "very low",
+   "areas": 50,
+   "eligible": 211649,
+   "turnout": 0.6183,
+   "median_area_turnout": 0.6233
+  }
+ ],
+ "variants": {
+  "area": {
+   "mean_abs_pp": 0.238,
+   "p90_abs_pp": 0.604,
+   "max_abs_pp": 4.18,
+   "max_area": "Herzbergstraße",
+   "max_area_code": "11300721",
+   "areas_over_1pp": 30,
+   "rank_correlation": 0.9977
+  },
+  "class": {
+   "mean_abs_pp": 0.283,
+   "p90_abs_pp": 0.701,
+   "max_abs_pp": 3.35,
+   "max_area": "Nonnendammallee",
+   "max_area_code": "05300840",
+   "areas_over_1pp": 31,
+   "rank_correlation": 0.9973
+  },
+  "whole": {
+   "mean_abs_pp": 0.471,
+   "p90_abs_pp": 1.077,
+   "max_abs_pp": 8.34,
+   "max_area": "Britzer Garten",
+   "max_area_code": "08200729",
+   "areas_over_1pp": 66,
+   "rank_correlation": 0.9936
+  },
+  "postal_by_eligible": {
+   "mean_abs_pp": 0.547,
+   "p90_abs_pp": 1.333,
+   "max_abs_pp": 6.73,
+   "max_area": "Graetschelsteig",
+   "max_area_code": "05200633",
+   "areas_over_1pp": 90,
+   "rank_correlation": 0.9904
+  }
+ },
+ "inputs_sha256": {
+  "data/raw/elections_2026/DL_BE_AGHBVV2026.xlsx": "9f1ee12ff445b328c884b52c70ef31b8c38a9ece7f4400a3f2588d9d82d11560",
+  "data/raw/elections_2026/agh2026_uwb.geojson.gz": "452025fae4cab192c3d02417d3496ac25deab9706d925d8b13ef2ae60bde830a",
+  "data/raw/elections_2026/rbs_bloecke.geojson.gz": "0fc1a67d70cea2e358a5f7ce3466bae884c133ac3ff5ca67339c1fc15f9e40c1",
+  "data/spatial/lor_planungsraeume_2021.gpkg": "062a580dc6f9cf12f741a1cde21c116133bc0bd6f237f884f17d2753daf95624",
+  "data/spatial/lor_equity_environment_2024.gpkg": "228649d7aad486bd943f5a1d002a9ecee71aa39fcd97f7b75d7335b82d96e35c"
+ }
+}

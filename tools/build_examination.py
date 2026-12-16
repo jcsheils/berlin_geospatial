@@ -231,6 +231,7 @@ def provenance(path):
         return 'provisional-source-metadata-unresolved', 'data/README.md'
     if 'tree_inventory' in s or s=='data/Berlin_trees.gpkg':return 'frozen-source-acquisition-history-incomplete','data/raw/tree_inventory/README.md'
     if s.startswith('data/raw/dwd/') or 'dwd_00433' in s:return 'DWD-CC-BY-4.0','data/raw/dwd/README.md'
+    if s.startswith('data/raw/elections_2026/'):return 'AfS-CC-BY-3.0-DE-and-CC-BY','data/raw/elections_2026/README.md'
     if s.startswith('data/spatial/'):return 'source-specific-licence','data/spatial/README.md'
     if s.startswith('data/giessdenkiez'):return 'CC0-as-recorded-in-project-manifest','config/datasets.toml'
     return 'derived-see-input-attribution','data/README.md'

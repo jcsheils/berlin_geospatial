@@ -439,12 +439,37 @@ availability = "planned"
 required = false
 grain = "analysis_grid_cell_or_tree"
 
+[datasets.election_results_2026]
+label = "Berlin state election 2026: precinct results, precinct and postal-district polygons, statistical blocks"
+path = "data/raw/elections_2026/snapshot.json"
+format = "json"
+availability = "current"
+required = false
+grain = "precinct_or_block"
+source = "wahlen-berlin.de DL_BE_AGHBVV2026.xlsx (final result 12 October 2026); gdi.berlin.de WFS wahlgebiete_agh2026 and bloecke; retrieved 2026-12-16"
+license = "CC BY 3.0 DE (geometries); CC BY (results)"
+known_warning = "Polling-precinct rows count only in-person voters; postal votes sit in the postal-district rows and must be shared out below that level. Precinct boundaries cut about 7% of inhabited blocks, and the block layer is the current geography with resident classes, not counts. snapshot.json holds the checksums."
+
 [datasets.turnout_crosswalk]
-label = "Election turnout crosswalk to 2021 LOR planning areas"
-format = "planned"
-availability = "planned"
+label = "2026 state-election turnout by 2021 LOR planning area"
+path = "data/processed/turnout_2026/planning_areas.csv"
+format = "csv"
+delimiter = ","
+availability = "current"
 required = false
 grain = "planungsraum_election"
+expected_rows = 542
+required_columns = [
+  "plr_id",
+  "plr_name",
+  "eligible",
+  "voters",
+  "turnout",
+  "small",
+]
+source = "analysis/turnout_crosswalk.py from data/raw/elections_2026, LOR 2021 and MSS 2025 residents"
+license = "CC BY 3.0 DE (Amt für Statistik Berlin-Brandenburg)"
+known_warning = "Allocated counts: postal votes are shared out by postal ballots and precincts are split by residents over inhabited blocks. Six areas have fewer than 300 eligible voters and no usable turnout. Eligible voters are German citizens only."
 
 [datasets.heat_warning_calendar]
 label = "Daily heat warnings, school holidays and public holidays"

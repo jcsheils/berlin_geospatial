@@ -21,8 +21,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 7516,
-      "sha256": "6ad729168a5da1ced3aefc5a2d771b9ed4f730e1da1ed4b156647a654390ef9f"
+      "bytes": 7580,
+      "sha256": "2e224a38a96c6b5f98d423b0ade313e25a1c5832478a2051f80d86639ac81dc0"
     },
     {
       "path": "analysis/build_equity_notebook.py",
@@ -56,8 +56,8 @@
     },
     {
       "path": "config/datasets.toml",
-      "bytes": 16672,
-      "sha256": "9217055e6ef47c3475958189b9064fdf6035382abf3081ae03cee21e08f30a3f"
+      "bytes": 18094,
+      "sha256": "12fb53c6ae2cc360576ca992dc251ce00a7e6d8c177a79cfb692532c32951642"
     },
     {
       "path": "config/project.toml",
@@ -76,8 +76,8 @@
     },
     {
       "path": "data/README.md",
-      "bytes": 5033,
-      "sha256": "ab7f2b011339c1d1dae50f0c8ed91cdee9d6cd1e547e93c951bc2921814aaf18"
+      "bytes": 5646,
+      "sha256": "1649789d4ec69015af2048e5fa56bb4431148db0edb35063779dcca1ba8614d1"
     },
     {
       "path": "data/giessdenkiez_bewässerungsdaten (1).csv",
@@ -211,8 +211,8 @@
     },
     {
       "path": "docs/analysis_plan.md",
-      "bytes": 13993,
-      "sha256": "82feaa35990332734f9be7b7ab646be152e09bb4069a59ebde436e53d716641a"
+      "bytes": 14300,
+      "sha256": "cbbff7655107513df5ea946c55052366207002f767d18c6f64b382679b1557f5"
     },
     {
       "path": "docs/proposal/Proposal_Refined_October_2026.pdf",
@@ -341,8 +341,8 @@
     },
     {
       "path": "examination/reproducibility.md",
-      "bytes": 12120,
-      "sha256": "230f4fc6123060d8fd36a3369a353a6d1fd100e915a6adf9e7d84393cef7b314"
+      "bytes": 12669,
+      "sha256": "d74f329486e4fb2da31e2e641ddd0173694bc89fc419097823144edb24beb820"
     },
     {
       "path": "examination/results/Berlin_watering_monthly_exploration.xlsx",
@@ -1012,7 +1012,7 @@
     {
       "path": "tests/test_cli.py",
       "bytes": 2550,
-      "sha256": "14e738c1e87deccb7e652ecc3aef4399754b6140ad36c3bf8fa7bc4c4e4391ab"
+      "sha256": "178fae0728d0a749c945e3e9cbcd6bbbdfc0374afa89ddd09e97c7412d0a4b0c"
     },
     {
       "path": "tests/test_current_results.py",
@@ -1066,8 +1066,8 @@
     },
     {
       "path": "tools/build_examination.py",
-      "bytes": 33661,
-      "sha256": "64ec14f85934191bed883220f4608e7ecea3e92d2106c1f8528f0685ef77f38c"
+      "bytes": 33781,
+      "sha256": "5ba4e7562ba2f90de7a29aa251799fa66ac7194b5d66d1af85965de5a556b40b"
     },
     {
       "path": "tools/restore_tree_inventory.py",
