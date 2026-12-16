@@ -211,8 +211,8 @@
     },
     {
       "path": "docs/analysis_plan.md",
-      "bytes": 14675,
-      "sha256": "431c714a1dfc39b4b489d0a3110bed8fecce74ab698ea4c8784b60d857d56582"
+      "bytes": 14830,
+      "sha256": "7c5f7b3080c501e445c26c29c79ade361fba24bcd28a4542ec0439a29eed0574"
     },
     {
       "path": "docs/proposal/Proposal_Refined_October_2026.pdf",
@@ -246,23 +246,23 @@
     },
     {
       "path": "earth_engine/README.md",
-      "bytes": 4205,
-      "sha256": "3ec413dc281884217d60f6b62e73098a3037b9a1e1526954d4adb8e3278eee1e"
+      "bytes": 6228,
+      "sha256": "ee7c61e44d20f8019066da0a6b19decda32787e37ac0a54a4a536a1b86bc290f"
     },
     {
       "path": "earth_engine/atlas_ui.js",
-      "bytes": 8368,
-      "sha256": "2385bc270309c94c8e82a8fdb8e8f2cc6adfa2ec437c99a5756cbc3e77bf3b66"
+      "bytes": 14077,
+      "sha256": "1eb0a8802a6a4a422e2c78a4fb2a4a1ddd67f9403232169349cef7fac851300c"
     },
     {
       "path": "earth_engine/berlin_atlas_demo.js",
-      "bytes": 968251,
-      "sha256": "c56010fabc2d9cdfa62b4e76b3ded476ba4de75cfbb97b97a631d5b2e0a14aab"
+      "bytes": 1369203,
+      "sha256": "4f6c3e283eba6bd94271f0dd231ffbef1533a61744a788f284c99f8fdd8e4f73"
     },
     {
       "path": "earth_engine/build_demo.py",
-      "bytes": 2051,
-      "sha256": "f002cddd3d9fba4553e2666c55df84e298f483cd69073c2efa2d3a13ba0fd956"
+      "bytes": 5690,
+      "sha256": "eb520afa9f0f8603de0591747b87648a016a70fe1a43d75ada5095c8d07de928"
     },
     {
       "path": "examination/Berlin_Examination_Brief_October_2026.pdf",
@@ -341,8 +341,8 @@
     },
     {
       "path": "examination/reproducibility.md",
-      "bytes": 13046,
-      "sha256": "1957a8b9ee3c430a3e13c69585429bf31577a02c39d353bdcdf4d3b28d50688a"
+      "bytes": 13142,
+      "sha256": "07ab130802a79366d96426c802bb22aa1ac28509c153e6ca298cbdcfcb303259"
     },
     {
       "path": "examination/results/Berlin_watering_monthly_exploration.xlsx",
