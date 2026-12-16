@@ -1,0 +1,1718 @@
+{
+ "note": "Exploratory. Logged platform care only; turnout and votes describe places, not volunteers.",
+ "check": {
+  "tree_seasons": 327283,
+  "reach_contrasts_reproduced": 6
+ },
+ "areas": {
+  "planning_areas": 530,
+  "tree_seasons_with_turnout": 327241,
+  "fifth_cuts": {
+   "turnout": [
+    0.6696,
+    0.7314,
+    0.7705,
+    0.8075
+   ],
+   "share_linke": [
+    0.1573,
+    0.2065,
+    0.2552,
+    0.3519
+   ],
+   "share_cdu": [
+    0.1043,
+    0.1537,
+    0.2009,
+    0.2684
+   ],
+   "share_afd": [
+    0.078,
+    0.1149,
+    0.1837,
+    0.2433
+   ],
+   "share_gruene": [
+    0.0732,
+    0.1085,
+    0.1558,
+    0.198
+   ],
+   "share_spd": [
+    0.0911,
+    0.107,
+    0.1336,
+    0.1533
+   ]
+  }
+ },
+ "equal_band": [
+  0.8,
+  1.25
+ ],
+ "detectable_ratio": {
+  "lowest_turnout_fifth": 1.8,
+  "most_linke_votes_fifth": 1.81,
+  "most_cdu_votes_fifth": 1.82,
+  "most_afd_votes_fifth": 1.8,
+  "most_gruene_votes_fifth": 1.81,
+  "most_spd_votes_fifth": 1.82
+ },
+ "correlations": {
+  "turnout": {
+   "density": -0.2,
+   "lower_status": -0.72,
+   "turnout": 1.0
+  },
+  "share_linke": {
+   "density": 0.61,
+   "lower_status": 0.35,
+   "turnout": -0.2
+  },
+  "share_cdu": {
+   "density": -0.58,
+   "lower_status": -0.43,
+   "turnout": 0.3
+  },
+  "share_afd": {
+   "density": -0.41,
+   "lower_status": 0.14,
+   "turnout": -0.43
+  },
+  "share_gruene": {
+   "density": 0.35,
+   "lower_status": -0.28,
+   "turnout": 0.6
+  },
+  "share_spd": {
+   "density": -0.18,
+   "lower_status": -0.1,
+   "turnout": 0.1
+  }
+ },
+ "groups": {
+  "turnout": [
+   {
+    "group": "1",
+    "tree_seasons": 37607,
+    "share_of_tree_seasons_pct": 11.5,
+    "reached_pct": 1.06,
+    "regular_pct": 0.25,
+    "litres_per_100_trees": 158
+   },
+   {
+    "group": "2",
+    "tree_seasons": 49855,
+    "share_of_tree_seasons_pct": 15.2,
+    "reached_pct": 0.99,
+    "regular_pct": 0.31,
+    "litres_per_100_trees": 138
+   },
+   {
+    "group": "3",
+    "tree_seasons": 67269,
+    "share_of_tree_seasons_pct": 20.6,
+    "reached_pct": 1.17,
+    "regular_pct": 0.43,
+    "litres_per_100_trees": 212
+   },
+   {
+    "group": "4",
+    "tree_seasons": 81428,
+    "share_of_tree_seasons_pct": 24.9,
+    "reached_pct": 1.22,
+    "regular_pct": 0.5,
+    "litres_per_100_trees": 215
+   },
+   {
+    "group": "5",
+    "tree_seasons": 91082,
+    "share_of_tree_seasons_pct": 27.8,
+    "reached_pct": 1.58,
+    "regular_pct": 0.61,
+    "litres_per_100_trees": 258
+   }
+  ],
+  "share_linke": [
+   {
+    "group": "1",
+    "tree_seasons": 68328,
+    "share_of_tree_seasons_pct": 20.9,
+    "reached_pct": 0.69,
+    "regular_pct": 0.35,
+    "litres_per_100_trees": 150
+   },
+   {
+    "group": "2",
+    "tree_seasons": 61699,
+    "share_of_tree_seasons_pct": 18.9,
+    "reached_pct": 0.61,
+    "regular_pct": 0.26,
+    "litres_per_100_trees": 90
+   },
+   {
+    "group": "3",
+    "tree_seasons": 72555,
+    "share_of_tree_seasons_pct": 22.2,
+    "reached_pct": 0.91,
+    "regular_pct": 0.31,
+    "litres_per_100_trees": 164
+   },
+   {
+    "group": "4",
+    "tree_seasons": 71158,
+    "share_of_tree_seasons_pct": 21.7,
+    "reached_pct": 1.54,
+    "regular_pct": 0.56,
+    "litres_per_100_trees": 242
+   },
+   {
+    "group": "5",
+    "tree_seasons": 53501,
+    "share_of_tree_seasons_pct": 16.3,
+    "reached_pct": 2.83,
+    "regular_pct": 0.87,
+    "litres_per_100_trees": 432
+   }
+  ],
+  "share_cdu": [
+   {
+    "group": "1",
+    "tree_seasons": 52827,
+    "share_of_tree_seasons_pct": 16.1,
+    "reached_pct": 2.61,
+    "regular_pct": 0.86,
+    "litres_per_100_trees": 399
+   },
+   {
+    "group": "2",
+    "tree_seasons": 60257,
+    "share_of_tree_seasons_pct": 18.4,
+    "reached_pct": 1.33,
+    "regular_pct": 0.43,
+    "litres_per_100_trees": 183
+   },
+   {
+    "group": "3",
+    "tree_seasons": 76599,
+    "share_of_tree_seasons_pct": 23.4,
+    "reached_pct": 1.13,
+    "regular_pct": 0.38,
+    "litres_per_100_trees": 200
+   },
+   {
+    "group": "4",
+    "tree_seasons": 67337,
+    "share_of_tree_seasons_pct": 20.6,
+    "reached_pct": 0.84,
+    "regular_pct": 0.35,
+    "litres_per_100_trees": 164
+   },
+   {
+    "group": "5",
+    "tree_seasons": 70221,
+    "share_of_tree_seasons_pct": 21.5,
+    "reached_pct": 0.7,
+    "regular_pct": 0.36,
+    "litres_per_100_trees": 137
+   }
+  ],
+  "share_afd": [
+   {
+    "group": "1",
+    "tree_seasons": 53411,
+    "share_of_tree_seasons_pct": 16.3,
+    "reached_pct": 3.1,
+    "regular_pct": 1.03,
+    "litres_per_100_trees": 467
+   },
+   {
+    "group": "2",
+    "tree_seasons": 66002,
+    "share_of_tree_seasons_pct": 20.2,
+    "reached_pct": 2.02,
+    "regular_pct": 0.8,
+    "litres_per_100_trees": 374
+   },
+   {
+    "group": "3",
+    "tree_seasons": 78383,
+    "share_of_tree_seasons_pct": 24.0,
+    "reached_pct": 0.81,
+    "regular_pct": 0.3,
+    "litres_per_100_trees": 137
+   },
+   {
+    "group": "4",
+    "tree_seasons": 62170,
+    "share_of_tree_seasons_pct": 19.0,
+    "reached_pct": 0.41,
+    "regular_pct": 0.15,
+    "litres_per_100_trees": 63
+   },
+   {
+    "group": "5",
+    "tree_seasons": 67275,
+    "share_of_tree_seasons_pct": 20.6,
+    "reached_pct": 0.36,
+    "regular_pct": 0.13,
+    "litres_per_100_trees": 57
+   }
+  ],
+  "share_gruene": [
+   {
+    "group": "1",
+    "tree_seasons": 44524,
+    "share_of_tree_seasons_pct": 13.6,
+    "reached_pct": 0.37,
+    "regular_pct": 0.13,
+    "litres_per_100_trees": 46
+   },
+   {
+    "group": "2",
+    "tree_seasons": 77867,
+    "share_of_tree_seasons_pct": 23.8,
+    "reached_pct": 0.37,
+    "regular_pct": 0.13,
+    "litres_per_100_trees": 62
+   },
+   {
+    "group": "3",
+    "tree_seasons": 77279,
+    "share_of_tree_seasons_pct": 23.6,
+    "reached_pct": 1.0,
+    "regular_pct": 0.33,
+    "litres_per_100_trees": 181
+   },
+   {
+    "group": "4",
+    "tree_seasons": 68540,
+    "share_of_tree_seasons_pct": 20.9,
+    "reached_pct": 1.46,
+    "regular_pct": 0.58,
+    "litres_per_100_trees": 258
+   },
+   {
+    "group": "5",
+    "tree_seasons": 59031,
+    "share_of_tree_seasons_pct": 18.0,
+    "reached_pct": 3.19,
+    "regular_pct": 1.15,
+    "litres_per_100_trees": 500
+   }
+  ],
+  "share_spd": [
+   {
+    "group": "1",
+    "tree_seasons": 72308,
+    "share_of_tree_seasons_pct": 22.1,
+    "reached_pct": 0.99,
+    "regular_pct": 0.29,
+    "litres_per_100_trees": 148
+   },
+   {
+    "group": "2",
+    "tree_seasons": 92950,
+    "share_of_tree_seasons_pct": 28.4,
+    "reached_pct": 1.32,
+    "regular_pct": 0.46,
+    "litres_per_100_trees": 212
+   },
+   {
+    "group": "3",
+    "tree_seasons": 58435,
+    "share_of_tree_seasons_pct": 17.9,
+    "reached_pct": 1.17,
+    "regular_pct": 0.37,
+    "litres_per_100_trees": 173
+   },
+   {
+    "group": "4",
+    "tree_seasons": 56236,
+    "share_of_tree_seasons_pct": 17.2,
+    "reached_pct": 1.34,
+    "regular_pct": 0.59,
+    "litres_per_100_trees": 263
+   },
+   {
+    "group": "5",
+    "tree_seasons": 47312,
+    "share_of_tree_seasons_pct": 14.5,
+    "reached_pct": 1.56,
+    "regular_pct": 0.65,
+    "litres_per_100_trees": 271
+   }
+  ]
+ },
+ "contrasts": {
+  "lowest_turnout_fifth": {
+   "asked": "1",
+   "compared_with": "5",
+   "reached_pct": [
+    1.06,
+    1.58
+   ],
+   "ratio": 0.67,
+   "ci95": [
+    0.37,
+    1.1
+   ],
+   "reading": "unresolved"
+  },
+  "most_linke_votes_fifth": {
+   "asked": "5",
+   "compared_with": "1",
+   "reached_pct": [
+    2.83,
+    0.69
+   ],
+   "ratio": 4.1,
+   "ci95": [
+    2.87,
+    6.06
+   ],
+   "reading": "reached more"
+  },
+  "most_cdu_votes_fifth": {
+   "asked": "5",
+   "compared_with": "1",
+   "reached_pct": [
+    0.7,
+    2.61
+   ],
+   "ratio": 0.27,
+   "ci95": [
+    0.19,
+    0.38
+   ],
+   "reading": "reached less"
+  },
+  "most_afd_votes_fifth": {
+   "asked": "5",
+   "compared_with": "1",
+   "reached_pct": [
+    0.36,
+    3.1
+   ],
+   "ratio": 0.11,
+   "ci95": [
+    0.05,
+    0.19
+   ],
+   "reading": "reached less"
+  },
+  "most_gruene_votes_fifth": {
+   "asked": "5",
+   "compared_with": "1",
+   "reached_pct": [
+    3.19,
+    0.37
+   ],
+   "ratio": 8.7,
+   "ci95": [
+    5.22,
+    16.81
+   ],
+   "reading": "reached more"
+  },
+  "most_spd_votes_fifth": {
+   "asked": "5",
+   "compared_with": "1",
+   "reached_pct": [
+    1.56,
+    0.99
+   ],
+   "ratio": 1.57,
+   "ci95": [
+    1.0,
+    2.55
+   ],
+   "reading": "unresolved"
+  }
+ },
+ "contrasts_regular_care": {
+  "lowest_turnout_fifth": {
+   "asked": "1",
+   "compared_with": "5",
+   "reached_pct": [
+    0.25,
+    0.61
+   ],
+   "ratio": 0.41,
+   "ci95": [
+    0.22,
+    0.67
+   ],
+   "reading": "reached less"
+  },
+  "most_linke_votes_fifth": {
+   "asked": "5",
+   "compared_with": "1",
+   "reached_pct": [
+    0.87,
+    0.35
+   ],
+   "ratio": 2.47,
+   "ci95": [
+    1.62,
+    3.9
+   ],
+   "reading": "reached more"
+  },
+  "most_cdu_votes_fifth": {
+   "asked": "5",
+   "compared_with": "1",
+   "reached_pct": [
+    0.36,
+    0.86
+   ],
+   "ratio": 0.41,
+   "ci95": [
+    0.27,
+    0.61
+   ],
+   "reading": "reached less"
+  },
+  "most_afd_votes_fifth": {
+   "asked": "5",
+   "compared_with": "1",
+   "reached_pct": [
+    0.13,
+    1.03
+   ],
+   "ratio": 0.13,
+   "ci95": [
+    0.05,
+    0.25
+   ],
+   "reading": "reached less"
+  },
+  "most_gruene_votes_fifth": {
+   "asked": "5",
+   "compared_with": "1",
+   "reached_pct": [
+    1.15,
+    0.13
+   ],
+   "ratio": 8.52,
+   "ci95": [
+    4.65,
+    19.1
+   ],
+   "reading": "reached more"
+  },
+  "most_spd_votes_fifth": {
+   "asked": "5",
+   "compared_with": "1",
+   "reached_pct": [
+    0.65,
+    0.29
+   ],
+   "ratio": 2.2,
+   "ci95": [
+    1.4,
+    3.62
+   ],
+   "reading": "reached more"
+  }
+ },
+ "contrasts_2025": {
+  "lowest_turnout_fifth": {
+   "asked": "1",
+   "compared_with": "5",
+   "reached_pct": [
+    1.01,
+    1.57
+   ],
+   "ratio": 0.65,
+   "ci95": [
+    0.27,
+    1.2
+   ],
+   "reading": "unresolved"
+  },
+  "most_linke_votes_fifth": {
+   "asked": "5",
+   "compared_with": "1",
+   "reached_pct": [
+    1.83,
+    1.06
+   ],
+   "ratio": 1.72,
+   "ci95": [
+    1.07,
+    2.87
+   ],
+   "reading": "unresolved"
+  },
+  "most_cdu_votes_fifth": {
+   "asked": "5",
+   "compared_with": "1",
+   "reached_pct": [
+    1.02,
+    1.71
+   ],
+   "ratio": 0.6,
+   "ci95": [
+    0.36,
+    0.95
+   ],
+   "reading": "unresolved"
+  },
+  "most_afd_votes_fifth": {
+   "asked": "5",
+   "compared_with": "1",
+   "reached_pct": [
+    0.54,
+    2.55
+   ],
+   "ratio": 0.21,
+   "ci95": [
+    0.08,
+    0.4
+   ],
+   "reading": "reached less"
+  },
+  "most_gruene_votes_fifth": {
+   "asked": "5",
+   "compared_with": "1",
+   "reached_pct": [
+    2.82,
+    0.62
+   ],
+   "ratio": 4.54,
+   "ci95": [
+    2.24,
+    14.36
+   ],
+   "reading": "reached more"
+  },
+  "most_spd_votes_fifth": {
+   "asked": "5",
+   "compared_with": "1",
+   "reached_pct": [
+    2.26,
+    0.89
+   ],
+   "ratio": 2.54,
+   "ci95": [
+    1.43,
+    4.9
+   ],
+   "reading": "reached more"
+  }
+ },
+ "adjusted": {
+  "turnout": {
+   "compared_with": "5",
+   "tree_seasons": 327241,
+   "ratios": {
+    "1": {
+     "ratio": 0.4,
+     "ci95": [
+      0.21,
+      0.67
+     ],
+     "reading": "reached less"
+    },
+    "2": {
+     "ratio": 0.47,
+     "ci95": [
+      0.31,
+      0.66
+     ],
+     "reading": "reached less"
+    },
+    "3": {
+     "ratio": 0.64,
+     "ci95": [
+      0.47,
+      0.81
+     ],
+     "reading": "unresolved"
+    },
+    "4": {
+     "ratio": 0.88,
+     "ci95": [
+      0.67,
+      1.11
+     ],
+     "reading": "unresolved"
+    }
+   },
+   "other_groups": {
+    "heat: high": {
+     "ratio": 1.4,
+     "ci95": [
+      0.96,
+      2.11
+     ],
+     "reading": "unresolved"
+    },
+    "heat: medium": {
+     "ratio": 1.21,
+     "ci95": [
+      0.88,
+      1.73
+     ],
+     "reading": "unresolved"
+    },
+    "care: ended": {
+     "ratio": 1.32,
+     "ci95": [
+      1.05,
+      1.64
+     ],
+     "reading": "unresolved"
+    },
+    "care: not stated": {
+     "ratio": 1.37,
+     "ci95": [
+      0.73,
+      2.03
+     ],
+     "reading": "unresolved"
+    },
+    "pump: none within 200 m": {
+     "ratio": 0.4,
+     "ci95": [
+      0.35,
+      0.47
+     ],
+     "reading": "reached less"
+    },
+    "status: low": {
+     "ratio": 2.03,
+     "ci95": [
+      1.16,
+      3.19
+     ],
+     "reading": "unresolved"
+    },
+    "density: 1": {
+     "ratio": 0.49,
+     "ci95": [
+      0.25,
+      0.87
+     ],
+     "reading": "unresolved"
+    },
+    "density: 2": {
+     "ratio": 0.6,
+     "ci95": [
+      0.37,
+      0.92
+     ],
+     "reading": "unresolved"
+    },
+    "density: 3": {
+     "ratio": 0.91,
+     "ci95": [
+      0.62,
+      1.25
+     ],
+     "reading": "unresolved"
+    },
+    "density: 4": {
+     "ratio": 0.91,
+     "ci95": [
+      0.69,
+      1.19
+     ],
+     "reading": "unresolved"
+    },
+    "residents_per_tree: 1": {
+     "ratio": 0.55,
+     "ci95": [
+      0.34,
+      0.93
+     ],
+     "reading": "unresolved"
+    },
+    "residents_per_tree: 2": {
+     "ratio": 0.97,
+     "ci95": [
+      0.65,
+      1.46
+     ],
+     "reading": "unresolved"
+    },
+    "residents_per_tree: 3": {
+     "ratio": 0.77,
+     "ci95": [
+      0.59,
+      1.05
+     ],
+     "reading": "unresolved"
+    },
+    "residents_per_tree: 4": {
+     "ratio": 0.86,
+     "ci95": [
+      0.67,
+      1.14
+     ],
+     "reading": "unresolved"
+    }
+   }
+  },
+  "share_linke": {
+   "compared_with": "1",
+   "tree_seasons": 327241,
+   "ratios": {
+    "2": {
+     "ratio": 0.85,
+     "ci95": [
+      0.49,
+      1.48
+     ],
+     "reading": "unresolved"
+    },
+    "3": {
+     "ratio": 1.01,
+     "ci95": [
+      0.57,
+      1.76
+     ],
+     "reading": "unresolved"
+    },
+    "4": {
+     "ratio": 1.23,
+     "ci95": [
+      0.67,
+      2.39
+     ],
+     "reading": "unresolved"
+    },
+    "5": {
+     "ratio": 1.34,
+     "ci95": [
+      0.68,
+      2.73
+     ],
+     "reading": "unresolved"
+    }
+   },
+   "other_groups": {
+    "heat: high": {
+     "ratio": 1.23,
+     "ci95": [
+      0.81,
+      2.01
+     ],
+     "reading": "unresolved"
+    },
+    "heat: medium": {
+     "ratio": 1.04,
+     "ci95": [
+      0.75,
+      1.54
+     ],
+     "reading": "unresolved"
+    },
+    "care: ended": {
+     "ratio": 1.34,
+     "ci95": [
+      1.07,
+      1.66
+     ],
+     "reading": "unresolved"
+    },
+    "care: not stated": {
+     "ratio": 1.14,
+     "ci95": [
+      0.57,
+      1.68
+     ],
+     "reading": "unresolved"
+    },
+    "pump: none within 200 m": {
+     "ratio": 0.4,
+     "ci95": [
+      0.35,
+      0.47
+     ],
+     "reading": "reached less"
+    },
+    "status: low": {
+     "ratio": 1.21,
+     "ci95": [
+      0.73,
+      1.73
+     ],
+     "reading": "unresolved"
+    },
+    "density: 1": {
+     "ratio": 0.45,
+     "ci95": [
+      0.23,
+      0.85
+     ],
+     "reading": "unresolved"
+    },
+    "density: 2": {
+     "ratio": 0.52,
+     "ci95": [
+      0.33,
+      0.84
+     ],
+     "reading": "unresolved"
+    },
+    "density: 3": {
+     "ratio": 0.76,
+     "ci95": [
+      0.51,
+      1.05
+     ],
+     "reading": "unresolved"
+    },
+    "density: 4": {
+     "ratio": 0.86,
+     "ci95": [
+      0.67,
+      1.14
+     ],
+     "reading": "unresolved"
+    },
+    "residents_per_tree: 1": {
+     "ratio": 0.67,
+     "ci95": [
+      0.38,
+      1.21
+     ],
+     "reading": "unresolved"
+    },
+    "residents_per_tree: 2": {
+     "ratio": 1.09,
+     "ci95": [
+      0.7,
+      1.65
+     ],
+     "reading": "unresolved"
+    },
+    "residents_per_tree: 3": {
+     "ratio": 0.79,
+     "ci95": [
+      0.59,
+      1.09
+     ],
+     "reading": "unresolved"
+    },
+    "residents_per_tree: 4": {
+     "ratio": 0.87,
+     "ci95": [
+      0.69,
+      1.13
+     ],
+     "reading": "unresolved"
+    }
+   }
+  },
+  "share_cdu": {
+   "compared_with": "1",
+   "tree_seasons": 327241,
+   "ratios": {
+    "2": {
+     "ratio": 0.86,
+     "ci95": [
+      0.64,
+      1.15
+     ],
+     "reading": "unresolved"
+    },
+    "3": {
+     "ratio": 0.92,
+     "ci95": [
+      0.65,
+      1.29
+     ],
+     "reading": "unresolved"
+    },
+    "4": {
+     "ratio": 0.68,
+     "ci95": [
+      0.45,
+      1.01
+     ],
+     "reading": "unresolved"
+    },
+    "5": {
+     "ratio": 0.8,
+     "ci95": [
+      0.48,
+      1.31
+     ],
+     "reading": "unresolved"
+    }
+   },
+   "other_groups": {
+    "heat: high": {
+     "ratio": 1.27,
+     "ci95": [
+      0.86,
+      1.97
+     ],
+     "reading": "unresolved"
+    },
+    "heat: medium": {
+     "ratio": 1.08,
+     "ci95": [
+      0.79,
+      1.54
+     ],
+     "reading": "unresolved"
+    },
+    "care: ended": {
+     "ratio": 1.34,
+     "ci95": [
+      1.07,
+      1.67
+     ],
+     "reading": "unresolved"
+    },
+    "care: not stated": {
+     "ratio": 1.26,
+     "ci95": [
+      0.66,
+      1.81
+     ],
+     "reading": "unresolved"
+    },
+    "pump: none within 200 m": {
+     "ratio": 0.4,
+     "ci95": [
+      0.35,
+      0.47
+     ],
+     "reading": "reached less"
+    },
+    "status: low": {
+     "ratio": 1.18,
+     "ci95": [
+      0.72,
+      1.68
+     ],
+     "reading": "unresolved"
+    },
+    "density: 1": {
+     "ratio": 0.45,
+     "ci95": [
+      0.24,
+      0.88
+     ],
+     "reading": "unresolved"
+    },
+    "density: 2": {
+     "ratio": 0.54,
+     "ci95": [
+      0.34,
+      0.84
+     ],
+     "reading": "unresolved"
+    },
+    "density: 3": {
+     "ratio": 0.77,
+     "ci95": [
+      0.52,
+      1.07
+     ],
+     "reading": "unresolved"
+    },
+    "density: 4": {
+     "ratio": 0.87,
+     "ci95": [
+      0.68,
+      1.14
+     ],
+     "reading": "unresolved"
+    },
+    "residents_per_tree: 1": {
+     "ratio": 0.62,
+     "ci95": [
+      0.36,
+      1.08
+     ],
+     "reading": "unresolved"
+    },
+    "residents_per_tree: 2": {
+     "ratio": 1.0,
+     "ci95": [
+      0.65,
+      1.52
+     ],
+     "reading": "unresolved"
+    },
+    "residents_per_tree: 3": {
+     "ratio": 0.76,
+     "ci95": [
+      0.57,
+      1.06
+     ],
+     "reading": "unresolved"
+    },
+    "residents_per_tree: 4": {
+     "ratio": 0.85,
+     "ci95": [
+      0.67,
+      1.12
+     ],
+     "reading": "unresolved"
+    }
+   }
+  },
+  "share_afd": {
+   "compared_with": "1",
+   "tree_seasons": 327241,
+   "ratios": {
+    "2": {
+     "ratio": 1.26,
+     "ci95": [
+      0.91,
+      1.73
+     ],
+     "reading": "unresolved"
+    },
+    "3": {
+     "ratio": 0.69,
+     "ci95": [
+      0.48,
+      0.94
+     ],
+     "reading": "unresolved"
+    },
+    "4": {
+     "ratio": 0.38,
+     "ci95": [
+      0.22,
+      0.62
+     ],
+     "reading": "reached less"
+    },
+    "5": {
+     "ratio": 0.49,
+     "ci95": [
+      0.19,
+      0.94
+     ],
+     "reading": "unresolved"
+    }
+   },
+   "other_groups": {
+    "heat: high": {
+     "ratio": 1.11,
+     "ci95": [
+      0.77,
+      1.59
+     ],
+     "reading": "unresolved"
+    },
+    "heat: medium": {
+     "ratio": 1.0,
+     "ci95": [
+      0.75,
+      1.34
+     ],
+     "reading": "unresolved"
+    },
+    "care: ended": {
+     "ratio": 1.33,
+     "ci95": [
+      1.06,
+      1.65
+     ],
+     "reading": "unresolved"
+    },
+    "care: not stated": {
+     "ratio": 1.62,
+     "ci95": [
+      0.85,
+      2.64
+     ],
+     "reading": "unresolved"
+    },
+    "pump: none within 200 m": {
+     "ratio": 0.4,
+     "ci95": [
+      0.35,
+      0.47
+     ],
+     "reading": "reached less"
+    },
+    "status: low": {
+     "ratio": 1.3,
+     "ci95": [
+      0.82,
+      1.86
+     ],
+     "reading": "unresolved"
+    },
+    "density: 1": {
+     "ratio": 0.51,
+     "ci95": [
+      0.26,
+      0.95
+     ],
+     "reading": "unresolved"
+    },
+    "density: 2": {
+     "ratio": 0.59,
+     "ci95": [
+      0.38,
+      0.9
+     ],
+     "reading": "unresolved"
+    },
+    "density: 3": {
+     "ratio": 0.82,
+     "ci95": [
+      0.56,
+      1.14
+     ],
+     "reading": "unresolved"
+    },
+    "density: 4": {
+     "ratio": 0.91,
+     "ci95": [
+      0.71,
+      1.16
+     ],
+     "reading": "unresolved"
+    },
+    "residents_per_tree: 1": {
+     "ratio": 0.57,
+     "ci95": [
+      0.34,
+      0.98
+     ],
+     "reading": "unresolved"
+    },
+    "residents_per_tree: 2": {
+     "ratio": 1.04,
+     "ci95": [
+      0.68,
+      1.54
+     ],
+     "reading": "unresolved"
+    },
+    "residents_per_tree: 3": {
+     "ratio": 0.8,
+     "ci95": [
+      0.59,
+      1.11
+     ],
+     "reading": "unresolved"
+    },
+    "residents_per_tree: 4": {
+     "ratio": 0.87,
+     "ci95": [
+      0.69,
+      1.12
+     ],
+     "reading": "unresolved"
+    }
+   }
+  },
+  "share_gruene": {
+   "compared_with": "1",
+   "tree_seasons": 327241,
+   "ratios": {
+    "2": {
+     "ratio": 1.35,
+     "ci95": [
+      0.58,
+      3.16
+     ],
+     "reading": "unresolved"
+    },
+    "3": {
+     "ratio": 2.34,
+     "ci95": [
+      1.28,
+      4.71
+     ],
+     "reading": "reached more"
+    },
+    "4": {
+     "ratio": 2.85,
+     "ci95": [
+      1.55,
+      5.99
+     ],
+     "reading": "reached more"
+    },
+    "5": {
+     "ratio": 3.61,
+     "ci95": [
+      1.93,
+      7.74
+     ],
+     "reading": "reached more"
+    }
+   },
+   "other_groups": {
+    "heat: high": {
+     "ratio": 0.99,
+     "ci95": [
+      0.68,
+      1.46
+     ],
+     "reading": "unresolved"
+    },
+    "heat: medium": {
+     "ratio": 0.95,
+     "ci95": [
+      0.7,
+      1.32
+     ],
+     "reading": "unresolved"
+    },
+    "care: ended": {
+     "ratio": 1.33,
+     "ci95": [
+      1.06,
+      1.66
+     ],
+     "reading": "unresolved"
+    },
+    "care: not stated": {
+     "ratio": 0.86,
+     "ci95": [
+      0.39,
+      1.29
+     ],
+     "reading": "unresolved"
+    },
+    "pump: none within 200 m": {
+     "ratio": 0.41,
+     "ci95": [
+      0.36,
+      0.48
+     ],
+     "reading": "reached less"
+    },
+    "status: low": {
+     "ratio": 1.75,
+     "ci95": [
+      1.07,
+      2.56
+     ],
+     "reading": "unresolved"
+    },
+    "density: 1": {
+     "ratio": 0.51,
+     "ci95": [
+      0.27,
+      0.95
+     ],
+     "reading": "unresolved"
+    },
+    "density: 2": {
+     "ratio": 0.59,
+     "ci95": [
+      0.37,
+      0.91
+     ],
+     "reading": "unresolved"
+    },
+    "density: 3": {
+     "ratio": 0.86,
+     "ci95": [
+      0.58,
+      1.17
+     ],
+     "reading": "unresolved"
+    },
+    "density: 4": {
+     "ratio": 0.92,
+     "ci95": [
+      0.71,
+      1.19
+     ],
+     "reading": "unresolved"
+    },
+    "residents_per_tree: 1": {
+     "ratio": 0.6,
+     "ci95": [
+      0.36,
+      1.03
+     ],
+     "reading": "unresolved"
+    },
+    "residents_per_tree: 2": {
+     "ratio": 1.05,
+     "ci95": [
+      0.7,
+      1.59
+     ],
+     "reading": "unresolved"
+    },
+    "residents_per_tree: 3": {
+     "ratio": 0.78,
+     "ci95": [
+      0.6,
+      1.07
+     ],
+     "reading": "unresolved"
+    },
+    "residents_per_tree: 4": {
+     "ratio": 0.87,
+     "ci95": [
+      0.69,
+      1.13
+     ],
+     "reading": "unresolved"
+    }
+   }
+  },
+  "share_spd": {
+   "compared_with": "1",
+   "tree_seasons": 327241,
+   "ratios": {
+    "2": {
+     "ratio": 1.19,
+     "ci95": [
+      0.84,
+      1.69
+     ],
+     "reading": "unresolved"
+    },
+    "3": {
+     "ratio": 0.96,
+     "ci95": [
+      0.64,
+      1.49
+     ],
+     "reading": "unresolved"
+    },
+    "4": {
+     "ratio": 1.38,
+     "ci95": [
+      0.88,
+      2.15
+     ],
+     "reading": "unresolved"
+    },
+    "5": {
+     "ratio": 1.77,
+     "ci95": [
+      1.1,
+      2.79
+     ],
+     "reading": "unresolved"
+    }
+   },
+   "other_groups": {
+    "heat: high": {
+     "ratio": 1.34,
+     "ci95": [
+      0.92,
+      2.03
+     ],
+     "reading": "unresolved"
+    },
+    "heat: medium": {
+     "ratio": 1.13,
+     "ci95": [
+      0.85,
+      1.59
+     ],
+     "reading": "unresolved"
+    },
+    "care: ended": {
+     "ratio": 1.32,
+     "ci95": [
+      1.06,
+      1.64
+     ],
+     "reading": "unresolved"
+    },
+    "care: not stated": {
+     "ratio": 0.92,
+     "ci95": [
+      0.49,
+      1.33
+     ],
+     "reading": "unresolved"
+    },
+    "pump: none within 200 m": {
+     "ratio": 0.4,
+     "ci95": [
+      0.35,
+      0.47
+     ],
+     "reading": "reached less"
+    },
+    "status: low": {
+     "ratio": 1.35,
+     "ci95": [
+      0.82,
+      1.89
+     ],
+     "reading": "unresolved"
+    },
+    "density: 1": {
+     "ratio": 0.46,
+     "ci95": [
+      0.24,
+      0.86
+     ],
+     "reading": "unresolved"
+    },
+    "density: 2": {
+     "ratio": 0.51,
+     "ci95": [
+      0.33,
+      0.78
+     ],
+     "reading": "reached less"
+    },
+    "density: 3": {
+     "ratio": 0.76,
+     "ci95": [
+      0.51,
+      1.05
+     ],
+     "reading": "unresolved"
+    },
+    "density: 4": {
+     "ratio": 0.85,
+     "ci95": [
+      0.66,
+      1.11
+     ],
+     "reading": "unresolved"
+    },
+    "residents_per_tree: 1": {
+     "ratio": 0.62,
+     "ci95": [
+      0.38,
+      1.04
+     ],
+     "reading": "unresolved"
+    },
+    "residents_per_tree: 2": {
+     "ratio": 0.94,
+     "ci95": [
+      0.65,
+      1.42
+     ],
+     "reading": "unresolved"
+    },
+    "residents_per_tree: 3": {
+     "ratio": 0.77,
+     "ci95": [
+      0.58,
+      1.06
+     ],
+     "reading": "unresolved"
+    },
+    "residents_per_tree: 4": {
+     "ratio": 0.89,
+     "ci95": [
+      0.71,
+      1.14
+     ],
+     "reading": "unresolved"
+    }
+   }
+  }
+ },
+ "adjusted_together": {
+  "note": "Added after the first run.",
+  "columns": [
+   "turnout",
+   "share_gruene"
+  ],
+  "tree_seasons": 327241,
+  "ratios": {
+   "turnout": {
+    "1": {
+     "ratio": 0.6,
+     "ci95": [
+      0.29,
+      1.09
+     ],
+     "reading": "unresolved"
+    },
+    "2": {
+     "ratio": 0.6,
+     "ci95": [
+      0.38,
+      0.89
+     ],
+     "reading": "unresolved"
+    },
+    "3": {
+     "ratio": 0.71,
+     "ci95": [
+      0.51,
+      0.91
+     ],
+     "reading": "unresolved"
+    },
+    "4": {
+     "ratio": 0.95,
+     "ci95": [
+      0.72,
+      1.2
+     ],
+     "reading": "unresolved"
+    }
+   },
+   "share_gruene": {
+    "2": {
+     "ratio": 1.21,
+     "ci95": [
+      0.53,
+      2.75
+     ],
+     "reading": "unresolved"
+    },
+    "3": {
+     "ratio": 1.96,
+     "ci95": [
+      1.04,
+      3.97
+     ],
+     "reading": "unresolved"
+    },
+    "4": {
+     "ratio": 2.2,
+     "ci95": [
+      1.11,
+      4.83
+     ],
+     "reading": "unresolved"
+    },
+    "5": {
+     "ratio": 2.34,
+     "ci95": [
+      1.13,
+      5.27
+     ],
+     "reading": "unresolved"
+    }
+   }
+  },
+  "other_groups": {
+   "heat: high": {
+    "ratio": 1.17,
+    "ci95": [
+     0.79,
+     1.78
+    ],
+    "reading": "unresolved"
+   },
+   "heat: medium": {
+    "ratio": 1.05,
+    "ci95": [
+     0.78,
+     1.52
+    ],
+    "reading": "unresolved"
+   },
+   "care: ended": {
+    "ratio": 1.32,
+    "ci95": [
+     1.06,
+     1.65
+    ],
+    "reading": "unresolved"
+   },
+   "care: not stated": {
+    "ratio": 1.11,
+    "ci95": [
+     0.49,
+     1.81
+    ],
+    "reading": "unresolved"
+   },
+   "pump: none within 200 m": {
+    "ratio": 0.41,
+    "ci95": [
+     0.35,
+     0.48
+    ],
+    "reading": "reached less"
+   },
+   "status: low": {
+    "ratio": 1.98,
+    "ci95": [
+     1.14,
+     3.06
+    ],
+    "reading": "unresolved"
+   },
+   "density: 1": {
+    "ratio": 0.52,
+    "ci95": [
+     0.27,
+     0.96
+    ],
+    "reading": "unresolved"
+   },
+   "density: 2": {
+    "ratio": 0.62,
+    "ci95": [
+     0.38,
+     0.96
+    ],
+    "reading": "unresolved"
+   },
+   "density: 3": {
+    "ratio": 0.91,
+    "ci95": [
+     0.62,
+     1.25
+    ],
+    "reading": "unresolved"
+   },
+   "density: 4": {
+    "ratio": 0.93,
+    "ci95": [
+     0.72,
+     1.22
+    ],
+    "reading": "unresolved"
+   },
+   "residents_per_tree: 1": {
+    "ratio": 0.54,
+    "ci95": [
+     0.32,
+     0.96
+    ],
+    "reading": "unresolved"
+   },
+   "residents_per_tree: 2": {
+    "ratio": 1.0,
+    "ci95": [
+     0.66,
+     1.52
+    ],
+    "reading": "unresolved"
+   },
+   "residents_per_tree: 3": {
+    "ratio": 0.77,
+    "ci95": [
+     0.6,
+     1.05
+    ],
+    "reading": "unresolved"
+   },
+   "residents_per_tree: 4": {
+    "ratio": 0.87,
+    "ci95": [
+     0.68,
+     1.14
+    ],
+    "reading": "unresolved"
+   }
+  }
+ },
+ "inputs_sha256": {
+  "data/processed/turnout_2026/planning_areas.csv": "d9d27c7fd1a2bda232074f4d46334f81f97200042bdd1cb7f60f6e1efed71519",
+  "output/rq2_reach/result.json": "afb6b530fcc8135931478fc616fab845e0c4e163cae5df65f9cbde6655a7bf64",
+  "data/spatial/lor_planungsraeume_2021.gpkg": "062a580dc6f9cf12f741a1cde21c116133bc0bd6f237f884f17d2753daf95624",
+  "raw_logs": "ba529100146dea90ee33700780da54ca296f9f23ab7b328f6f1a53fc4c136030",
+  "inventory": "68419dfc94880474c0a47139526f4bd8073d8ed7f2afa8bd35c4098743a241c0"
+ }
+}

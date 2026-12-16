@@ -56,7 +56,8 @@ The pump records have become more valuable. Reach is lower where the only nearby
 - **Social status.** Unresolved: 1.42 (0.83–2.20).
 - **End of municipal watering.** No sign that volunteers step in, but a small gain is not ruled out: +0.71 points (−0.95 to 2.19), with +0.61 for the same comparison two years earlier. The [limits](municipal_care_limits.md) were corrected from the district statements first.
 - **Reading.** Comparisons describe places and trees, not volunteers, and distance to a pump is not a causal effect of the pump.
-- **Turnout.** The [crosswalk](../output/turnout_crosswalk/report.md) from the 2026 election precincts is built: planning-area turnout runs from 49% to 86% (median 75.1%), with postal votes shared out and precincts split by residents. How precincts are split moves it by under 0.6 points on average. Adding turnout to the reach comparison is optional and not yet run.
+- **Turnout.** The [crosswalk](../output/turnout_crosswalk/report.md) from the 2026 election precincts is built: planning-area turnout runs from 49% to 86% (median 75.1%), with postal votes shared out and precincts split by residents. How precincts are split moves it by under 0.6 points on average.
+- **Turnout and votes** ([report](../output/rq2_votes/report.md)). With heat, pumps, status and density held equal, the fifth of areas with the highest Greens share is reached 3.6 times as often as the lowest (1.9–7.7), and the lowest-turnout fifth 0.40 times as often as the highest (0.21–0.67). The two go together, and in one model neither is clear. The large raw gaps for Die Linke, CDU and AfD follow density. Places, not volunteers.
 
 ## RQ3
 

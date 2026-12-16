@@ -67,6 +67,13 @@ class PostalTest(unittest.TestCase):
         shared, _ = t.share_postal(self.polling, self.postal)
         self.assertEqual(shared.round(6).tolist()[2:], [10.0, 30.0])
 
+    def test_party_votes_are_shared_like_voters(self):
+        polling = self.polling.assign(valid=[39, 99, 20, 60], cdu=[10, 30, 5, 15])
+        postal = self.postal.assign(valid=[80, 40], cdu=[20, 8])
+        table, _ = t.precinct_table(polling, postal)
+        self.assertEqual(table["cdu"].round(6).tolist(), [15.0, 45.0, 7.0, 21.0])
+        self.assertAlmostEqual(table["valid"].sum(), 218 + 120)
+
     def test_precinct_turnout_adds_shared_postal_votes(self):
         table, _ = t.precinct_table(self.polling, self.postal)
         self.assertEqual(table["voters"].sum(), 220 + 120)
@@ -138,6 +145,14 @@ class ArchivedOutputTest(unittest.TestCase):
         self.assertAlmostEqual(self.areas["eligible"].sum(), totals["eligible"], delta=1)
         self.assertAlmostEqual(self.areas["voters"].sum(), totals["voters"], delta=1)
         self.assertEqual(totals["voters"], totals["in_person"] + totals["postal"])
+
+    def test_party_shares_add_up_and_match_berlin(self):
+        shares = self.areas[[f"share_{p}" for p in t.VOTES[1:]]]
+        usable = ~self.areas["small"] & self.areas["valid"].gt(0)
+        self.assertLess((shares[usable].sum(axis=1) - 1).abs().max(), 1e-3)
+        for party, v in self.result["votes"].items():
+            votes = (self.areas[f"share_{party}"] * self.areas["valid"]).sum()
+            self.assertAlmostEqual(votes / self.areas["valid"].sum(), v["berlin_share"], delta=1e-4)
 
     def test_every_precinct_shares_sum_to_one(self):
         crosswalk = pd.read_csv(CROSSWALK, dtype={"uwb": str, "plr_id": str})

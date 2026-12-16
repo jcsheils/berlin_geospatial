@@ -13,6 +13,8 @@ Weights       Inhabited statistical blocks are cut along precinct boundaries. Ea
               31 December 2024). A precinct's eligible voters and voters go to planning areas in
               proportion to these weights. Links under 0.1% of a precinct's weight are boundary
               slivers and are dropped.
+Votes         Second votes of the five parties above 5% citywide (Die Linke, CDU, AfD, Greens, SPD) and
+              all others, shared and carried over like voters; shares are of valid votes.
 Turnout       Allocated voters over allocated eligible voters. Areas with fewer than 300 allocated
               eligible voters are flagged as small and left out of the summaries.
 Checks        Totals kept; how precincts nest in planning areas; eligible voters per resident;
@@ -56,6 +58,9 @@ CLASS = {  # resident classes of the block layer and the count each stands for i
     "mehr als 1.000 Einwohner": 1500,
 }
 STATUS = {1: "high", 2: "medium", 3: "low", 4: "very low"}
+PARTIES = {"Die Linke": "linke", "CDU": "cdu", "AfD": "afd", "GRÜNE": "gruene", "SPD": "spd"}  # over 5% of second votes
+VOTES = ["valid", *PARTIES.values(), "other"]
+PARTY_NAMES = {**{code: name for name, code in PARTIES.items()}, "gruene": "Greens", "other": "Other parties"}
 NUMBERS = {
     "Wahlberechtigte insgesamt": "eligible",
     "Wahlberechtigte A1": "a1",
@@ -126,9 +131,15 @@ def results(path: Path = WORKBOOK) -> tuple[pd.DataFrame, pd.DataFrame]:
     keys = ["Adresse", *NUMBERS]
     if not first[keys].reset_index(drop=True).equals(second[keys].reset_index(drop=True)):
         raise SystemExit("The first- and second-vote sheets disagree on eligible voters or voters.")
-    frame = second.rename(columns=NUMBERS)
+    parties = list(second.columns[list(second.columns).index("Ungültige Stimmen") + 1:])
+    counts = second[["Gültige Stimmen", *parties]].apply(pd.to_numeric).fillna(0).astype(int)
+    if not counts[parties].sum(axis=1).equals(counts["Gültige Stimmen"]):
+        raise SystemExit("Party votes do not add up to valid votes.")
+    frame = second[[c for c in second.columns if c not in counts.columns]].join(counts)
+    frame = frame.rename(columns={**NUMBERS, "Gültige Stimmen": "valid", **PARTIES})
     for name in NUMBERS.values():
         frame[name] = pd.to_numeric(frame[name]).astype(int)
+    frame["other"] = frame["valid"] - frame[list(PARTIES.values())].sum(axis=1)
     frame["bwb"] = frame["Bezirksnummer"] + frame["Briefwahlbezirk"]
     if set(frame["Wahlbezirksart"]) != {"W", "B"}:
         raise SystemExit(f"Unexpected precinct types: {sorted(set(frame['Wahlbezirksart']))}")
@@ -146,26 +157,37 @@ def results(path: Path = WORKBOOK) -> tuple[pd.DataFrame, pd.DataFrame]:
     for failed, message in problems:
         if failed:
             raise SystemExit(f"Results workbook: {message}.")
-    columns = ["uwb", "bwb", "district", "eligible", "a1", "a2", "a3", "in_person", "b1"]
-    return polling[columns].reset_index(drop=True), postal[["bwb", "voters", "b1"]].reset_index(drop=True)
+    columns = ["uwb", "bwb", "district", "eligible", "a1", "a2", "a3", "in_person", "b1", *VOTES]
+    return polling[columns].reset_index(drop=True), postal[["bwb", "voters", "b1", *VOTES]].reset_index(drop=True)
 
 
-def share_postal(polling: pd.DataFrame, postal: pd.DataFrame, by: str = "a2") -> tuple[pd.Series, int]:
-    """Each postal district's voters shared among its polling precincts in proportion to `by`."""
+def postal_key(polling: pd.DataFrame, by: str = "a2") -> tuple[pd.Series, int]:
+    """Each polling precinct's part of its postal district, in proportion to `by`."""
     key = polling[by].astype(float)
     empty = key.groupby(polling["bwb"]).transform("sum").eq(0)
     key = key.where(~empty, polling["eligible"].astype(float))
     total = key.groupby(polling["bwb"]).transform("sum")
     if total.eq(0).any():
         raise SystemExit("A postal district has neither postal ballots nor eligible voters.")
-    votes = polling["bwb"].map(postal.set_index("bwb")["voters"])
-    return votes * key / total, int(polling.loc[empty, "bwb"].nunique())
+    return key / total, int(polling.loc[empty, "bwb"].nunique())
+
+
+def share_postal(polling: pd.DataFrame, postal: pd.DataFrame, by: str = "a2", column: str = "voters") -> tuple[pd.Series, int]:
+    """Each postal district's `column` shared among its polling precincts in proportion to `by`."""
+    key, fallback = postal_key(polling, by)
+    return polling["bwb"].map(postal.set_index("bwb")[column]) * key, fallback
 
 
 def precinct_table(polling: pd.DataFrame, postal: pd.DataFrame, by: str = "a2") -> tuple[pd.DataFrame, int]:
-    shared, fallback = share_postal(polling, postal, by)
-    table = polling.assign(postal=shared)
+    """Voters, and votes where the results carry them, with each postal district's share added."""
+    key, fallback = postal_key(polling, by)
+    district = postal.set_index("bwb")
+    table = polling.copy()
+    table["postal"] = polling["bwb"].map(district["voters"]) * key
     table["voters"] = table["in_person"] + table["postal"]
+    for name in VOTES:
+        if name in polling and name in postal:
+            table[name] = polling[name] + polling["bwb"].map(district[name]) * key
     table["turnout"] = table["voters"] / table["eligible"]
     return table, fallback
 
@@ -218,7 +240,7 @@ def allocate(precincts: pd.DataFrame, kept: pd.DataFrame) -> pd.DataFrame:
     missing = set(precincts["uwb"]) - set(kept["uwb"])
     if missing:
         raise SystemExit(f"{len(missing)} precincts have no planning area, e.g. {sorted(missing)[:3]}")
-    counts = ["eligible", "in_person", "postal", "voters"]
+    counts = ["eligible", "in_person", "postal", "voters", *[c for c in VOTES if c in precincts]]
     joined = kept.merge(precincts[["uwb", *counts]], on="uwb", how="left", validate="many_to_one")
     joined[counts] = joined[counts].mul(joined["share"], axis=0)
     areas = joined.groupby("plr")[counts].sum()
@@ -299,6 +321,10 @@ def run() -> tuple[dict, dict[str, pd.DataFrame], gpd.GeoDataFrame]:
     table["small"] = table["eligible"].fillna(0).lt(SMALL)
     for name, frame in variants.items():
         table[f"turnout_{name}"] = frame["turnout"]
+    for party in VOTES[1:]:
+        table[f"share_{party}"] = table[party] / table["valid"]
+        for name, frame in variants.items():
+            table[f"share_{party}_{name}"] = frame[party] / frame["valid"]
     table["precincts"] = table["precincts"].fillna(0).astype(int)
     read_ok = table[~table["small"]]
 
@@ -366,6 +392,15 @@ def run() -> tuple[dict, dict[str, pd.DataFrame], gpd.GeoDataFrame]:
             **extremes(read_ok),
         },
         "status": status,
+        "votes": {party: {
+            "name": PARTY_NAMES[party],
+            "berlin_share": round(float(precincts[party].sum() / precincts["valid"].sum()), 4),
+            "area_share": quantiles(read_ok[f"share_{party}"]),
+            "variants_mean_abs_pp": {name: compare(read_ok[f"share_{party}"], read_ok[f"share_{party}_{name}"], read_ok["plr_name"])["mean_abs_pp"]
+                                     for name in VARIANTS},
+            "rank_correlation_with_turnout": round(float(read_ok[f"share_{party}"].rank().corr(read_ok["turnout"].rank())), 3),
+        } for party in VOTES[1:]},
+        "valid_votes": int(precincts["valid"].sum()),
         "variants": {name: compare(read_ok["turnout"], read_ok[f"turnout_{name}"], read_ok["plr_name"]) for name in VARIANTS},
         "inputs_sha256": {str(p.relative_to(ROOT)): sha256(p) for p in (
             WORKBOOK, RAW / "agh2026_uwb.geojson.gz", RAW / "rbs_bloecke.geojson.gz", LOR, EQUITY)},
@@ -392,17 +427,19 @@ def run() -> tuple[dict, dict[str, pd.DataFrame], gpd.GeoDataFrame]:
 ROUND = {"share": 6, "share_area": 6, "share_class": 6, "inhabited_m2": 1, "postal": 3, "voters": 3,
          "eligible": 3, "in_person": 3, "turnout": 4, "eligible_per_resident": 4, "postal_share": 4,
          "from_whole_precincts": 4, "turnout_area": 4, "turnout_class": 4, "turnout_whole": 4,
-         "turnout_postal_by_eligible": 4}
+         "turnout_postal_by_eligible": 4, "valid": 3, **{p: 3 for p in VOTES[1:]},
+         **{f"share_{p}": 4 for p in VOTES[1:]}}
 
 
 def write_tables(tables: dict[str, pd.DataFrame], folder: Path = TABLES) -> None:
     folder.mkdir(parents=True, exist_ok=True)
     order = {
-        "precincts": ["uwb", "bwb", "district", "eligible", "a1", "a2", "a3", "in_person", "b1", "postal", "voters", "turnout"],
+        "precincts": ["uwb", "bwb", "district", "eligible", "a1", "a2", "a3", "in_person", "b1", "postal", "voters", "turnout", *VOTES],
         "crosswalk": ["uwb", "plr_id", "share", "share_area", "share_class", "inhabited_m2"],
         "planning_areas": ["plr_id", "plr_name", "residents_2024", "status_index", "precincts", "eligible", "in_person", "postal",
                            "voters", "turnout", "postal_share", "eligible_per_resident", "from_whole_precincts", "small",
-                           "turnout_area", "turnout_class", "turnout_whole", "turnout_postal_by_eligible"],
+                           "turnout_area", "turnout_class", "turnout_whole", "turnout_postal_by_eligible",
+                           "valid", *[f"share_{p}" for p in VOTES[1:]]],
     }
     for name, frame in tables.items():
         frame = frame[order[name]].copy()
@@ -506,7 +543,17 @@ def extremes_table(r: dict) -> str:
     return rows(["", "Planning area", "Code", "Turnout", "Eligible voters"], body)
 
 
-REPORT_TABLES = {"totals": totals_table, "nesting": nesting_table, "variants": variants_table,
+def votes_table(r: dict) -> str:
+    body = []
+    for v in r["votes"].values():
+        a, m = v["area_share"], v["variants_mean_abs_pp"]
+        body.append([v["name"], pct(v["berlin_share"]), pct(a["median"]), f"{pct(a['p10'])} to {pct(a['p90'])}",
+                     f"{pct(a['min'])} to {pct(a['max'])}", f"{max(m.values()):.2f}", f"{v['rank_correlation_with_turnout']:+.2f}"])
+    return rows(["Second votes", "Berlin", "Median area", "Middle 80% of areas", "Range", "Largest mean change in a variant (pp)",
+                 "Rank correlation with turnout"], body)
+
+
+REPORT_TABLES = {"totals": totals_table, "votes": votes_table, "nesting": nesting_table, "variants": variants_table,
                  "status": status_table, "extremes": extremes_table}
 
 

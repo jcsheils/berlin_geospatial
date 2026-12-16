@@ -181,13 +181,20 @@ def pump_checks(rows: pd.DataFrame) -> dict:
 
 # ---------------------------------------------------------------- all groups together
 
-def adjusted(rows: pd.DataFrame, reps: int = REPS) -> dict:
-    """Rate ratios with every group in one model. Trees without a stated care limit keep their own level."""
-    columns = ["heat", "care", "pump", "status", "density", "residents_per_tree"]
+ADJUSTED_COLUMNS = ["heat", "care", "pump", "status", "density", "residents_per_tree"]
+ADJUSTED_BASE = {"heat": "low", "care": "goes on", "pump": "within 200 m", "status": "medium or high", "density": "5", "residents_per_tree": "5"}
+
+
+def adjusted(rows: pd.DataFrame, reps: int = REPS, columns: list[str] | None = None, base: dict | None = None) -> dict:
+    """Rate ratios with every group in one model. Trees without a stated care limit keep their own level.
+
+    `columns` and `base` add groups to the model (analysis/rq2_votes.py); the defaults are the reach model.
+    """
+    columns = ADJUSTED_COLUMNS if columns is None else columns
+    base = ADJUSTED_BASE if base is None else base
     data = rows.dropna(subset=["density", "residents_per_tree"]).assign(care=lambda d: d["care"].fillna("not stated"))
     keys = ["plr_id", "year", "age", "care", "pump"]
     cell = data.groupby(keys + [c for c in columns if c not in keys] + ["district"])["any_log"].agg(["size", "sum"]).reset_index()
-    base = {"heat": "low", "care": "goes on", "pump": "within 200 m", "status": "medium or high", "density": "5", "residents_per_tree": "5"}
     parts, names = [], []
     for column in columns:
         for level in sorted(set(cell[column]) - {base[column]}):

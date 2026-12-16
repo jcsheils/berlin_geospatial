@@ -204,6 +204,129 @@
    "median_area_turnout": 0.6233
   }
  ],
+ "votes": {
+  "linke": {
+   "name": "Die Linke",
+   "berlin_share": 0.2566,
+   "area_share": {
+    "min": 0.0631,
+    "p10": 0.1271,
+    "p25": 0.1704,
+    "median": 0.229,
+    "p75": 0.3205,
+    "p90": 0.4358,
+    "max": 0.5746
+   },
+   "variants_mean_abs_pp": {
+    "area": 0.156,
+    "class": 0.199,
+    "whole": 0.316,
+    "postal_by_eligible": 0.031
+   },
+   "rank_correlation_with_turnout": -0.194
+  },
+  "cdu": {
+   "name": "CDU",
+   "berlin_share": 0.1877,
+   "area_share": {
+    "min": 0.0446,
+    "p10": 0.0835,
+    "p25": 0.1132,
+    "median": 0.1801,
+    "p75": 0.2467,
+    "p90": 0.3192,
+    "max": 0.5155
+   },
+   "variants_mean_abs_pp": {
+    "area": 0.189,
+    "class": 0.239,
+    "whole": 0.37,
+    "postal_by_eligible": 0.036
+   },
+   "rank_correlation_with_turnout": 0.298
+  },
+  "afd": {
+   "name": "AfD",
+   "berlin_share": 0.1625,
+   "area_share": {
+    "min": 0.0254,
+    "p10": 0.0601,
+    "p25": 0.0846,
+    "median": 0.1505,
+    "p75": 0.2292,
+    "p90": 0.2963,
+    "max": 0.4934
+   },
+   "variants_mean_abs_pp": {
+    "area": 0.148,
+    "class": 0.173,
+    "whole": 0.308,
+    "postal_by_eligible": 0.051
+   },
+   "rank_correlation_with_turnout": -0.432
+  },
+  "gruene": {
+   "name": "Greens",
+   "berlin_share": 0.1429,
+   "area_share": {
+    "min": 0.0241,
+    "p10": 0.0484,
+    "p25": 0.0823,
+    "median": 0.1282,
+    "p75": 0.1881,
+    "p90": 0.2259,
+    "max": 0.3353
+   },
+   "variants_mean_abs_pp": {
+    "area": 0.111,
+    "class": 0.152,
+    "whole": 0.257,
+    "postal_by_eligible": 0.023
+   },
+   "rank_correlation_with_turnout": 0.601
+  },
+  "spd": {
+   "name": "SPD",
+   "berlin_share": 0.1211,
+   "area_share": {
+    "min": 0.057,
+    "p10": 0.0827,
+    "p25": 0.0953,
+    "median": 0.1188,
+    "p75": 0.1497,
+    "p90": 0.1626,
+    "max": 0.196
+   },
+   "variants_mean_abs_pp": {
+    "area": 0.067,
+    "class": 0.092,
+    "whole": 0.161,
+    "postal_by_eligible": 0.018
+   },
+   "rank_correlation_with_turnout": 0.101
+  },
+  "other": {
+   "name": "Other parties",
+   "berlin_share": 0.1292,
+   "area_share": {
+    "min": 0.0712,
+    "p10": 0.1012,
+    "p25": 0.1141,
+    "median": 0.131,
+    "p75": 0.1464,
+    "p90": 0.1599,
+    "max": 0.188
+   },
+   "variants_mean_abs_pp": {
+    "area": 0.066,
+    "class": 0.093,
+    "whole": 0.153,
+    "postal_by_eligible": 0.014
+   },
+   "rank_correlation_with_turnout": -0.378
+  }
+ },
+ "valid_votes": 1825672,
  "variants": {
   "area": {
    "mean_abs_pp": 0.238,

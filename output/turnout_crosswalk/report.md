@@ -1,6 +1,6 @@
 # Turnout by planning area: a crosswalk from the 2026 election precincts, 16 December 2026
 
-**Question.** How many eligible voters in each of the 542 planning areas voted in the state election of 20 September 2026? The November design adds turnout to the [RQ2 reach comparison](../rq2_reach/report.md). Turnout is counted by polling precinct and, for postal votes, by postal district, and neither nests in planning areas. This run builds the crosswalk that carries the counts over; it reads no watering.
+**Question.** How many eligible voters in each of the 542 planning areas voted in the state election of 20 September 2026, and for whom? The November design adds turnout to the [RQ2 reach comparison](../rq2_reach/report.md). Turnout is counted by polling precinct and, for postal votes, by postal district, and neither nests in planning areas. This run builds the crosswalk that carries the counts over; it reads no watering.
 
 **Answer.**
 
@@ -9,8 +9,9 @@
 3. **Precincts often cross planning-area boundaries.** Only 72.7% of precincts lie at least 99% in one area. The median area takes 73% of its eligible voters from such whole precincts; the rest come from precincts split by residents.
 4. **The result barely depends on how precincts are split.** Splitting by inhabited area alone or by the blocks' resident classes moves area turnout by 0.24–0.28 points on average. Sharing postal votes by eligible voters instead of postal ballots moves it most, by 0.55 points on average and by more than one point in 90 areas. The ranking of areas stays almost the same in every variant (rank correlation at least 0.990).
 5. **It reproduces the expected social gradient.** Turnout is 82.5% in high-status areas and 61.8% in very-low-status areas (MSS 2025). This is a plausibility check, not a finding of the thesis.
+6. **Party second votes come through the same way.** The five parties above 5% citywide (Die Linke 25.7%, CDU 18.8%, AfD 16.2%, Greens 14.3%, SPD 12.1%) differ widely between areas: across the middle 80% of areas, Die Linke wins 12.7% to 43.6% and the Greens 4.8% to 22.6%, while SPD stays between 8.3% and 16.3%. The splitting choices move their shares by at most 0.37 points on average.
 
-**What this changes.** Turnout can now join density and social status in the reach comparison, as fifths of planning areas, with inference at area level. That comparison has not been run.
+**What this changes.** Turnout and vote shares join density and social status in the reach comparison, as fifths of planning areas, with inference at area level ([turnout and votes in the reach comparison](../rq2_votes/report.md)).
 
 Descriptive: no test, no watering read. Numbers: [`result.json`](result.json). Tables: [`data/processed/turnout_2026/`](../../data/processed/turnout_2026/). Definitions: [`analysis/turnout_crosswalk.py`](../../analysis/turnout_crosswalk.py). Inputs: [election files](../../data/raw/elections_2026/README.md).
 
@@ -21,6 +22,7 @@ Descriptive: no test, no watering read. Numbers: [`result.json`](result.json). T
 - **Postal votes.** Postal voters are counted only by postal district: 1,572 districts, each covering one to four polling precincts. Each district's votes go to its precincts in proportion to the voters there who were issued a postal ballot (A2). Every district had such voters.
 - **Splitting precincts.** The 12,766 inhabited statistical blocks are cut along precinct boundaries. Each piece weighs its area times its planning area's residents per inhabited m², from the residents on 31 December 2024. A precinct's eligible voters and voters go to planning areas in proportion to these weights.
 - **Boundary slivers.** 682 links that carry less than 0.1% of a precinct's weight are boundary noise and are dropped; this moves 78 eligible voters.
+- **Votes.** Second votes are shared out and carried over the same way, with postal votes by the same key, for Die Linke, CDU, AfD, the Greens, SPD and all other parties together. Shares are of valid votes.
 - **Turnout.** Turnout is allocated voters over allocated eligible voters. Areas with fewer than 300 allocated eligible voters are small and are left out of the summaries.
 
 <!-- table totals -->
@@ -62,6 +64,21 @@ Each variant changes one choice; the table compares area turnout with the main v
 | Each precinct wholly to its main planning area | 0.47 | 1.08 | 8.3 (Britzer Garten) | 66 | 0.994 |
 | Postal votes shared by eligible voters, not postal ballots | 0.55 | 1.33 | 6.7 (Graetschelsteig) | 90 | 0.990 |
 <!-- end variants -->
+
+## Second votes
+
+Second votes (party list votes) decide the seats in the state parliament. The table gives each party's share of valid votes, across the 536 summarised areas; the largest mean change is the largest of the four variants above. The first votes and the district-assembly votes are not used.
+
+<!-- table votes -->
+| Second votes | Berlin | Median area | Middle 80% of areas | Range | Largest mean change in a variant (pp) | Rank correlation with turnout |
+| --- | --- | --- | --- | --- | --- | --- |
+| Die Linke | 25.7% | 22.9% | 12.7% to 43.6% | 6.3% to 57.5% | 0.32 | -0.19 |
+| CDU | 18.8% | 18.0% | 8.3% to 31.9% | 4.5% to 51.5% | 0.37 | +0.30 |
+| AfD | 16.2% | 15.0% | 6.0% to 29.6% | 2.5% to 49.3% | 0.31 | -0.43 |
+| Greens | 14.3% | 12.8% | 4.8% to 22.6% | 2.4% to 33.5% | 0.26 | +0.60 |
+| SPD | 12.1% | 11.9% | 8.3% to 16.3% | 5.7% to 19.6% | 0.16 | +0.10 |
+| Other parties | 12.9% | 13.1% | 10.1% to 16.0% | 7.1% to 18.8% | 0.15 | -0.38 |
+<!-- end votes -->
 
 ## Checks
 
