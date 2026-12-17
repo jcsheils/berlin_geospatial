@@ -1,0 +1,169 @@
+{
+ "stage": "exploratory; seasons 2020-2025 all inspected before; appeals coded from press releases before any log was tabulated against them",
+ "appeals": {
+  "screened": 40,
+  "by_category": {
+   "appeal_explicit": 16,
+   "appeal_soft": 6,
+   "event": 2,
+   "not_appeal": 16
+  },
+  "district_usable": 16,
+  "district_explicit_usable": 10,
+  "citywide_usable": [
+   "2025-06-18"
+  ],
+  "before_first_log": [
+   "2020-04-20 Lichtenberg",
+   "2020-04-24 Friedrichshain-Kreuzberg",
+   "2020-04-24 Marzahn-Hellersdorf",
+   "2020-04-24 Pankow",
+   "2020-04-27 Steglitz-Zehlendorf"
+  ],
+  "first_panel_day": "2020-05-18"
+ },
+ "days_without_weather_left_out_of_M": [
+  "2023-06-16",
+  "2023-06-17",
+  "2023-06-18",
+  "2023-06-19",
+  "2023-06-20",
+  "2023-06-21",
+  "2023-06-22"
+ ],
+ "windows": {
+  "post": [
+   0,
+   6
+  ],
+  "pre": [
+   -14,
+   -1
+  ],
+  "lead_post": [
+   -7,
+   -1
+  ],
+  "lead_pre": [
+   -21,
+   -8
+  ],
+  "span": 20,
+  "exclude": 21,
+  "reps": 2000,
+  "seed": 42,
+  "power_z": 2.8
+ },
+ "M_model": {
+  "rows": 149292,
+  "converged": true,
+  "region_days": {
+   "appeal_window": 1129,
+   "appeal_lead": 1184,
+   "senate_window": 1001
+  },
+  "appeal_window": {
+   "se_log": 0.1394419865877662,
+   "detectable_rate_ratio": 1.4776272066237892
+  },
+  "appeal_lead": {
+   "se_log": 0.1471513903974467,
+   "detectable_rate_ratio": 1.5098705114042892
+  },
+  "senate_window": {
+   "se_log": 0.23914991705952338,
+   "detectable_rate_ratio": 1.9534943978655912
+  }
+ },
+ "W_same_days": {
+  "appeals": 15,
+  "dropped": [
+   "2023-04-17 Charlottenburg-Wilmersdorf: no district log before"
+  ],
+  "placebo_dates_per_appeal": [
+   73,
+   120,
+   120,
+   137,
+   120,
+   80,
+   120,
+   120,
+   137,
+   120,
+   120,
+   120,
+   120,
+   120,
+   120
+  ],
+  "placebo": {
+   "mean_log": -0.02471051415246476,
+   "sd_log": 0.13819757762769566,
+   "ratio_q025": 0.7458820203858295,
+   "ratio_q975": 1.2813698911845324
+  },
+  "detectable_rate_ratio": 1.4724876028007186
+ },
+ "W_explicit_only": {
+  "appeals": 10,
+  "dropped": [],
+  "placebo_dates_per_appeal": [
+   120,
+   120,
+   120,
+   120,
+   120,
+   137,
+   120,
+   120,
+   120,
+   120
+  ],
+  "placebo": {
+   "mean_log": 0.011146389134117845,
+   "sd_log": 0.1801906987590161,
+   "ratio_q025": 0.6896749351861643,
+   "ratio_q975": 1.415609946920118
+  },
+  "detectable_rate_ratio": 1.6562134730890705
+ },
+ "W_lead": {
+  "appeals": 13,
+  "dropped": [
+   "2022-04-19 Charlottenburg-Wilmersdorf: a window leaves the panel",
+   "2023-04-17 Charlottenburg-Wilmersdorf: a window leaves the panel",
+   "2024-04-19 Friedrichshain-Kreuzberg: a window leaves the panel"
+  ],
+  "placebo_dates_per_appeal": [
+   76,
+   120,
+   120,
+   120,
+   80,
+   120,
+   120,
+   120,
+   125,
+   119,
+   119,
+   119,
+   119
+  ],
+  "placebo": {
+   "mean_log": -0.019188145513611525,
+   "sd_log": 0.17996694592742027,
+   "ratio_q025": 0.6953713402100099,
+   "ratio_q975": 1.395419701602542
+  },
+  "detectable_rate_ratio": 1.655176167191058
+ },
+ "inputs_sha256": {
+  "data/processed/rq1/lor_day_recorded_watering_apr_sep_2020_2025.csv.gz": "91d0b52cb0c8a6452e62761383256b74af3b83d3eb9b786d29f988b6ce2474f1",
+  "output/rq1_daily/tables/daily_weather_features.csv": "6cef1e9bd0ea8f64d3737f5f324db76499c32c0892246f13afffc6471d73438d",
+  "data/processed/foundation/recorded_tree_lor_crosswalk_2020_2025.csv": "554ab34a08cd3ee9a57bdc297435c83be2a28344f2b60c8004f46148c9bf506c",
+  "data/giessdenkiez_bew\u00e4sserungsdaten (1).csv": "ba529100146dea90ee33700780da54ca296f9f23ab7b328f6f1a53fc4c136030",
+  "data/raw/watering_appeals/press_releases_2020_2025.csv": "639c267706fa0f8431a554e90e98a8950c1ebfad8d9707d727cd856f11b494ac",
+  "inventory": "68419dfc94880474c0a47139526f4bd8073d8ed7f2afa8bd35c4098743a241c0"
+ }
+}

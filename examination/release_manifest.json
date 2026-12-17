@@ -21,8 +21,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 7629,
-      "sha256": "57ba806916acfb991317e497a7f87ba84456a4f30ca469d8fd32ad3bfa88a130"
+      "bytes": 7939,
+      "sha256": "3adfb7b7b4ad7619c29c39aa5afebf84cbbc6d5c044d2ab70288a6aec0b7c3fd"
     },
     {
       "path": "analysis/build_equity_notebook.py",
@@ -76,8 +76,8 @@
     },
     {
       "path": "data/README.md",
-      "bytes": 5669,
-      "sha256": "718b74c90181e23f856e494ce6525c2bcf0aefe9de4f8823fe68da50ddaa3f40"
+      "bytes": 6088,
+      "sha256": "a10ea09c818f37e407a28cce8d8486e99c99d7f64363e7ba6779862cc7d78e75"
     },
     {
       "path": "data/giessdenkiez_bewässerungsdaten (1).csv",
@@ -211,8 +211,8 @@
     },
     {
       "path": "docs/analysis_plan.md",
-      "bytes": 14830,
-      "sha256": "7c5f7b3080c501e445c26c29c79ade361fba24bcd28a4542ec0439a29eed0574"
+      "bytes": 15503,
+      "sha256": "35f256455553c9c4ce52aac11b3b68bfd9de30f900b64ea3f35bae98b2795efa"
     },
     {
       "path": "docs/proposal/Proposal_Refined_October_2026.pdf",
@@ -341,8 +341,8 @@
     },
     {
       "path": "examination/reproducibility.md",
-      "bytes": 13142,
-      "sha256": "07ab130802a79366d96426c802bb22aa1ac28509c153e6ca298cbdcfcb303259"
+      "bytes": 13505,
+      "sha256": "7cbe75ac8f7af49a8dffc4a892003cbc7da2e1e3c808022c8cdfde37adeb8dc2"
     },
     {
       "path": "examination/results/Berlin_watering_monthly_exploration.xlsx",

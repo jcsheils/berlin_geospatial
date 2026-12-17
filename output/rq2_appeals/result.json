@@ -1,0 +1,775 @@
+{
+ "stage": "exploratory; seasons 2020-2025 all inspected before; appeals coded from press releases before any log was tabulated against them",
+ "appeals": {
+  "screened": 40,
+  "by_category": {
+   "appeal_explicit": 16,
+   "appeal_soft": 6,
+   "event": 2,
+   "not_appeal": 16
+  },
+  "district_usable": 16,
+  "district_explicit_usable": 10,
+  "citywide_usable": [
+   "2025-06-18"
+  ],
+  "before_first_log": [
+   "2020-04-20 Lichtenberg",
+   "2020-04-24 Friedrichshain-Kreuzberg",
+   "2020-04-24 Marzahn-Hellersdorf",
+   "2020-04-24 Pankow",
+   "2020-04-27 Steglitz-Zehlendorf"
+  ],
+  "first_panel_day": "2020-05-18"
+ },
+ "days_without_weather_left_out_of_M": [
+  "2023-06-16",
+  "2023-06-17",
+  "2023-06-18",
+  "2023-06-19",
+  "2023-06-20",
+  "2023-06-21",
+  "2023-06-22"
+ ],
+ "windows": {
+  "post": [
+   0,
+   6
+  ],
+  "pre": [
+   -14,
+   -1
+  ],
+  "lead_post": [
+   -7,
+   -1
+  ],
+  "lead_pre": [
+   -21,
+   -8
+  ],
+  "span": 20,
+  "exclude": 21,
+  "reps": 2000,
+  "seed": 42,
+  "power_z": 2.8
+ },
+ "M_model": {
+  "rows": 149292,
+  "converged": true,
+  "region_days": {
+   "appeal_window": 1129,
+   "appeal_lead": 1184,
+   "senate_window": 1001
+  },
+  "appeal_window": {
+   "se_log": 0.1394419865877662,
+   "detectable_rate_ratio": 1.4776272066237892,
+   "log": 0.18071518730389236,
+   "se": 0.1394419865877662,
+   "ratio": 1.1980739040369988,
+   "ci95": [
+    0.9115707336557173,
+    1.5746239173103724
+   ],
+   "p": 0.1949795055485528
+  },
+  "appeal_lead": {
+   "se_log": 0.1471513903974467,
+   "detectable_rate_ratio": 1.5098705114042892,
+   "log": 0.10316811673457654,
+   "se": 0.1471513903974467,
+   "ratio": 1.1086777806976624,
+   "ci95": [
+    0.8309020916411922,
+    1.4793155941933578
+   ],
+   "p": 0.4832394359755851
+  },
+  "senate_window": {
+   "se_log": 0.23914991705952338,
+   "detectable_rate_ratio": 1.9534943978655912,
+   "log": 0.46712019336766347,
+   "se": 0.23914991705952338,
+   "ratio": 1.5953931475687355,
+   "ci95": [
+    0.998396252707306,
+    2.5493678370760686
+   ],
+   "p": 0.05078967301662814
+  }
+ },
+ "W_same_days": {
+  "appeals": 15,
+  "dropped": [
+   "2023-04-17 Charlottenburg-Wilmersdorf: no district log before"
+  ],
+  "placebo_dates_per_appeal": [
+   73,
+   120,
+   120,
+   137,
+   120,
+   80,
+   120,
+   120,
+   137,
+   120,
+   120,
+   120,
+   120,
+   120,
+   120
+  ],
+  "placebo": {
+   "mean_log": -0.02471051415246476,
+   "sd_log": 0.13819757762769566,
+   "ratio_q025": 0.7458820203858295,
+   "ratio_q975": 1.2813698911845324
+  },
+  "detectable_rate_ratio": 1.4724876028007186,
+  "rate_ratio": 1.0007536260149439,
+  "ci95_bootstrap_over_appeals": [
+   0.7256999419032671,
+   1.2779771970036644
+  ],
+  "rate_ratio_against_placebo_mean": 1.0257908297591867,
+  "p": 0.862568715642179,
+  "by_appeal": [
+   {
+    "date": "2020-06-26",
+    "district": "Friedrichshain-Kreuzberg",
+    "category": "appeal_soft",
+    "district_logs_per_day_before": 10.214285714285714,
+    "district_logs_per_day_after": 18.428571428571427,
+    "rest_logs_per_day_before": 93.28571428571429,
+    "rest_logs_per_day_after": 85.14285714285714,
+    "ratio": 1.976744731778289
+   },
+   {
+    "date": "2021-06-09",
+    "district": "Tempelhof-Sch\u00f6neberg",
+    "category": "appeal_explicit",
+    "district_logs_per_day_before": 6.857142857142857,
+    "district_logs_per_day_after": 10.714285714285714,
+    "rest_logs_per_day_before": 22.428571428571427,
+    "rest_logs_per_day_after": 54.42857142857143,
+    "ratio": 0.6438648293963255
+   },
+   {
+    "date": "2021-06-21",
+    "district": "Friedrichshain-Kreuzberg",
+    "category": "appeal_explicit",
+    "district_logs_per_day_before": 16.142857142857142,
+    "district_logs_per_day_after": 26.285714285714285,
+    "rest_logs_per_day_before": 98.71428571428571,
+    "rest_logs_per_day_after": 124.0,
+    "ratio": 1.2962766608213367
+   },
+   {
+    "date": "2022-04-19",
+    "district": "Charlottenburg-Wilmersdorf",
+    "category": "appeal_soft",
+    "district_logs_per_day_before": 1.7142857142857142,
+    "district_logs_per_day_after": 10.142857142857142,
+    "rest_logs_per_day_before": 16.5,
+    "rest_logs_per_day_after": 61.285714285714285,
+    "ratio": 1.5929487179487178
+   },
+   {
+    "date": "2022-06-22",
+    "district": "Mitte",
+    "category": "appeal_explicit",
+    "district_logs_per_day_before": 18.071428571428573,
+    "district_logs_per_day_after": 17.714285714285715,
+    "rest_logs_per_day_before": 107.0,
+    "rest_logs_per_day_after": 131.42857142857142,
+    "ratio": 0.7980409004983674
+   },
+   {
+    "date": "2022-07-14",
+    "district": "Marzahn-Hellersdorf",
+    "category": "appeal_soft",
+    "district_logs_per_day_before": 1.3571428571428572,
+    "district_logs_per_day_after": 1.8571428571428572,
+    "rest_logs_per_day_before": 100.64285714285714,
+    "rest_logs_per_day_after": 177.14285714285714,
+    "ratio": 0.7774617996604414
+   },
+   {
+    "date": "2023-06-14",
+    "district": "Tempelhof-Sch\u00f6neberg",
+    "category": "appeal_explicit",
+    "district_logs_per_day_before": 12.857142857142858,
+    "district_logs_per_day_after": 6.285714285714286,
+    "rest_logs_per_day_before": 92.92857142857143,
+    "rest_logs_per_day_after": 35.42857142857143,
+    "ratio": 1.282347670250896
+   },
+   {
+    "date": "2023-06-28",
+    "district": "Mitte",
+    "category": "appeal_explicit",
+    "district_logs_per_day_before": 9.357142857142858,
+    "district_logs_per_day_after": 1.7142857142857142,
+    "rest_logs_per_day_before": 23.428571428571427,
+    "rest_logs_per_day_after": 22.571428571428573,
+    "ratio": 0.19016330080200985
+   },
+   {
+    "date": "2024-04-19",
+    "district": "Friedrichshain-Kreuzberg",
+    "category": "appeal_explicit",
+    "district_logs_per_day_before": 1.5,
+    "district_logs_per_day_after": 1.4285714285714286,
+    "rest_logs_per_day_before": 4.285714285714286,
+    "rest_logs_per_day_after": 3.142857142857143,
+    "ratio": 1.2987012987012987
+   },
+   {
+    "date": "2024-05-16",
+    "district": "Charlottenburg-Wilmersdorf",
+    "category": "appeal_soft",
+    "district_logs_per_day_before": 5.5,
+    "district_logs_per_day_after": 3.2857142857142856,
+    "rest_logs_per_day_before": 20.857142857142858,
+    "rest_logs_per_day_after": 19.714285714285715,
+    "ratio": 0.6320346320346321
+   },
+   {
+    "date": "2025-05-07",
+    "district": "Friedrichshain-Kreuzberg",
+    "category": "appeal_soft",
+    "district_logs_per_day_before": 1.7857142857142858,
+    "district_logs_per_day_after": 3.0,
+    "rest_logs_per_day_before": 12.714285714285714,
+    "rest_logs_per_day_after": 20.857142857142858,
+    "ratio": 1.0241095890410958
+   },
+   {
+    "date": "2025-05-23",
+    "district": "Tempelhof-Sch\u00f6neberg",
+    "category": "appeal_explicit",
+    "district_logs_per_day_before": 9.5,
+    "district_logs_per_day_after": 0.5714285714285714,
+    "rest_logs_per_day_before": 18.428571428571427,
+    "rest_logs_per_day_after": 8.285714285714286,
+    "ratio": 0.13378273269380347
+   },
+   {
+    "date": "2025-06-30",
+    "district": "Reinickendorf",
+    "category": "appeal_explicit",
+    "district_logs_per_day_before": 2.7857142857142856,
+    "district_logs_per_day_after": 6.142857142857143,
+    "rest_logs_per_day_before": 52.214285714285715,
+    "rest_logs_per_day_after": 106.0,
+    "ratio": 1.086218812633907
+   },
+   {
+    "date": "2025-07-01",
+    "district": "Lichtenberg",
+    "category": "appeal_explicit",
+    "district_logs_per_day_before": 1.7857142857142858,
+    "district_logs_per_day_after": 2.5714285714285716,
+    "rest_logs_per_day_before": 57.0,
+    "rest_logs_per_day_after": 97.42857142857143,
+    "ratio": 0.8424633431085043
+   },
+   {
+    "date": "2025-07-04",
+    "district": "Steglitz-Zehlendorf",
+    "category": "appeal_explicit",
+    "district_logs_per_day_before": 11.071428571428571,
+    "district_logs_per_day_after": 9.857142857142858,
+    "rest_logs_per_day_before": 74.71428571428571,
+    "rest_logs_per_day_after": 56.857142857142854,
+    "ratio": 1.1699465067271844
+   }
+  ]
+ },
+ "W_explicit_only": {
+  "appeals": 10,
+  "dropped": [],
+  "placebo_dates_per_appeal": [
+   120,
+   120,
+   120,
+   120,
+   120,
+   137,
+   120,
+   120,
+   120,
+   120
+  ],
+  "placebo": {
+   "mean_log": 0.011146389134117845,
+   "sd_log": 0.1801906987590161,
+   "ratio_q025": 0.6896749351861643,
+   "ratio_q975": 1.415609946920118
+  },
+  "detectable_rate_ratio": 1.6562134730890705,
+  "rate_ratio": 0.892966337259128,
+  "ci95_bootstrap_over_appeals": [
+   0.597391746795245,
+   1.1296132005856236
+  ],
+  "rate_ratio_against_placebo_mean": 0.8830682534071095,
+  "p": 0.4892553723138431,
+  "by_appeal": [
+   {
+    "date": "2021-06-09",
+    "district": "Tempelhof-Sch\u00f6neberg",
+    "category": "appeal_explicit",
+    "district_logs_per_day_before": 6.857142857142857,
+    "district_logs_per_day_after": 10.714285714285714,
+    "rest_logs_per_day_before": 22.428571428571427,
+    "rest_logs_per_day_after": 54.42857142857143,
+    "ratio": 0.6438648293963255
+   },
+   {
+    "date": "2021-06-21",
+    "district": "Friedrichshain-Kreuzberg",
+    "category": "appeal_explicit",
+    "district_logs_per_day_before": 16.142857142857142,
+    "district_logs_per_day_after": 26.285714285714285,
+    "rest_logs_per_day_before": 98.71428571428571,
+    "rest_logs_per_day_after": 124.0,
+    "ratio": 1.2962766608213367
+   },
+   {
+    "date": "2022-06-22",
+    "district": "Mitte",
+    "category": "appeal_explicit",
+    "district_logs_per_day_before": 18.071428571428573,
+    "district_logs_per_day_after": 17.714285714285715,
+    "rest_logs_per_day_before": 107.0,
+    "rest_logs_per_day_after": 131.42857142857142,
+    "ratio": 0.7980409004983674
+   },
+   {
+    "date": "2023-06-14",
+    "district": "Tempelhof-Sch\u00f6neberg",
+    "category": "appeal_explicit",
+    "district_logs_per_day_before": 12.857142857142858,
+    "district_logs_per_day_after": 6.285714285714286,
+    "rest_logs_per_day_before": 92.92857142857143,
+    "rest_logs_per_day_after": 35.42857142857143,
+    "ratio": 1.282347670250896
+   },
+   {
+    "date": "2023-06-28",
+    "district": "Mitte",
+    "category": "appeal_explicit",
+    "district_logs_per_day_before": 9.357142857142858,
+    "district_logs_per_day_after": 1.7142857142857142,
+    "rest_logs_per_day_before": 23.428571428571427,
+    "rest_logs_per_day_after": 22.571428571428573,
+    "ratio": 0.19016330080200985
+   },
+   {
+    "date": "2024-04-19",
+    "district": "Friedrichshain-Kreuzberg",
+    "category": "appeal_explicit",
+    "district_logs_per_day_before": 1.5,
+    "district_logs_per_day_after": 1.4285714285714286,
+    "rest_logs_per_day_before": 4.285714285714286,
+    "rest_logs_per_day_after": 3.142857142857143,
+    "ratio": 1.2987012987012987
+   },
+   {
+    "date": "2025-05-23",
+    "district": "Tempelhof-Sch\u00f6neberg",
+    "category": "appeal_explicit",
+    "district_logs_per_day_before": 9.5,
+    "district_logs_per_day_after": 0.5714285714285714,
+    "rest_logs_per_day_before": 18.428571428571427,
+    "rest_logs_per_day_after": 8.285714285714286,
+    "ratio": 0.13378273269380347
+   },
+   {
+    "date": "2025-06-30",
+    "district": "Reinickendorf",
+    "category": "appeal_explicit",
+    "district_logs_per_day_before": 2.7857142857142856,
+    "district_logs_per_day_after": 6.142857142857143,
+    "rest_logs_per_day_before": 52.214285714285715,
+    "rest_logs_per_day_after": 106.0,
+    "ratio": 1.086218812633907
+   },
+   {
+    "date": "2025-07-01",
+    "district": "Lichtenberg",
+    "category": "appeal_explicit",
+    "district_logs_per_day_before": 1.7857142857142858,
+    "district_logs_per_day_after": 2.5714285714285716,
+    "rest_logs_per_day_before": 57.0,
+    "rest_logs_per_day_after": 97.42857142857143,
+    "ratio": 0.8424633431085043
+   },
+   {
+    "date": "2025-07-04",
+    "district": "Steglitz-Zehlendorf",
+    "category": "appeal_explicit",
+    "district_logs_per_day_before": 11.071428571428571,
+    "district_logs_per_day_after": 9.857142857142858,
+    "rest_logs_per_day_before": 74.71428571428571,
+    "rest_logs_per_day_after": 56.857142857142854,
+    "ratio": 1.1699465067271844
+   }
+  ]
+ },
+ "W_lead": {
+  "appeals": 13,
+  "dropped": [
+   "2022-04-19 Charlottenburg-Wilmersdorf: a window leaves the panel",
+   "2023-04-17 Charlottenburg-Wilmersdorf: a window leaves the panel",
+   "2024-04-19 Friedrichshain-Kreuzberg: a window leaves the panel"
+  ],
+  "placebo_dates_per_appeal": [
+   76,
+   120,
+   120,
+   120,
+   80,
+   120,
+   120,
+   120,
+   125,
+   119,
+   119,
+   119,
+   119
+  ],
+  "placebo": {
+   "mean_log": -0.019188145513611525,
+   "sd_log": 0.17996694592742027,
+   "ratio_q025": 0.6953713402100099,
+   "ratio_q975": 1.395419701602542
+  },
+  "detectable_rate_ratio": 1.655176167191058,
+  "rate_ratio": 1.01319389716276,
+  "ci95_bootstrap_over_appeals": [
+   0.8215740251444578,
+   1.26513107636796
+  ],
+  "rate_ratio_against_placebo_mean": 1.032822929200757,
+  "p": 0.8630684657671165,
+  "by_appeal": [
+   {
+    "date": "2020-06-26",
+    "district": "Friedrichshain-Kreuzberg",
+    "category": "appeal_soft",
+    "district_logs_per_day_before": 12.571428571428571,
+    "district_logs_per_day_after": 10.857142857142858,
+    "rest_logs_per_day_before": 74.71428571428571,
+    "rest_logs_per_day_after": 108.42857142857143,
+    "ratio": 0.5951012097257157
+   },
+   {
+    "date": "2021-06-09",
+    "district": "Tempelhof-Sch\u00f6neberg",
+    "category": "appeal_explicit",
+    "district_logs_per_day_before": 4.214285714285714,
+    "district_logs_per_day_after": 13.714285714285714,
+    "rest_logs_per_day_before": 8.642857142857142,
+    "rest_logs_per_day_after": 35.142857142857146,
+    "ratio": 0.8003307151715585
+   },
+   {
+    "date": "2021-06-21",
+    "district": "Friedrichshain-Kreuzberg",
+    "category": "appeal_explicit",
+    "district_logs_per_day_before": 4.642857142857143,
+    "district_logs_per_day_after": 24.428571428571427,
+    "rest_logs_per_day_before": 38.5,
+    "rest_logs_per_day_after": 149.28571428571428,
+    "ratio": 1.356923076923077
+   },
+   {
+    "date": "2022-06-22",
+    "district": "Mitte",
+    "category": "appeal_explicit",
+    "district_logs_per_day_before": 12.571428571428571,
+    "district_logs_per_day_after": 22.857142857142858,
+    "rest_logs_per_day_before": 70.42857142857143,
+    "rest_logs_per_day_after": 129.85714285714286,
+    "ratio": 0.9860986098609861
+   },
+   {
+    "date": "2022-07-14",
+    "district": "Marzahn-Hellersdorf",
+    "category": "appeal_soft",
+    "district_logs_per_day_before": 1.4285714285714286,
+    "district_logs_per_day_after": 0.7142857142857143,
+    "rest_logs_per_day_before": 140.71428571428572,
+    "rest_logs_per_day_after": 64.57142857142857,
+    "ratio": 1.0896017699115044
+   },
+   {
+    "date": "2023-06-14",
+    "district": "Tempelhof-Sch\u00f6neberg",
+    "category": "appeal_explicit",
+    "district_logs_per_day_before": 7.142857142857143,
+    "district_logs_per_day_after": 16.714285714285715,
+    "rest_logs_per_day_before": 51.57142857142857,
+    "rest_logs_per_day_after": 119.57142857142857,
+    "ratio": 1.009247311827957
+   },
+   {
+    "date": "2023-06-28",
+    "district": "Mitte",
+    "category": "appeal_explicit",
+    "district_logs_per_day_before": 20.142857142857142,
+    "district_logs_per_day_after": 6.857142857142857,
+    "rest_logs_per_day_before": 77.5,
+    "rest_logs_per_day_after": 11.428571428571429,
+    "ratio": 2.3085106382978724
+   },
+   {
+    "date": "2024-05-16",
+    "district": "Charlottenburg-Wilmersdorf",
+    "category": "appeal_soft",
+    "district_logs_per_day_before": 2.9285714285714284,
+    "district_logs_per_day_after": 7.571428571428571,
+    "rest_logs_per_day_before": 12.142857142857142,
+    "rest_logs_per_day_after": 26.428571428571427,
+    "ratio": 1.1878707976268952
+   },
+   {
+    "date": "2025-05-07",
+    "district": "Friedrichshain-Kreuzberg",
+    "category": "appeal_soft",
+    "district_logs_per_day_before": 1.3571428571428572,
+    "district_logs_per_day_after": 1.7142857142857142,
+    "rest_logs_per_day_before": 11.5,
+    "rest_logs_per_day_after": 11.285714285714286,
+    "ratio": 1.2871419053964024
+   },
+   {
+    "date": "2025-05-23",
+    "district": "Tempelhof-Sch\u00f6neberg",
+    "category": "appeal_explicit",
+    "district_logs_per_day_before": 5.357142857142857,
+    "district_logs_per_day_after": 9.142857142857142,
+    "rest_logs_per_day_before": 17.0,
+    "rest_logs_per_day_after": 13.857142857142858,
+    "ratio": 2.093745704467354
+   },
+   {
+    "date": "2025-06-30",
+    "district": "Reinickendorf",
+    "category": "appeal_explicit",
+    "district_logs_per_day_before": 2.857142857142857,
+    "district_logs_per_day_after": 1.4285714285714286,
+    "rest_logs_per_day_before": 41.142857142857146,
+    "rest_logs_per_day_after": 43.714285714285715,
+    "ratio": 0.47058823529411764
+   },
+   {
+    "date": "2025-07-01",
+    "district": "Lichtenberg",
+    "category": "appeal_explicit",
+    "district_logs_per_day_before": 1.6428571428571428,
+    "district_logs_per_day_after": 0.5714285714285714,
+    "rest_logs_per_day_before": 44.857142857142854,
+    "rest_logs_per_day_after": 48.285714285714285,
+    "ratio": 0.3231283766400823
+   },
+   {
+    "date": "2025-07-04",
+    "district": "Steglitz-Zehlendorf",
+    "category": "appeal_explicit",
+    "district_logs_per_day_before": 7.642857142857143,
+    "district_logs_per_day_after": 12.142857142857142,
+    "rest_logs_per_day_before": 48.714285714285715,
+    "rest_logs_per_day_after": 88.14285714285714,
+    "ratio": 0.8780805525682001
+   }
+  ]
+ },
+ "W_profile": {
+  "-14": {
+   "appeals": 15,
+   "ratio": 0.6029247165154477,
+   "placebo_q025": 0.6000754029001466,
+   "placebo_q975": 1.587734248237589
+  },
+  "-13": {
+   "appeals": 15,
+   "ratio": 0.9010954775988795,
+   "placebo_q025": 0.5806878947146229,
+   "placebo_q975": 1.580951579944146
+  },
+  "-12": {
+   "appeals": 15,
+   "ratio": 0.7478988643033262,
+   "placebo_q025": 0.5859205974660154,
+   "placebo_q975": 1.6077935725338683
+  },
+  "-11": {
+   "appeals": 15,
+   "ratio": 1.1178903622498726,
+   "placebo_q025": 0.6249976800477544,
+   "placebo_q975": 1.6723611667666818
+  },
+  "-10": {
+   "appeals": 15,
+   "ratio": 0.8808111043935439,
+   "placebo_q025": 0.5836926399711782,
+   "placebo_q975": 1.6423774500380575
+  },
+  "-9": {
+   "appeals": 15,
+   "ratio": 1.6635235435941433,
+   "placebo_q025": 0.5809408890827514,
+   "placebo_q975": 1.6572212856830568
+  },
+  "-8": {
+   "appeals": 15,
+   "ratio": 0.8500509690695369,
+   "placebo_q025": 0.5847228314337182,
+   "placebo_q975": 1.66918141456817
+  },
+  "-7": {
+   "appeals": 15,
+   "ratio": 0.6893269950572346,
+   "placebo_q025": 0.5992424384870186,
+   "placebo_q975": 1.6191609439366172
+  },
+  "-6": {
+   "appeals": 15,
+   "ratio": 0.8820969632407304,
+   "placebo_q025": 0.618681537852302,
+   "placebo_q975": 1.624537314540713
+  },
+  "-5": {
+   "appeals": 15,
+   "ratio": 1.0352203315855715,
+   "placebo_q025": 0.5818209732180485,
+   "placebo_q975": 1.6303083271454644
+  },
+  "-4": {
+   "appeals": 15,
+   "ratio": 1.5632818079411297,
+   "placebo_q025": 0.5792483202723459,
+   "placebo_q975": 1.6219140527181128
+  },
+  "-3": {
+   "appeals": 15,
+   "ratio": 1.193947500629056,
+   "placebo_q025": 0.6127505941478535,
+   "placebo_q975": 1.5766512812534437
+  },
+  "-2": {
+   "appeals": 15,
+   "ratio": 0.711228309884986,
+   "placebo_q025": 0.5722692302350708,
+   "placebo_q975": 1.552418964809361
+  },
+  "-1": {
+   "appeals": 15,
+   "ratio": 0.9591561728529376,
+   "placebo_q025": 0.5885619714116451,
+   "placebo_q975": 1.5952369484940956
+  },
+  "0": {
+   "appeals": 15,
+   "ratio": 1.032192123404691,
+   "placebo_q025": 0.557381504101485,
+   "placebo_q975": 1.6382104212867215
+  },
+  "1": {
+   "appeals": 15,
+   "ratio": 1.0478783077824563,
+   "placebo_q025": 0.5301239991451593,
+   "placebo_q975": 1.6913721402177289
+  },
+  "2": {
+   "appeals": 15,
+   "ratio": 0.8672290469606946,
+   "placebo_q025": 0.5268733703934075,
+   "placebo_q975": 1.6497691888407189
+  },
+  "3": {
+   "appeals": 15,
+   "ratio": 1.2220932209889805,
+   "placebo_q025": 0.5462708223830256,
+   "placebo_q975": 1.6660752068055429
+  },
+  "4": {
+   "appeals": 15,
+   "ratio": 0.8661504043665205,
+   "placebo_q025": 0.5259577196731484,
+   "placebo_q975": 1.6817174574462057
+  },
+  "5": {
+   "appeals": 15,
+   "ratio": 1.1353198570704166,
+   "placebo_q025": 0.5450862745747187,
+   "placebo_q975": 1.676515224711857
+  },
+  "6": {
+   "appeals": 15,
+   "ratio": 0.9282229715837016,
+   "placebo_q025": 0.5157131760636052,
+   "placebo_q975": 1.617367974584752
+  },
+  "7": {
+   "appeals": 15,
+   "ratio": 0.9870931614766939,
+   "placebo_q025": 0.5237603097054511,
+   "placebo_q975": 1.7588785471250314
+  },
+  "8": {
+   "appeals": 15,
+   "ratio": 0.8535770366052736,
+   "placebo_q025": 0.5007766735056224,
+   "placebo_q975": 1.6341528816152247
+  },
+  "9": {
+   "appeals": 15,
+   "ratio": 1.0064565545180961,
+   "placebo_q025": 0.5012768922855511,
+   "placebo_q975": 1.650762632204401
+  },
+  "10": {
+   "appeals": 15,
+   "ratio": 0.6660809260910603,
+   "placebo_q025": 0.5275898545883233,
+   "placebo_q975": 1.7028109549192467
+  },
+  "11": {
+   "appeals": 15,
+   "ratio": 0.8002250474126424,
+   "placebo_q025": 0.49676482591711235,
+   "placebo_q975": 1.5845842850560234
+  },
+  "12": {
+   "appeals": 15,
+   "ratio": 0.7259931587320753,
+   "placebo_q025": 0.49064761782162936,
+   "placebo_q975": 1.6354504286814942
+  },
+  "13": {
+   "appeals": 15,
+   "ratio": 0.8771321116916375,
+   "placebo_q025": 0.49439175008853736,
+   "placebo_q975": 1.6907516076791704
+  }
+ },
+ "holm": {
+  "M_senate_window": 0.15236901904988442,
+  "M_district_window": 0.3899590110971056,
+  "W_same_days": 0.862568715642179
+ },
+ "inputs_sha256": {
+  "data/processed/rq1/lor_day_recorded_watering_apr_sep_2020_2025.csv.gz": "91d0b52cb0c8a6452e62761383256b74af3b83d3eb9b786d29f988b6ce2474f1",
+  "output/rq1_daily/tables/daily_weather_features.csv": "6cef1e9bd0ea8f64d3737f5f324db76499c32c0892246f13afffc6471d73438d",
+  "data/processed/foundation/recorded_tree_lor_crosswalk_2020_2025.csv": "554ab34a08cd3ee9a57bdc297435c83be2a28344f2b60c8004f46148c9bf506c",
+  "data/giessdenkiez_bew\u00e4sserungsdaten (1).csv": "ba529100146dea90ee33700780da54ca296f9f23ab7b328f6f1a53fc4c136030",
+  "data/raw/watering_appeals/press_releases_2020_2025.csv": "639c267706fa0f8431a554e90e98a8950c1ebfad8d9707d727cd856f11b494ac",
+  "inventory": "68419dfc94880474c0a47139526f4bd8073d8ed7f2afa8bd35c4098743a241c0"
+ }
+}
